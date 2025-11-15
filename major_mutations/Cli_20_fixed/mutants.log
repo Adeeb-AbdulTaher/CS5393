@@ -1,0 +1,1118 @@
+1:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.AlreadySelectedException@<init>(org.apache.commons.cli.OptionGroup,org.apache.commons.cli.Option):58:this.group = group |==> <NO-OP>
+2:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.AlreadySelectedException@<init>(org.apache.commons.cli.OptionGroup,org.apache.commons.cli.Option):59:this.option = option |==> <NO-OP>
+3:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionGroup@addOption(org.apache.commons.cli.Option):55:optionMap.put(option.getKey(), option) |==> <NO-OP>
+4:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.OptionGroup@setSelected(org.apache.commons.cli.Option):90:this.selected == null |==> false
+5:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.OptionGroup@setSelected(org.apache.commons.cli.Option):90:(this.selected == null) || this.selected.equals(option.getOpt()) |==> (this.selected == null) != this.selected.equals(option.getOpt())
+6:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.OptionGroup@setSelected(org.apache.commons.cli.Option):90:(this.selected == null) || this.selected.equals(option.getOpt()) |==> (this.selected == null)
+7:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.OptionGroup@setSelected(org.apache.commons.cli.Option):90:(this.selected == null) || this.selected.equals(option.getOpt()) |==> this.selected.equals(option.getOpt())
+8:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.OptionGroup@setSelected(org.apache.commons.cli.Option):90:(this.selected == null) || this.selected.equals(option.getOpt()) |==> true
+9:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionGroup@setSelected(org.apache.commons.cli.Option):92:this.selected = option.getOpt() |==> <NO-OP>
+10:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionGroup@setRequired(boolean):113:this.required = required |==> <NO-OP>
+11:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionGroup@toString():136:buff.append("[") |==> <NO-OP>
+12:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.OptionGroup@toString():142:option.getOpt() != null |==> true
+13:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionGroup@toString():144:buff.append("-") |==> <NO-OP>
+14:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionGroup@toString():145:buff.append(option.getOpt()) |==> <NO-OP>
+15:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionGroup@toString():149:buff.append("--") |==> <NO-OP>
+16:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionGroup@toString():150:buff.append(option.getLongOpt()) |==> <NO-OP>
+17:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionGroup@toString():153:buff.append(" ") |==> <NO-OP>
+18:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionGroup@toString():154:buff.append(option.getDescription()) |==> <NO-OP>
+19:COR:iter.hasNext():TRUE:org.apache.commons.cli.OptionGroup@toString():156:iter.hasNext() |==> false
+20:COR:iter.hasNext():FALSE:org.apache.commons.cli.OptionGroup@toString():156:iter.hasNext() |==> true
+21:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionGroup@toString():158:buff.append(", ") |==> <NO-OP>
+22:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionGroup@toString():162:buff.append("]") |==> <NO-OP>
+23:LVR:FALSE:TRUE:org.apache.commons.cli.Option@<init>(java.lang.String,java.lang.String):93:false |==> true
+24:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@<init>(java.lang.String,java.lang.String,boolean,java.lang.String):128:OptionValidator.validateOption(opt) |==> <NO-OP>
+25:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@<init>(java.lang.String,java.lang.String,boolean,java.lang.String):130:this.opt = opt |==> <NO-OP>
+26:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@<init>(java.lang.String,java.lang.String,boolean,java.lang.String):131:this.longOpt = longOpt |==> <NO-OP>
+27:COR:hasArg:TRUE:org.apache.commons.cli.Option@<init>(java.lang.String,java.lang.String,boolean,java.lang.String):134:hasArg |==> false
+28:COR:hasArg:FALSE:org.apache.commons.cli.Option@<init>(java.lang.String,java.lang.String,boolean,java.lang.String):134:hasArg |==> true
+29:LVR:POS:0:org.apache.commons.cli.Option@<init>(java.lang.String,java.lang.String,boolean,java.lang.String):136:1 |==> 0
+30:LVR:POS:NEG:org.apache.commons.cli.Option@<init>(java.lang.String,java.lang.String,boolean,java.lang.String):136:1 |==> -1
+31:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@<init>(java.lang.String,java.lang.String,boolean,java.lang.String):136:this.numberOfArgs = 1 |==> <NO-OP>
+32:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@<init>(java.lang.String,java.lang.String,boolean,java.lang.String):139:this.description = description |==> <NO-OP>
+33:LVR:0:POS:org.apache.commons.cli.Option@getId():151:0 |==> 1
+34:LVR:0:NEG:org.apache.commons.cli.Option@getId():151:0 |==> -1
+35:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@getKey():162:opt == null |==> false
+36:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@setType(java.lang.Object):202:this.type = type |==> <NO-OP>
+37:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@setLongOpt(java.lang.String):222:this.longOpt = longOpt |==> <NO-OP>
+38:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@setOptionalArg(boolean):233:this.optionalArg = optionalArg |==> <NO-OP>
+39:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@hasLongOpt():251:this.longOpt != null |==> true
+40:LVR:0:POS:org.apache.commons.cli.Option@hasArg():261:0 |==> 1
+41:LVR:0:NEG:org.apache.commons.cli.Option@hasArg():261:0 |==> -1
+42:ROR:>(int,int):!=(int,int):org.apache.commons.cli.Option@hasArg():261:this.numberOfArgs > 0 |==> this.numberOfArgs != 0
+43:ROR:>(int,int):>=(int,int):org.apache.commons.cli.Option@hasArg():261:this.numberOfArgs > 0 |==> this.numberOfArgs >= 0
+44:ROR:>(int,int):FALSE(int,int):org.apache.commons.cli.Option@hasArg():261:this.numberOfArgs > 0 |==> false
+45:ROR:==(int,int):<=(int,int):org.apache.commons.cli.Option@hasArg():261:numberOfArgs == UNLIMITED_VALUES |==> numberOfArgs <= UNLIMITED_VALUES
+46:ROR:==(int,int):>=(int,int):org.apache.commons.cli.Option@hasArg():261:numberOfArgs == UNLIMITED_VALUES |==> numberOfArgs >= UNLIMITED_VALUES
+47:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.Option@hasArg():261:numberOfArgs == UNLIMITED_VALUES |==> false
+48:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.Option@hasArg():261:(this.numberOfArgs > 0) || (numberOfArgs == UNLIMITED_VALUES) |==> (this.numberOfArgs > 0) != (numberOfArgs == UNLIMITED_VALUES)
+49:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Option@hasArg():261:(this.numberOfArgs > 0) || (numberOfArgs == UNLIMITED_VALUES) |==> (this.numberOfArgs > 0)
+50:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Option@hasArg():261:(this.numberOfArgs > 0) || (numberOfArgs == UNLIMITED_VALUES) |==> (numberOfArgs == UNLIMITED_VALUES)
+51:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.Option@hasArg():261:(this.numberOfArgs > 0) || (numberOfArgs == UNLIMITED_VALUES) |==> true
+52:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@setDescription(java.lang.String):282:this.description = description |==> <NO-OP>
+53:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@setRequired(boolean):302:this.required = required |==> <NO-OP>
+54:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@setArgName(java.lang.String):312:this.argName = argName |==> <NO-OP>
+55:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@hasArgName():334:this.argName != null |==> true
+56:LVR:0:POS:org.apache.commons.cli.Option@hasArgName():334:0 |==> 1
+57:LVR:0:NEG:org.apache.commons.cli.Option@hasArgName():334:0 |==> -1
+58:ROR:>(int,int):!=(int,int):org.apache.commons.cli.Option@hasArgName():334:this.argName.length() > 0 |==> this.argName.length() != 0
+59:ROR:>(int,int):>=(int,int):org.apache.commons.cli.Option@hasArgName():334:this.argName.length() > 0 |==> this.argName.length() >= 0
+60:ROR:>(int,int):FALSE(int,int):org.apache.commons.cli.Option@hasArgName():334:this.argName.length() > 0 |==> false
+61:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.Option@hasArgName():334:this.argName != null && this.argName.length() > 0 |==> this.argName != null == this.argName.length() > 0
+62:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.Option@hasArgName():334:this.argName != null && this.argName.length() > 0 |==> false
+63:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Option@hasArgName():334:this.argName != null && this.argName.length() > 0 |==> this.argName != null
+64:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Option@hasArgName():334:this.argName != null && this.argName.length() > 0 |==> this.argName.length() > 0
+65:LVR:POS:0:org.apache.commons.cli.Option@hasArgs():344:1 |==> 0
+66:LVR:POS:NEG:org.apache.commons.cli.Option@hasArgs():344:1 |==> -1
+67:ROR:>(int,int):!=(int,int):org.apache.commons.cli.Option@hasArgs():344:this.numberOfArgs > 1 |==> this.numberOfArgs != 1
+68:ROR:>(int,int):>=(int,int):org.apache.commons.cli.Option@hasArgs():344:this.numberOfArgs > 1 |==> this.numberOfArgs >= 1
+69:ROR:>(int,int):FALSE(int,int):org.apache.commons.cli.Option@hasArgs():344:this.numberOfArgs > 1 |==> false
+70:ROR:==(int,int):<=(int,int):org.apache.commons.cli.Option@hasArgs():345:this.numberOfArgs == UNLIMITED_VALUES |==> this.numberOfArgs <= UNLIMITED_VALUES
+71:ROR:==(int,int):>=(int,int):org.apache.commons.cli.Option@hasArgs():345:this.numberOfArgs == UNLIMITED_VALUES |==> this.numberOfArgs >= UNLIMITED_VALUES
+72:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.Option@hasArgs():345:this.numberOfArgs == UNLIMITED_VALUES |==> false
+73:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.Option@hasArgs():344:(this.numberOfArgs > 1) || (this.numberOfArgs == UNLIMITED_VALUES) |==> (this.numberOfArgs > 1) != (this.numberOfArgs == UNLIMITED_VALUES)
+74:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Option@hasArgs():344:(this.numberOfArgs > 1) || (this.numberOfArgs == UNLIMITED_VALUES) |==> (this.numberOfArgs > 1)
+75:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Option@hasArgs():345:(this.numberOfArgs > 1) || (this.numberOfArgs == UNLIMITED_VALUES) |==> (this.numberOfArgs == UNLIMITED_VALUES)
+76:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.Option@hasArgs():345:(this.numberOfArgs > 1) || (this.numberOfArgs == UNLIMITED_VALUES) |==> true
+77:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@setArgs(int):355:this.numberOfArgs = num |==> <NO-OP>
+78:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@setValueSeparator(char):366:this.valuesep = sep |==> <NO-OP>
+79:LVR:0:POS:org.apache.commons.cli.Option@hasValueSeparator():387:0 |==> 1
+80:LVR:0:NEG:org.apache.commons.cli.Option@hasValueSeparator():387:0 |==> -1
+81:ROR:>(int,int):!=(int,int):org.apache.commons.cli.Option@hasValueSeparator():387:this.valuesep > 0 |==> this.valuesep != 0
+82:ROR:>(int,int):>=(int,int):org.apache.commons.cli.Option@hasValueSeparator():387:this.valuesep > 0 |==> this.valuesep >= 0
+83:ROR:>(int,int):FALSE(int,int):org.apache.commons.cli.Option@hasValueSeparator():387:this.valuesep > 0 |==> false
+84:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@addValueForProcessing(java.lang.String):413:processValue(value) |==> <NO-OP>
+85:COR:hasValueSeparator():TRUE:org.apache.commons.cli.Option@processValue(java.lang.String):431:hasValueSeparator() |==> false
+86:COR:hasValueSeparator():FALSE:org.apache.commons.cli.Option@processValue(java.lang.String):431:hasValueSeparator() |==> true
+87:LVR:NEG:0:org.apache.commons.cli.Option@processValue(java.lang.String):440:-1 |==> 0
+88:LVR:NEG:POS:org.apache.commons.cli.Option@processValue(java.lang.String):440:-1 |==> 1
+89:ROR:!=(int,int):<(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):440:index != -1 |==> index < -1
+90:ROR:!=(int,int):>(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):440:index != -1 |==> index > -1
+91:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):440:index != -1 |==> true
+92:LVR:POS:0:org.apache.commons.cli.Option@processValue(java.lang.String):443:1 |==> 0
+93:LVR:POS:NEG:org.apache.commons.cli.Option@processValue(java.lang.String):443:1 |==> -1
+94:AOR:-(int,int):%(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):443:numberOfArgs - 1 |==> numberOfArgs % 1
+95:AOR:-(int,int):*(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):443:numberOfArgs - 1 |==> numberOfArgs * 1
+96:AOR:-(int,int):+(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):443:numberOfArgs - 1 |==> numberOfArgs + 1
+97:AOR:-(int,int):/(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):443:numberOfArgs - 1 |==> numberOfArgs / 1
+98:ROR:==(int,int):<=(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):443:values.size() == (numberOfArgs - 1) |==> values.size() <= (numberOfArgs - 1)
+99:ROR:==(int,int):>=(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):443:values.size() == (numberOfArgs - 1) |==> values.size() >= (numberOfArgs - 1)
+100:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):443:values.size() == (numberOfArgs - 1) |==> false
+101:LVR:0:POS:org.apache.commons.cli.Option@processValue(java.lang.String):450:0 |==> 1
+102:LVR:0:NEG:org.apache.commons.cli.Option@processValue(java.lang.String):450:0 |==> -1
+103:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@processValue(java.lang.String):450:add(value.substring(0, index)) |==> <NO-OP>
+104:LVR:POS:0:org.apache.commons.cli.Option@processValue(java.lang.String):454:1 |==> 0
+105:LVR:POS:NEG:org.apache.commons.cli.Option@processValue(java.lang.String):454:1 |==> -1
+106:AOR:+(int,int):%(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):454:index + 1 |==> index % 1
+107:AOR:+(int,int):*(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):454:index + 1 |==> index * 1
+108:AOR:+(int,int):-(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):454:index + 1 |==> index - 1
+109:AOR:+(int,int):/(int,int):org.apache.commons.cli.Option@processValue(java.lang.String):454:index + 1 |==> index / 1
+110:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@processValue(java.lang.String):454:value = value.substring(index + 1) |==> <NO-OP>
+111:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@processValue(java.lang.String):458:index = value.indexOf(sep) |==> <NO-OP>
+112:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@processValue(java.lang.String):464:add(value) |==> <NO-OP>
+113:LVR:0:POS:org.apache.commons.cli.Option@add(java.lang.String):478:0 |==> 1
+114:LVR:0:NEG:org.apache.commons.cli.Option@add(java.lang.String):478:0 |==> -1
+115:ROR:>(int,int):!=(int,int):org.apache.commons.cli.Option@add(java.lang.String):478:numberOfArgs > 0 |==> numberOfArgs != 0
+116:ROR:>(int,int):>=(int,int):org.apache.commons.cli.Option@add(java.lang.String):478:numberOfArgs > 0 |==> numberOfArgs >= 0
+117:ROR:>(int,int):FALSE(int,int):org.apache.commons.cli.Option@add(java.lang.String):478:numberOfArgs > 0 |==> false
+118:LVR:POS:0:org.apache.commons.cli.Option@add(java.lang.String):478:1 |==> 0
+119:LVR:POS:NEG:org.apache.commons.cli.Option@add(java.lang.String):478:1 |==> -1
+120:AOR:-(int,int):%(int,int):org.apache.commons.cli.Option@add(java.lang.String):478:numberOfArgs - 1 |==> numberOfArgs % 1
+121:AOR:-(int,int):*(int,int):org.apache.commons.cli.Option@add(java.lang.String):478:numberOfArgs - 1 |==> numberOfArgs * 1
+122:AOR:-(int,int):+(int,int):org.apache.commons.cli.Option@add(java.lang.String):478:numberOfArgs - 1 |==> numberOfArgs + 1
+123:AOR:-(int,int):/(int,int):org.apache.commons.cli.Option@add(java.lang.String):478:numberOfArgs - 1 |==> numberOfArgs / 1
+124:ROR:>(int,int):!=(int,int):org.apache.commons.cli.Option@add(java.lang.String):478:values.size() > (numberOfArgs - 1) |==> values.size() != (numberOfArgs - 1)
+125:ROR:>(int,int):>=(int,int):org.apache.commons.cli.Option@add(java.lang.String):478:values.size() > (numberOfArgs - 1) |==> values.size() >= (numberOfArgs - 1)
+126:ROR:>(int,int):FALSE(int,int):org.apache.commons.cli.Option@add(java.lang.String):478:values.size() > (numberOfArgs - 1) |==> false
+127:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.Option@add(java.lang.String):478:(numberOfArgs > 0) && (values.size() > (numberOfArgs - 1)) |==> (numberOfArgs > 0) == (values.size() > (numberOfArgs - 1))
+128:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.Option@add(java.lang.String):478:(numberOfArgs > 0) && (values.size() > (numberOfArgs - 1)) |==> false
+129:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Option@add(java.lang.String):478:(numberOfArgs > 0) && (values.size() > (numberOfArgs - 1)) |==> (numberOfArgs > 0)
+130:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Option@add(java.lang.String):478:(numberOfArgs > 0) && (values.size() > (numberOfArgs - 1)) |==> (values.size() > (numberOfArgs - 1))
+131:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@add(java.lang.String):485:this.values.add(value) |==> <NO-OP>
+132:COR:hasNoValues():TRUE:org.apache.commons.cli.Option@getValue():497:hasNoValues() |==> false
+133:COR:hasNoValues():FALSE:org.apache.commons.cli.Option@getValue():497:hasNoValues() |==> true
+134:LVR:0:POS:org.apache.commons.cli.Option@getValue():497:0 |==> 1
+135:LVR:0:NEG:org.apache.commons.cli.Option@getValue():497:0 |==> -1
+136:COR:hasNoValues():TRUE:org.apache.commons.cli.Option@getValue(int):515:hasNoValues() |==> false
+137:COR:hasNoValues():FALSE:org.apache.commons.cli.Option@getValue(int):515:hasNoValues() |==> true
+138:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@getValue(java.lang.String):532:value != null |==> true
+139:COR:hasNoValues():TRUE:org.apache.commons.cli.Option@getValues():544:hasNoValues() |==> false
+140:COR:hasNoValues():FALSE:org.apache.commons.cli.Option@getValues():544:hasNoValues() |==> true
+141:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@toString():566:buf.append(this.opt) |==> <NO-OP>
+142:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@toString():568:this.longOpt != null |==> true
+143:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@toString():570:buf.append(" ").append(this.longOpt) |==> <NO-OP>
+144:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@toString():573:buf.append(" ") |==> <NO-OP>
+145:COR:hasArgs():TRUE:org.apache.commons.cli.Option@toString():575:hasArgs() |==> false
+146:COR:hasArgs():FALSE:org.apache.commons.cli.Option@toString():575:hasArgs() |==> true
+147:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@toString():577:buf.append("[ARG...]") |==> <NO-OP>
+148:COR:hasArg():TRUE:org.apache.commons.cli.Option@toString():578:hasArg() |==> false
+149:COR:hasArg():FALSE:org.apache.commons.cli.Option@toString():578:hasArg() |==> true
+150:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@toString():579:buf.append(" [ARG]") |==> <NO-OP>
+151:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@toString():582:buf.append(" :: ").append(this.description) |==> <NO-OP>
+152:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@toString():584:this.type != null |==> true
+153:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@toString():586:buf.append(" :: ").append(this.type) |==> <NO-OP>
+154:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@toString():589:buf.append(" ]") |==> <NO-OP>
+155:LVR:0:POS:org.apache.commons.cli.Option@hasNoValues():601:0 |==> 1
+156:LVR:0:NEG:org.apache.commons.cli.Option@hasNoValues():601:0 |==> -1
+157:ROR:==(int,int):<=(int,int):org.apache.commons.cli.Option@hasNoValues():601:this.values.size() == 0 |==> this.values.size() <= 0
+158:ROR:==(int,int):>=(int,int):org.apache.commons.cli.Option@hasNoValues():601:this.values.size() == 0 |==> this.values.size() >= 0
+159:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.Option@hasNoValues():601:this.values.size() == 0 |==> false
+160:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@equals(java.lang.Object):606:this == o |==> false
+161:LVR:TRUE:FALSE:org.apache.commons.cli.Option@equals(java.lang.Object):608:true |==> false
+162:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@equals(java.lang.Object):610:o == null |==> false
+163:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@equals(java.lang.Object):610:getClass() != o.getClass() |==> true
+164:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.Option@equals(java.lang.Object):610:o == null || getClass() != o.getClass() |==> o == null != (getClass() != o.getClass())
+165:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Option@equals(java.lang.Object):610:o == null || getClass() != o.getClass() |==> o == null
+166:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Option@equals(java.lang.Object):610:o == null || getClass() != o.getClass() |==> getClass() != o.getClass()
+167:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.Option@equals(java.lang.Object):610:o == null || getClass() != o.getClass() |==> true
+168:LVR:FALSE:TRUE:org.apache.commons.cli.Option@equals(java.lang.Object):612:false |==> true
+169:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@equals(java.lang.Object):618:opt != null |==> true
+170:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@equals(java.lang.Object):618:option.opt != null |==> true
+171:LVR:FALSE:TRUE:org.apache.commons.cli.Option@equals(java.lang.Object):620:false |==> true
+172:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@equals(java.lang.Object):622:longOpt != null |==> true
+173:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@equals(java.lang.Object):622:option.longOpt != null |==> true
+174:LVR:FALSE:TRUE:org.apache.commons.cli.Option@equals(java.lang.Object):624:false |==> true
+175:LVR:TRUE:FALSE:org.apache.commons.cli.Option@equals(java.lang.Object):627:true |==> false
+176:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@hashCode():633:opt != null |==> true
+177:LVR:0:POS:org.apache.commons.cli.Option@hashCode():633:0 |==> 1
+178:LVR:0:NEG:org.apache.commons.cli.Option@hashCode():633:0 |==> -1
+179:LVR:POS:0:org.apache.commons.cli.Option@hashCode():634:31 |==> 0
+180:LVR:POS:NEG:org.apache.commons.cli.Option@hashCode():634:31 |==> -31
+181:AOR:*(int,int):%(int,int):org.apache.commons.cli.Option@hashCode():634:31 * result |==> 31 % result
+182:AOR:*(int,int):+(int,int):org.apache.commons.cli.Option@hashCode():634:31 * result |==> 31 + result
+183:AOR:*(int,int):-(int,int):org.apache.commons.cli.Option@hashCode():634:31 * result |==> 31 - result
+184:AOR:*(int,int):/(int,int):org.apache.commons.cli.Option@hashCode():634:31 * result |==> 31 / result
+185:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Option@hashCode():634:longOpt != null |==> true
+186:LVR:0:POS:org.apache.commons.cli.Option@hashCode():634:0 |==> 1
+187:LVR:0:NEG:org.apache.commons.cli.Option@hashCode():634:0 |==> -1
+188:AOR:+(int,int):%(int,int):org.apache.commons.cli.Option@hashCode():634:31 * result + (longOpt != null ? longOpt.hashCode() : 0) |==> 31 * result % (longOpt != null ? longOpt.hashCode() : 0)
+189:AOR:+(int,int):*(int,int):org.apache.commons.cli.Option@hashCode():634:31 * result + (longOpt != null ? longOpt.hashCode() : 0) |==> 31 * result * (longOpt != null ? longOpt.hashCode() : 0)
+190:AOR:+(int,int):-(int,int):org.apache.commons.cli.Option@hashCode():634:31 * result + (longOpt != null ? longOpt.hashCode() : 0) |==> 31 * result - (longOpt != null ? longOpt.hashCode() : 0)
+191:AOR:+(int,int):/(int,int):org.apache.commons.cli.Option@hashCode():634:31 * result + (longOpt != null ? longOpt.hashCode() : 0) |==> 31 * result / (longOpt != null ? longOpt.hashCode() : 0)
+192:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@hashCode():634:result = 31 * result + (longOpt != null ? longOpt.hashCode() : 0) |==> <NO-OP>
+193:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Option@clone():651:option.values = new ArrayList(values) |==> <NO-OP>
+194:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Option@clearValues():666:this.values.clear() |==> <NO-OP>
+195:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Parser@setOptions(org.apache.commons.cli.Options):46:this.options = options |==> <NO-OP>
+196:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Parser@setOptions(org.apache.commons.cli.Options):47:this.requiredOptions = new ArrayList(options.getRequiredOptions()) |==> <NO-OP>
+197:LVR:FALSE:TRUE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[]):86:false |==> true
+198:LVR:FALSE:TRUE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties):107:false |==> true
+199:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):156:opt.clearValues() |==> <NO-OP>
+200:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):160:setOptions(options) |==> <NO-OP>
+201:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):162:cmd = new CommandLine() |==> <NO-OP>
+202:LVR:FALSE:TRUE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):164:false |==> true
+203:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):166:arguments == null |==> false
+204:LVR:0:POS:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):168:0 |==> 1
+205:LVR:0:NEG:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):168:0 |==> -1
+206:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):168:arguments = new String[0] |==> <NO-OP>
+207:COR:"--".equals(t):TRUE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):183:"--".equals(t) |==> false
+208:COR:"--".equals(t):FALSE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):183:"--".equals(t) |==> true
+209:LVR:TRUE:FALSE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):185:true |==> false
+210:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):185:eatTheRest = true |==> <NO-OP>
+211:COR:"-".equals(t):TRUE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):189:"-".equals(t) |==> false
+212:COR:"-".equals(t):FALSE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):189:"-".equals(t) |==> true
+213:COR:stopAtNonOption:TRUE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):191:stopAtNonOption |==> false
+214:COR:stopAtNonOption:FALSE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):191:stopAtNonOption |==> true
+215:LVR:TRUE:FALSE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):193:true |==> false
+216:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):193:eatTheRest = true |==> <NO-OP>
+217:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):197:cmd.addArg(t) |==> <NO-OP>
+218:COR:t.startsWith("-"):TRUE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):202:t.startsWith("-") |==> false
+219:COR:t.startsWith("-"):FALSE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):202:t.startsWith("-") |==> true
+220:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):204:stopAtNonOption && !getOptions().hasOption(t) |==> stopAtNonOption == !getOptions().hasOption(t)
+221:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):204:stopAtNonOption && !getOptions().hasOption(t) |==> false
+222:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):204:stopAtNonOption && !getOptions().hasOption(t) |==> stopAtNonOption
+223:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):204:stopAtNonOption && !getOptions().hasOption(t) |==> !getOptions().hasOption(t)
+224:LVR:TRUE:FALSE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):206:true |==> false
+225:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):206:eatTheRest = true |==> <NO-OP>
+226:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):207:cmd.addArg(t) |==> <NO-OP>
+227:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):211:processOption(t, iterator) |==> <NO-OP>
+228:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):218:cmd.addArg(t) |==> <NO-OP>
+229:COR:stopAtNonOption:TRUE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):220:stopAtNonOption |==> false
+230:COR:stopAtNonOption:FALSE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):220:stopAtNonOption |==> true
+231:LVR:TRUE:FALSE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):222:true |==> false
+232:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):222:eatTheRest = true |==> <NO-OP>
+233:COR:eatTheRest:TRUE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):227:eatTheRest |==> false
+234:COR:eatTheRest:FALSE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):227:eatTheRest |==> true
+235:COR:"--".equals(str):TRUE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):234:"--".equals(str) |==> false
+236:COR:"--".equals(str):FALSE:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):234:"--".equals(str) |==> true
+237:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):236:cmd.addArg(str) |==> <NO-OP>
+238:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):242:processProperties(properties) |==> <NO-OP>
+239:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@parse(org.apache.commons.cli.Options,java.lang.String[],java.util.Properties,boolean):243:checkRequiredOptions() |==> <NO-OP>
+240:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Parser@processProperties(java.util.Properties):256:properties == null |==> false
+241:COR:cmd.hasOption(option):TRUE:org.apache.commons.cli.Parser@processProperties(java.util.Properties):265:cmd.hasOption(option) |==> false
+242:COR:cmd.hasOption(option):FALSE:org.apache.commons.cli.Parser@processProperties(java.util.Properties):265:cmd.hasOption(option) |==> true
+243:COR:opt.hasArg():TRUE:org.apache.commons.cli.Parser@processProperties(java.util.Properties):272:opt.hasArg() |==> false
+244:COR:opt.hasArg():FALSE:org.apache.commons.cli.Parser@processProperties(java.util.Properties):272:opt.hasArg() |==> true
+245:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Parser@processProperties(java.util.Properties):274:opt.getValues() == null |==> false
+246:LVR:0:POS:org.apache.commons.cli.Parser@processProperties(java.util.Properties):275:0 |==> 1
+247:LVR:0:NEG:org.apache.commons.cli.Parser@processProperties(java.util.Properties):275:0 |==> -1
+248:ROR:==(int,int):<=(int,int):org.apache.commons.cli.Parser@processProperties(java.util.Properties):275:opt.getValues().length == 0 |==> opt.getValues().length <= 0
+249:ROR:==(int,int):>=(int,int):org.apache.commons.cli.Parser@processProperties(java.util.Properties):275:opt.getValues().length == 0 |==> opt.getValues().length >= 0
+250:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.Parser@processProperties(java.util.Properties):275:opt.getValues().length == 0 |==> false
+251:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):274:(opt.getValues() == null) || (opt.getValues().length == 0) |==> (opt.getValues() == null) != (opt.getValues().length == 0)
+252:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):274:(opt.getValues() == null) || (opt.getValues().length == 0) |==> (opt.getValues() == null)
+253:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):275:(opt.getValues() == null) || (opt.getValues().length == 0) |==> (opt.getValues().length == 0)
+254:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):275:(opt.getValues() == null) || (opt.getValues().length == 0) |==> true
+255:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@processProperties(java.util.Properties):279:opt.addValueForProcessing(value) |==> <NO-OP>
+256:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):287:"yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) |==> "yes".equalsIgnoreCase(value) != "true".equalsIgnoreCase(value)
+257:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):287:"yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) |==> "yes".equalsIgnoreCase(value)
+258:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):288:"yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) |==> "true".equalsIgnoreCase(value)
+259:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):288:"yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) |==> true
+260:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):287:"yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value) |==> ("yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)) != "1".equalsIgnoreCase(value)
+261:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):287:"yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value) |==> "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)
+262:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):289:"yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value) |==> "1".equalsIgnoreCase(value)
+263:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.Parser@processProperties(java.util.Properties):289:"yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value) |==> true
+264:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@processProperties(java.util.Properties):296:cmd.addOption(opt) |==> <NO-OP>
+265:COR:getRequiredOptions().isEmpty():TRUE:org.apache.commons.cli.Parser@checkRequiredOptions():311:getRequiredOptions().isEmpty() |==> false
+266:COR:getRequiredOptions().isEmpty():FALSE:org.apache.commons.cli.Parser@checkRequiredOptions():311:getRequiredOptions().isEmpty() |==> true
+267:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):338:getOptions().hasOption(str) && str.startsWith("-") |==> getOptions().hasOption(str) == str.startsWith("-")
+268:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):338:getOptions().hasOption(str) && str.startsWith("-") |==> false
+269:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):338:getOptions().hasOption(str) && str.startsWith("-") |==> getOptions().hasOption(str)
+270:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):338:getOptions().hasOption(str) && str.startsWith("-") |==> str.startsWith("-")
+271:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):340:iter.previous() |==> <NO-OP>
+272:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):347:opt.addValueForProcessing(Util.stripLeadingAndTrailingQuotes(str)) |==> <NO-OP>
+273:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):351:iter.previous() |==> <NO-OP>
+274:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):356:opt.getValues() == null |==> false
+275:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):356:(opt.getValues() == null) && !opt.hasOptionalArg() |==> (opt.getValues() == null) == !opt.hasOptionalArg()
+276:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):356:(opt.getValues() == null) && !opt.hasOptionalArg() |==> false
+277:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):356:(opt.getValues() == null) && !opt.hasOptionalArg() |==> (opt.getValues() == null)
+278:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Parser@processArgs(org.apache.commons.cli.Option,java.util.ListIterator):356:(opt.getValues() == null) && !opt.hasOptionalArg() |==> !opt.hasOptionalArg()
+279:COR:hasOption:TRUE:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):380:hasOption |==> false
+280:COR:hasOption:FALSE:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):380:hasOption |==> true
+281:COR:opt.isRequired():TRUE:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):390:opt.isRequired() |==> false
+282:COR:opt.isRequired():FALSE:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):390:opt.isRequired() |==> true
+283:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):392:getRequiredOptions().remove(opt.getKey()) |==> <NO-OP>
+284:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):397:getOptions().getOptionGroup(opt) != null |==> true
+285:COR:group.isRequired():TRUE:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):401:group.isRequired() |==> false
+286:COR:group.isRequired():FALSE:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):401:group.isRequired() |==> true
+287:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):403:getRequiredOptions().remove(group) |==> <NO-OP>
+288:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):406:group.setSelected(opt) |==> <NO-OP>
+289:COR:opt.hasArg():TRUE:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):410:opt.hasArg() |==> false
+290:COR:opt.hasArg():FALSE:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):410:opt.hasArg() |==> true
+291:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):412:processArgs(opt, iter) |==> <NO-OP>
+292:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Parser@processOption(java.lang.String,java.util.ListIterator):417:cmd.addOption(opt) |==> <NO-OP>
+293:COR:group.isRequired():TRUE:org.apache.commons.cli.Options@addOptionGroup(org.apache.commons.cli.OptionGroup):78:group.isRequired() |==> false
+294:COR:group.isRequired():FALSE:org.apache.commons.cli.Options@addOptionGroup(org.apache.commons.cli.OptionGroup):78:group.isRequired() |==> true
+295:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@addOptionGroup(org.apache.commons.cli.OptionGroup):80:requiredOpts.add(group) |==> <NO-OP>
+296:LVR:FALSE:TRUE:org.apache.commons.cli.Options@addOptionGroup(org.apache.commons.cli.OptionGroup):91:false |==> true
+297:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@addOptionGroup(org.apache.commons.cli.OptionGroup):91:option.setRequired(false) |==> <NO-OP>
+298:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@addOptionGroup(org.apache.commons.cli.OptionGroup):92:addOption(option) |==> <NO-OP>
+299:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@addOptionGroup(org.apache.commons.cli.OptionGroup):94:optionGroups.put(option.getKey(), group) |==> <NO-OP>
+300:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@addOption(java.lang.String,boolean,java.lang.String):121:addOption(opt, null, hasArg, description) |==> <NO-OP>
+301:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@addOption(java.lang.String,java.lang.String,boolean,java.lang.String):139:addOption(new Option(opt, longOpt, hasArg, description)) |==> <NO-OP>
+302:COR:opt.hasLongOpt():TRUE:org.apache.commons.cli.Options@addOption(org.apache.commons.cli.Option):155:opt.hasLongOpt() |==> false
+303:COR:opt.hasLongOpt():FALSE:org.apache.commons.cli.Options@addOption(org.apache.commons.cli.Option):155:opt.hasLongOpt() |==> true
+304:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@addOption(org.apache.commons.cli.Option):157:longOpts.put(opt.getLongOpt(), opt) |==> <NO-OP>
+305:COR:opt.isRequired():TRUE:org.apache.commons.cli.Options@addOption(org.apache.commons.cli.Option):161:opt.isRequired() |==> false
+306:COR:opt.isRequired():FALSE:org.apache.commons.cli.Options@addOption(org.apache.commons.cli.Option):161:opt.isRequired() |==> true
+307:COR:requiredOpts.contains(key):TRUE:org.apache.commons.cli.Options@addOption(org.apache.commons.cli.Option):163:requiredOpts.contains(key) |==> false
+308:COR:requiredOpts.contains(key):FALSE:org.apache.commons.cli.Options@addOption(org.apache.commons.cli.Option):163:requiredOpts.contains(key) |==> true
+309:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@addOption(org.apache.commons.cli.Option):164:requiredOpts.remove(requiredOpts.indexOf(key)) |==> <NO-OP>
+310:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@addOption(org.apache.commons.cli.Option):166:requiredOpts.add(key) |==> <NO-OP>
+311:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@addOption(org.apache.commons.cli.Option):169:shortOpts.put(key, opt) |==> <NO-OP>
+312:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Options@getOption(java.lang.String):213:opt = Util.stripLeadingHyphens(opt) |==> <NO-OP>
+313:COR:shortOpts.containsKey(opt):TRUE:org.apache.commons.cli.Options@getOption(java.lang.String):215:shortOpts.containsKey(opt) |==> false
+314:COR:shortOpts.containsKey(opt):FALSE:org.apache.commons.cli.Options@getOption(java.lang.String):215:shortOpts.containsKey(opt) |==> true
+315:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Options@hasOption(java.lang.String):233:opt = Util.stripLeadingHyphens(opt) |==> <NO-OP>
+316:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.Options@hasOption(java.lang.String):235:shortOpts.containsKey(opt) || longOpts.containsKey(opt) |==> shortOpts.containsKey(opt) != longOpts.containsKey(opt)
+317:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.Options@hasOption(java.lang.String):235:shortOpts.containsKey(opt) || longOpts.containsKey(opt) |==> shortOpts.containsKey(opt)
+318:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.Options@hasOption(java.lang.String):235:shortOpts.containsKey(opt) || longOpts.containsKey(opt) |==> longOpts.containsKey(opt)
+319:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.Options@hasOption(java.lang.String):235:shortOpts.containsKey(opt) || longOpts.containsKey(opt) |==> true
+320:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@toString():260:buf.append("[ Options: [ short ") |==> <NO-OP>
+321:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@toString():261:buf.append(shortOpts.toString()) |==> <NO-OP>
+322:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@toString():262:buf.append(" ] [ long ") |==> <NO-OP>
+323:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@toString():263:buf.append(longOpts) |==> <NO-OP>
+324:STD:<CALL>:<NO-OP>:org.apache.commons.cli.Options@toString():264:buf.append(" ]") |==> <NO-OP>
+325:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.CommandLine@getOptionObject(java.lang.String):96:option == null |==> false
+326:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.CommandLine@getOptionObject(java.lang.String):103:res == null |==> false
+327:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.CommandLine@getOptionValue(java.lang.String):128:values == null |==> false
+328:LVR:0:POS:org.apache.commons.cli.CommandLine@getOptionValue(java.lang.String):128:0 |==> 1
+329:LVR:0:NEG:org.apache.commons.cli.CommandLine@getOptionValue(java.lang.String):128:0 |==> -1
+330:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.CommandLine@getOptionValues(java.lang.String):157:opt.equals(option.getOpt()) || opt.equals(option.getLongOpt()) |==> opt.equals(option.getOpt()) != opt.equals(option.getLongOpt())
+331:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.CommandLine@getOptionValues(java.lang.String):157:opt.equals(option.getOpt()) || opt.equals(option.getLongOpt()) |==> opt.equals(option.getOpt())
+332:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.CommandLine@getOptionValues(java.lang.String):157:opt.equals(option.getOpt()) || opt.equals(option.getLongOpt()) |==> opt.equals(option.getLongOpt())
+333:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.CommandLine@getOptionValues(java.lang.String):157:opt.equals(option.getOpt()) || opt.equals(option.getLongOpt()) |==> true
+334:STD:<CALL>:<NO-OP>:org.apache.commons.cli.CommandLine@getOptionValues(java.lang.String):159:values.addAll(option.getValuesList()) |==> <NO-OP>
+335:COR:values.isEmpty():TRUE:org.apache.commons.cli.CommandLine@getOptionValues(java.lang.String):163:values.isEmpty() |==> false
+336:COR:values.isEmpty():FALSE:org.apache.commons.cli.CommandLine@getOptionValues(java.lang.String):163:values.isEmpty() |==> true
+337:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.CommandLine@resolveOption(java.lang.String):173:opt = Util.stripLeadingHyphens(opt) |==> <NO-OP>
+338:COR:opt.equals(option.getOpt()):TRUE:org.apache.commons.cli.CommandLine@resolveOption(java.lang.String):177:opt.equals(option.getOpt()) |==> false
+339:COR:opt.equals(option.getOpt()):FALSE:org.apache.commons.cli.CommandLine@resolveOption(java.lang.String):177:opt.equals(option.getOpt()) |==> true
+340:COR:opt.equals(option.getLongOpt()):TRUE:org.apache.commons.cli.CommandLine@resolveOption(java.lang.String):181:opt.equals(option.getLongOpt()) |==> false
+341:COR:opt.equals(option.getLongOpt()):FALSE:org.apache.commons.cli.CommandLine@resolveOption(java.lang.String):181:opt.equals(option.getLongOpt()) |==> true
+342:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.CommandLine@getOptionValue(java.lang.String,java.lang.String):215:answer != null |==> true
+343:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):253:opt.equals(option.getOpt()) || opt.equals(option.getLongOpt()) |==> opt.equals(option.getOpt()) != opt.equals(option.getLongOpt())
+344:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):253:opt.equals(option.getOpt()) || opt.equals(option.getLongOpt()) |==> opt.equals(option.getOpt())
+345:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):253:opt.equals(option.getOpt()) || opt.equals(option.getLongOpt()) |==> opt.equals(option.getLongOpt())
+346:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):253:opt.equals(option.getOpt()) || opt.equals(option.getLongOpt()) |==> true
+347:LVR:POS:0:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):256:2 |==> 0
+348:LVR:POS:NEG:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):256:2 |==> -2
+349:ROR:>=(int,int):==(int,int):org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):256:values.size() >= 2 |==> values.size() == 2
+350:ROR:>=(int,int):>(int,int):org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):256:values.size() >= 2 |==> values.size() > 2
+351:ROR:>=(int,int):TRUE(int,int):org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):256:values.size() >= 2 |==> true
+352:LVR:0:POS:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):259:0 |==> 1
+353:LVR:0:NEG:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):259:0 |==> -1
+354:LVR:POS:0:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):259:1 |==> 0
+355:LVR:POS:NEG:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):259:1 |==> -1
+356:STD:<CALL>:<NO-OP>:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):259:props.put(values.get(0), values.get(1)) |==> <NO-OP>
+357:LVR:POS:0:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):261:1 |==> 0
+358:LVR:POS:NEG:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):261:1 |==> -1
+359:ROR:==(int,int):<=(int,int):org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):261:values.size() == 1 |==> values.size() <= 1
+360:ROR:==(int,int):>=(int,int):org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):261:values.size() == 1 |==> values.size() >= 1
+361:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):261:values.size() == 1 |==> false
+362:LVR:0:POS:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):264:0 |==> 1
+363:LVR:0:NEG:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):264:0 |==> -1
+364:STD:<CALL>:<NO-OP>:org.apache.commons.cli.CommandLine@getOptionProperties(java.lang.String):264:props.put(values.get(0), "true") |==> <NO-OP>
+365:STD:<CALL>:<NO-OP>:org.apache.commons.cli.CommandLine@getArgs():281:args.toArray(answer) |==> <NO-OP>
+366:STD:<CALL>:<NO-OP>:org.apache.commons.cli.CommandLine@addArg(java.lang.String):325:args.add(arg) |==> <NO-OP>
+367:STD:<CALL>:<NO-OP>:org.apache.commons.cli.CommandLine@addOption(org.apache.commons.cli.Option):336:options.add(opt) |==> <NO-OP>
+368:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.MissingOptionException@<init>(java.util.List):55:this.missingOptions = missingOptions |==> <NO-OP>
+369:LVR:POS:0:org.apache.commons.cli.MissingOptionException@createMessage(java.util.List):77:1 |==> 0
+370:LVR:POS:NEG:org.apache.commons.cli.MissingOptionException@createMessage(java.util.List):77:1 |==> -1
+371:ROR:==(int,int):<=(int,int):org.apache.commons.cli.MissingOptionException@createMessage(java.util.List):77:missingOptions.size() == 1 |==> missingOptions.size() <= 1
+372:ROR:==(int,int):>=(int,int):org.apache.commons.cli.MissingOptionException@createMessage(java.util.List):77:missingOptions.size() == 1 |==> missingOptions.size() >= 1
+373:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.MissingOptionException@createMessage(java.util.List):77:missingOptions.size() == 1 |==> false
+374:STD:<CALL>:<NO-OP>:org.apache.commons.cli.MissingOptionException@createMessage(java.util.List):77:buff.append(missingOptions.size() == 1 ? "" : "s") |==> <NO-OP>
+375:STD:<CALL>:<NO-OP>:org.apache.commons.cli.MissingOptionException@createMessage(java.util.List):78:buff.append(": ") |==> <NO-OP>
+376:STD:<CALL>:<NO-OP>:org.apache.commons.cli.MissingOptionException@createMessage(java.util.List):83:buff.append(it.next()) |==> <NO-OP>
+377:COR:it.hasNext():TRUE:org.apache.commons.cli.MissingOptionException@createMessage(java.util.List):84:it.hasNext() |==> false
+378:COR:it.hasNext():FALSE:org.apache.commons.cli.MissingOptionException@createMessage(java.util.List):84:it.hasNext() |==> true
+379:STD:<CALL>:<NO-OP>:org.apache.commons.cli.MissingOptionException@createMessage(java.util.List):86:buff.append(", ") |==> <NO-OP>
+380:LVR:FALSE:TRUE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):56:false |==> true
+381:LVR:0:POS:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):58:0 |==> 1
+382:LVR:0:NEG:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):58:0 |==> -1
+383:ROR:<(int,int):!=(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):58:i < arguments.length |==> i != arguments.length
+384:ROR:<(int,int):<=(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):58:i < arguments.length |==> i <= arguments.length
+385:ROR:<(int,int):FALSE(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):58:i < arguments.length |==> false
+386:COR:"--".equals(arg):TRUE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):62:"--".equals(arg) |==> false
+387:COR:"--".equals(arg):FALSE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):62:"--".equals(arg) |==> true
+388:LVR:TRUE:FALSE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):64:true |==> false
+389:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):64:eatTheRest = true |==> <NO-OP>
+390:STD:<CALL>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):65:tokens.add("--") |==> <NO-OP>
+391:COR:"-".equals(arg):TRUE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):67:"-".equals(arg) |==> false
+392:COR:"-".equals(arg):FALSE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):67:"-".equals(arg) |==> true
+393:STD:<CALL>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):69:tokens.add("-") |==> <NO-OP>
+394:COR:arg.startsWith("-"):TRUE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):71:arg.startsWith("-") |==> false
+395:COR:arg.startsWith("-"):FALSE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):71:arg.startsWith("-") |==> true
+396:COR:options.hasOption(opt):TRUE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):75:options.hasOption(opt) |==> false
+397:COR:options.hasOption(opt):FALSE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):75:options.hasOption(opt) |==> true
+398:STD:<CALL>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):77:tokens.add(arg) |==> <NO-OP>
+399:LVR:NEG:0:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):81:-1 |==> 0
+400:LVR:NEG:POS:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):81:-1 |==> 1
+401:ROR:!=(int,int):<(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):81:opt.indexOf('=') != -1 |==> opt.indexOf('=') < -1
+402:ROR:!=(int,int):>(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):81:opt.indexOf('=') != -1 |==> opt.indexOf('=') > -1
+403:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):81:opt.indexOf('=') != -1 |==> true
+404:LVR:0:POS:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):81:0 |==> 1
+405:LVR:0:NEG:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):81:0 |==> -1
+406:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):81:opt.indexOf('=') != -1 && options.hasOption(opt.substring(0, opt.indexOf('='))) |==> opt.indexOf('=') != -1 == options.hasOption(opt.substring(0, opt.indexOf('=')))
+407:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):81:opt.indexOf('=') != -1 && options.hasOption(opt.substring(0, opt.indexOf('='))) |==> false
+408:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):81:opt.indexOf('=') != -1 && options.hasOption(opt.substring(0, opt.indexOf('='))) |==> opt.indexOf('=') != -1
+409:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):81:opt.indexOf('=') != -1 && options.hasOption(opt.substring(0, opt.indexOf('='))) |==> options.hasOption(opt.substring(0, opt.indexOf('=')))
+410:LVR:0:POS:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):84:0 |==> 1
+411:LVR:0:NEG:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):84:0 |==> -1
+412:STD:<CALL>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):84:tokens.add(arg.substring(0, arg.indexOf('='))) |==> <NO-OP>
+413:LVR:POS:0:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):85:1 |==> 0
+414:LVR:POS:NEG:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):85:1 |==> -1
+415:AOR:+(int,int):%(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):85:arg.indexOf('=') + 1 |==> arg.indexOf('=') % 1
+416:AOR:+(int,int):*(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):85:arg.indexOf('=') + 1 |==> arg.indexOf('=') * 1
+417:AOR:+(int,int):-(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):85:arg.indexOf('=') + 1 |==> arg.indexOf('=') - 1
+418:AOR:+(int,int):/(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):85:arg.indexOf('=') + 1 |==> arg.indexOf('=') / 1
+419:STD:<CALL>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):85:tokens.add(arg.substring(arg.indexOf('=') + 1)) |==> <NO-OP>
+420:LVR:0:POS:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):87:0 |==> 1
+421:LVR:0:NEG:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):87:0 |==> -1
+422:LVR:POS:0:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):87:2 |==> 0
+423:LVR:POS:NEG:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):87:2 |==> -2
+424:COR:options.hasOption(arg.substring(0, 2)):TRUE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):87:options.hasOption(arg.substring(0, 2)) |==> false
+425:COR:options.hasOption(arg.substring(0, 2)):FALSE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):87:options.hasOption(arg.substring(0, 2)) |==> true
+426:LVR:0:POS:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):90:0 |==> 1
+427:LVR:0:NEG:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):90:0 |==> -1
+428:LVR:POS:0:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):90:2 |==> 0
+429:LVR:POS:NEG:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):90:2 |==> -2
+430:STD:<CALL>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):90:tokens.add(arg.substring(0, 2)) |==> <NO-OP>
+431:LVR:POS:0:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):91:2 |==> 0
+432:LVR:POS:NEG:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):91:2 |==> -2
+433:STD:<CALL>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):91:tokens.add(arg.substring(2)) |==> <NO-OP>
+434:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):95:eatTheRest = stopAtNonOption |==> <NO-OP>
+435:STD:<CALL>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):96:tokens.add(arg) |==> <NO-OP>
+436:STD:<CALL>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):102:tokens.add(arg) |==> <NO-OP>
+437:COR:eatTheRest:TRUE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):105:eatTheRest |==> false
+438:COR:eatTheRest:FALSE:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):105:eatTheRest |==> true
+439:STD:<INC>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):107:i++ |==> <NO-OP>
+440:ROR:<(int,int):!=(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):107:i < arguments.length |==> i != arguments.length
+441:ROR:<(int,int):<=(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):107:i < arguments.length |==> i <= arguments.length
+442:ROR:<(int,int):FALSE(int,int):org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):107:i < arguments.length |==> false
+443:STD:<CALL>:<NO-OP>:org.apache.commons.cli.GnuParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):109:tokens.add(arguments[i]) |==> <NO-OP>
+444:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@setWidth(int):142:this.defaultWidth = width |==> <NO-OP>
+445:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@setLeftPadding(int):162:this.defaultLeftPad = padding |==> <NO-OP>
+446:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@setDescPadding(int):182:this.defaultDescPad = padding |==> <NO-OP>
+447:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@setSyntaxPrefix(java.lang.String):202:this.defaultSyntaxPrefix = prefix |==> <NO-OP>
+448:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@setNewLine(java.lang.String):222:this.defaultNewLine = newline |==> <NO-OP>
+449:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@setOptPrefix(java.lang.String):242:this.defaultOptPrefix = prefix |==> <NO-OP>
+450:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@setLongOptPrefix(java.lang.String):262:this.defaultLongOptPrefix = prefix |==> <NO-OP>
+451:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@setArgName(java.lang.String):282:this.defaultArgName = name |==> <NO-OP>
+452:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.HelpFormatter@setOptionComparator(java.util.Comparator):312:comparator == null |==> false
+453:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@setOptionComparator(java.util.Comparator):314:this.optionComparator = new OptionComparator() |==> <NO-OP>
+454:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@setOptionComparator(java.util.Comparator):318:this.optionComparator = comparator |==> <NO-OP>
+455:LVR:FALSE:TRUE:org.apache.commons.cli.HelpFormatter@printHelp(java.lang.String,org.apache.commons.cli.Options):335:false |==> true
+456:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(java.lang.String,org.apache.commons.cli.Options):335:printHelp(defaultWidth, cmdLineSyntax, null, options, null, false) |==> <NO-OP>
+457:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(java.lang.String,org.apache.commons.cli.Options,boolean):351:printHelp(defaultWidth, cmdLineSyntax, null, options, null, autoUsage) |==> <NO-OP>
+458:LVR:FALSE:TRUE:org.apache.commons.cli.HelpFormatter@printHelp(java.lang.String,java.lang.String,org.apache.commons.cli.Options,java.lang.String):367:false |==> true
+459:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(java.lang.String,java.lang.String,org.apache.commons.cli.Options,java.lang.String):367:printHelp(cmdLineSyntax, header, options, footer, false) |==> <NO-OP>
+460:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(java.lang.String,java.lang.String,org.apache.commons.cli.Options,java.lang.String,boolean):385:printHelp(defaultWidth, cmdLineSyntax, header, options, footer, autoUsage) |==> <NO-OP>
+461:LVR:FALSE:TRUE:org.apache.commons.cli.HelpFormatter@printHelp(int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,java.lang.String):403:false |==> true
+462:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,java.lang.String):403:printHelp(width, cmdLineSyntax, header, options, footer, false) |==> <NO-OP>
+463:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,java.lang.String,boolean):424:printHelp(pw, width, cmdLineSyntax, header, options, defaultLeftPad, defaultDescPad, footer, autoUsage) |==> <NO-OP>
+464:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,java.lang.String,boolean):426:pw.flush() |==> <NO-OP>
+465:LVR:FALSE:TRUE:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String):449:false |==> true
+466:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String):448:printHelp(pw, width, cmdLineSyntax, header, options, leftPad, descPad, footer, false) |==> <NO-OP>
+467:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):474:cmdLineSyntax == null |==> false
+468:LVR:0:POS:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):474:0 |==> 1
+469:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):474:0 |==> -1
+470:ROR:==(int,int):<=(int,int):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):474:cmdLineSyntax.length() == 0 |==> cmdLineSyntax.length() <= 0
+471:ROR:==(int,int):>=(int,int):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):474:cmdLineSyntax.length() == 0 |==> cmdLineSyntax.length() >= 0
+472:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):474:cmdLineSyntax.length() == 0 |==> false
+473:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):474:(cmdLineSyntax == null) || (cmdLineSyntax.length() == 0) |==> (cmdLineSyntax == null) != (cmdLineSyntax.length() == 0)
+474:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):474:(cmdLineSyntax == null) || (cmdLineSyntax.length() == 0) |==> (cmdLineSyntax == null)
+475:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):474:(cmdLineSyntax == null) || (cmdLineSyntax.length() == 0) |==> (cmdLineSyntax.length() == 0)
+476:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):474:(cmdLineSyntax == null) || (cmdLineSyntax.length() == 0) |==> true
+477:COR:autoUsage:TRUE:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):479:autoUsage |==> false
+478:COR:autoUsage:FALSE:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):479:autoUsage |==> true
+479:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):481:printUsage(pw, width, cmdLineSyntax, options) |==> <NO-OP>
+480:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):485:printUsage(pw, width, cmdLineSyntax) |==> <NO-OP>
+481:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):488:header != null |==> true
+482:LVR:0:POS:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):488:0 |==> 1
+483:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):488:0 |==> -1
+484:ROR:>(int,int):!=(int,int):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):488:header.trim().length() > 0 |==> header.trim().length() != 0
+485:ROR:>(int,int):>=(int,int):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):488:header.trim().length() > 0 |==> header.trim().length() >= 0
+486:ROR:>(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):488:header.trim().length() > 0 |==> false
+487:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):488:(header != null) && (header.trim().length() > 0) |==> (header != null) == (header.trim().length() > 0)
+488:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):488:(header != null) && (header.trim().length() > 0) |==> false
+489:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):488:(header != null) && (header.trim().length() > 0) |==> (header != null)
+490:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):488:(header != null) && (header.trim().length() > 0) |==> (header.trim().length() > 0)
+491:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):490:printWrapped(pw, width, header) |==> <NO-OP>
+492:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):493:printOptions(pw, width, options, leftPad, descPad) |==> <NO-OP>
+493:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):495:footer != null |==> true
+494:LVR:0:POS:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):495:0 |==> 1
+495:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):495:0 |==> -1
+496:ROR:>(int,int):!=(int,int):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):495:footer.trim().length() > 0 |==> footer.trim().length() != 0
+497:ROR:>(int,int):>=(int,int):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):495:footer.trim().length() > 0 |==> footer.trim().length() >= 0
+498:ROR:>(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):495:footer.trim().length() > 0 |==> false
+499:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):495:(footer != null) && (footer.trim().length() > 0) |==> (footer != null) == (footer.trim().length() > 0)
+500:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):495:(footer != null) && (footer.trim().length() > 0) |==> false
+501:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):495:(footer != null) && (footer.trim().length() > 0) |==> (footer != null)
+502:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):495:(footer != null) && (footer.trim().length() > 0) |==> (footer.trim().length() > 0)
+503:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printHelp(java.io.PrintWriter,int,java.lang.String,java.lang.String,org.apache.commons.cli.Options,int,int,java.lang.String,boolean):497:printWrapped(pw, width, footer) |==> <NO-OP>
+504:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):524:Collections.sort(optList, getOptionComparator()) |==> <NO-OP>
+505:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):535:group != null |==> true
+506:COR:processedGroups.contains(group):TRUE:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):538:processedGroups.contains(group) |==> false
+507:COR:processedGroups.contains(group):FALSE:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):538:processedGroups.contains(group) |==> true
+508:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):541:processedGroups.add(group) |==> <NO-OP>
+509:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):545:appendOptionGroup(buff, group) |==> <NO-OP>
+510:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):555:appendOption(buff, option, option.isRequired()) |==> <NO-OP>
+511:COR:i.hasNext():TRUE:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):558:i.hasNext() |==> false
+512:COR:i.hasNext():FALSE:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):558:i.hasNext() |==> true
+513:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):560:buff.append(" ") |==> <NO-OP>
+514:LVR:POS:0:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):566:1 |==> 0
+515:LVR:POS:NEG:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):566:1 |==> -1
+516:AOR:+(int,int):%(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):566:buff.toString().indexOf(' ') + 1 |==> buff.toString().indexOf(' ') % 1
+517:AOR:+(int,int):*(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):566:buff.toString().indexOf(' ') + 1 |==> buff.toString().indexOf(' ') * 1
+518:AOR:+(int,int):-(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):566:buff.toString().indexOf(' ') + 1 |==> buff.toString().indexOf(' ') - 1
+519:AOR:+(int,int):/(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):566:buff.toString().indexOf(' ') + 1 |==> buff.toString().indexOf(' ') / 1
+520:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String,org.apache.commons.cli.Options):566:printWrapped(pw, width, buff.toString().indexOf(' ') + 1, buff.toString()) |==> <NO-OP>
+521:COR:group.isRequired():TRUE:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):581:group.isRequired() |==> false
+522:COR:group.isRequired():FALSE:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):581:group.isRequired() |==> true
+523:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):583:buff.append("[") |==> <NO-OP>
+524:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):587:Collections.sort(optList, getOptionComparator()) |==> <NO-OP>
+525:LVR:TRUE:FALSE:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):592:true |==> false
+526:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):592:appendOption(buff, (Option)i.next(), true) |==> <NO-OP>
+527:COR:i.hasNext():TRUE:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):594:i.hasNext() |==> false
+528:COR:i.hasNext():FALSE:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):594:i.hasNext() |==> true
+529:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):596:buff.append(" | ") |==> <NO-OP>
+530:COR:group.isRequired():TRUE:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):600:group.isRequired() |==> false
+531:COR:group.isRequired():FALSE:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):600:group.isRequired() |==> true
+532:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@appendOptionGroup(java.lang.StringBuffer,org.apache.commons.cli.OptionGroup):602:buff.append("]") |==> <NO-OP>
+533:COR:required:TRUE:org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):617:required |==> false
+534:COR:required:FALSE:org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):617:required |==> true
+535:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):619:buff.append("[") |==> <NO-OP>
+536:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):622:option.getOpt() != null |==> true
+537:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):624:buff.append("-").append(option.getOpt()) |==> <NO-OP>
+538:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):628:buff.append("--").append(option.getLongOpt()) |==> <NO-OP>
+539:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):632:option.hasArg() && option.hasArgName() |==> option.hasArg() == option.hasArgName()
+540:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):632:option.hasArg() && option.hasArgName() |==> false
+541:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):632:option.hasArg() && option.hasArgName() |==> option.hasArg()
+542:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):632:option.hasArg() && option.hasArgName() |==> option.hasArgName()
+543:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):634:buff.append(" <").append(option.getArgName()).append(">") |==> <NO-OP>
+544:COR:required:TRUE:org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):638:required |==> false
+545:COR:required:FALSE:org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):638:required |==> true
+546:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@appendOption(java.lang.StringBuffer,org.apache.commons.cli.Option,boolean):640:buff.append("]") |==> <NO-OP>
+547:LVR:POS:0:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String):654:1 |==> 0
+548:LVR:POS:NEG:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String):654:1 |==> -1
+549:AOR:+(int,int):%(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String):654:cmdLineSyntax.indexOf(' ') + 1 |==> cmdLineSyntax.indexOf(' ') % 1
+550:AOR:+(int,int):*(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String):654:cmdLineSyntax.indexOf(' ') + 1 |==> cmdLineSyntax.indexOf(' ') * 1
+551:AOR:+(int,int):-(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String):654:cmdLineSyntax.indexOf(' ') + 1 |==> cmdLineSyntax.indexOf(' ') - 1
+552:AOR:+(int,int):/(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String):654:cmdLineSyntax.indexOf(' ') + 1 |==> cmdLineSyntax.indexOf(' ') / 1
+553:AOR:+(int,int):%(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String):656:defaultSyntaxPrefix.length() + argPos |==> defaultSyntaxPrefix.length() % argPos
+554:AOR:+(int,int):*(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String):656:defaultSyntaxPrefix.length() + argPos |==> defaultSyntaxPrefix.length() * argPos
+555:AOR:+(int,int):-(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String):656:defaultSyntaxPrefix.length() + argPos |==> defaultSyntaxPrefix.length() - argPos
+556:AOR:+(int,int):/(int,int):org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String):656:defaultSyntaxPrefix.length() + argPos |==> defaultSyntaxPrefix.length() / argPos
+557:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printUsage(java.io.PrintWriter,int,java.lang.String):656:printWrapped(pw, width, defaultSyntaxPrefix.length() + argPos, defaultSyntaxPrefix + cmdLineSyntax) |==> <NO-OP>
+558:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printOptions(java.io.PrintWriter,int,org.apache.commons.cli.Options,int,int):677:renderOptions(sb, width, options, leftPad, descPad) |==> <NO-OP>
+559:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printOptions(java.io.PrintWriter,int,org.apache.commons.cli.Options,int,int):678:pw.println(sb.toString()) |==> <NO-OP>
+560:LVR:0:POS:org.apache.commons.cli.HelpFormatter@printWrapped(java.io.PrintWriter,int,java.lang.String):690:0 |==> 1
+561:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@printWrapped(java.io.PrintWriter,int,java.lang.String):690:0 |==> -1
+562:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printWrapped(java.io.PrintWriter,int,java.lang.String):690:printWrapped(pw, width, 0, text) |==> <NO-OP>
+563:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printWrapped(java.io.PrintWriter,int,int,java.lang.String):706:renderWrappedText(sb, width, nextLineTabStop, text) |==> <NO-OP>
+564:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@printWrapped(java.io.PrintWriter,int,int,java.lang.String):707:pw.println(sb.toString()) |==> <NO-OP>
+565:LVR:0:POS:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):737:0 |==> 1
+566:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):737:0 |==> -1
+567:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):743:Collections.sort(optList, getOptionComparator()) |==> <NO-OP>
+568:LVR:POS:0:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):748:8 |==> 0
+569:LVR:POS:NEG:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):748:8 |==> -8
+570:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):750:option.getOpt() == null |==> false
+571:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):752:optBuf.append(lpad).append("   " + defaultLongOptPrefix).append(option.getLongOpt()) |==> <NO-OP>
+572:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):757:optBuf.append(lpad).append(defaultOptPrefix).append(option.getOpt()) |==> <NO-OP>
+573:COR:option.hasLongOpt():TRUE:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):760:option.hasLongOpt() |==> false
+574:COR:option.hasLongOpt():FALSE:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):760:option.hasLongOpt() |==> true
+575:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):762:optBuf.append(',').append(defaultLongOptPrefix).append(option.getLongOpt()) |==> <NO-OP>
+576:COR:option.hasArg():TRUE:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):767:option.hasArg() |==> false
+577:COR:option.hasArg():FALSE:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):767:option.hasArg() |==> true
+578:COR:option.hasArgName():TRUE:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):769:option.hasArgName() |==> false
+579:COR:option.hasArgName():FALSE:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):769:option.hasArgName() |==> true
+580:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):771:optBuf.append(" <").append(option.getArgName()).append(">") |==> <NO-OP>
+581:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):775:optBuf.append(' ') |==> <NO-OP>
+582:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):779:prefixList.add(optBuf) |==> <NO-OP>
+583:ROR:>(int,int):!=(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):780:optBuf.length() > max |==> optBuf.length() != max
+584:ROR:>(int,int):>=(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):780:optBuf.length() > max |==> optBuf.length() >= max
+585:ROR:>(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):780:optBuf.length() > max |==> false
+586:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):780:max = (optBuf.length() > max) ? optBuf.length() : max |==> <NO-OP>
+587:LVR:0:POS:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):783:0 |==> 1
+588:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):783:0 |==> -1
+589:ROR:<(int,int):!=(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):790:optBuf.length() < max |==> optBuf.length() != max
+590:ROR:<(int,int):<=(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):790:optBuf.length() < max |==> optBuf.length() <= max
+591:ROR:<(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):790:optBuf.length() < max |==> false
+592:AOR:-(int,int):%(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):792:max - optBuf.length() |==> max % optBuf.length()
+593:AOR:-(int,int):*(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):792:max - optBuf.length() |==> max * optBuf.length()
+594:AOR:-(int,int):+(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):792:max - optBuf.length() |==> max + optBuf.length()
+595:AOR:-(int,int):/(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):792:max - optBuf.length() |==> max / optBuf.length()
+596:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):792:optBuf.append(createPadding(max - optBuf.length())) |==> <NO-OP>
+597:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):795:optBuf.append(dpad) |==> <NO-OP>
+598:AOR:+(int,int):%(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):797:max + descPad |==> max % descPad
+599:AOR:+(int,int):*(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):797:max + descPad |==> max * descPad
+600:AOR:+(int,int):-(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):797:max + descPad |==> max - descPad
+601:AOR:+(int,int):/(int,int):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):797:max + descPad |==> max / descPad
+602:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):799:option.getDescription() != null |==> true
+603:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):801:optBuf.append(option.getDescription()) |==> <NO-OP>
+604:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):804:renderWrappedText(sb, width, nextLineTabStop, optBuf.toString()) |==> <NO-OP>
+605:COR:i.hasNext():TRUE:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):806:i.hasNext() |==> false
+606:COR:i.hasNext():FALSE:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):806:i.hasNext() |==> true
+607:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderOptions(java.lang.StringBuffer,int,org.apache.commons.cli.Options,int,int):808:sb.append(defaultNewLine) |==> <NO-OP>
+608:LVR:0:POS:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):829:0 |==> 1
+609:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):829:0 |==> -1
+610:LVR:NEG:0:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):831:-1 |==> 0
+611:LVR:NEG:POS:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):831:-1 |==> 1
+612:ROR:==(int,int):<=(int,int):org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):831:pos == -1 |==> pos <= -1
+613:ROR:==(int,int):>=(int,int):org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):831:pos == -1 |==> pos >= -1
+614:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):831:pos == -1 |==> false
+615:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):833:sb.append(rtrim(text)) |==> <NO-OP>
+616:LVR:0:POS:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):837:0 |==> 1
+617:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):837:0 |==> -1
+618:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):837:sb.append(rtrim(text.substring(0, pos))).append(defaultNewLine) |==> <NO-OP>
+619:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):845:text = padding + text.substring(pos).trim() |==> <NO-OP>
+620:LVR:0:POS:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):846:0 |==> 1
+621:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):846:0 |==> -1
+622:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):846:pos = findWrapPos(text, width, 0) |==> <NO-OP>
+623:LVR:NEG:0:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):848:-1 |==> 0
+624:LVR:NEG:POS:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):848:-1 |==> 1
+625:ROR:==(int,int):<=(int,int):org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):848:pos == -1 |==> pos <= -1
+626:ROR:==(int,int):>=(int,int):org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):848:pos == -1 |==> pos >= -1
+627:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):848:pos == -1 |==> false
+628:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):850:sb.append(text) |==> <NO-OP>
+629:LVR:0:POS:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):855:0 |==> 1
+630:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):855:0 |==> -1
+631:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@renderWrappedText(java.lang.StringBuffer,int,int,java.lang.String):855:sb.append(rtrim(text.substring(0, pos))).append(defaultNewLine) |==> <NO-OP>
+632:LVR:NEG:0:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):874:-1 |==> 0
+633:LVR:NEG:POS:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):874:-1 |==> 1
+634:LVR:NEG:0:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:-1 |==> 0
+635:LVR:NEG:POS:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:-1 |==> 1
+636:ROR:!=(int,int):<(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:(pos = text.indexOf('\n', startPos)) != -1 |==> (pos = text.indexOf('\n', startPos)) < -1
+637:ROR:!=(int,int):>(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:(pos = text.indexOf('\n', startPos)) != -1 |==> (pos = text.indexOf('\n', startPos)) > -1
+638:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:(pos = text.indexOf('\n', startPos)) != -1 |==> true
+639:ROR:<=(int,int):<(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:pos <= width |==> pos < width
+640:ROR:<=(int,int):==(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:pos <= width |==> pos == width
+641:ROR:<=(int,int):TRUE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:pos <= width |==> true
+642:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:(pos = text.indexOf('\n', startPos)) != -1 && pos <= width |==> (pos = text.indexOf('\n', startPos)) != -1 == pos <= width
+643:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:(pos = text.indexOf('\n', startPos)) != -1 && pos <= width |==> false
+644:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:(pos = text.indexOf('\n', startPos)) != -1 && pos <= width |==> (pos = text.indexOf('\n', startPos)) != -1
+645:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:(pos = text.indexOf('\n', startPos)) != -1 && pos <= width |==> pos <= width
+646:LVR:NEG:0:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:-1 |==> 0
+647:LVR:NEG:POS:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:-1 |==> 1
+648:ROR:!=(int,int):<(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:(pos = text.indexOf('\t', startPos)) != -1 |==> (pos = text.indexOf('\t', startPos)) < -1
+649:ROR:!=(int,int):>(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:(pos = text.indexOf('\t', startPos)) != -1 |==> (pos = text.indexOf('\t', startPos)) > -1
+650:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:(pos = text.indexOf('\t', startPos)) != -1 |==> true
+651:ROR:<=(int,int):<(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:pos <= width |==> pos < width
+652:ROR:<=(int,int):==(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:pos <= width |==> pos == width
+653:ROR:<=(int,int):TRUE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:pos <= width |==> true
+654:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:(pos = text.indexOf('\t', startPos)) != -1 && pos <= width |==> (pos = text.indexOf('\t', startPos)) != -1 == pos <= width
+655:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:(pos = text.indexOf('\t', startPos)) != -1 && pos <= width |==> false
+656:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:(pos = text.indexOf('\t', startPos)) != -1 && pos <= width |==> (pos = text.indexOf('\t', startPos)) != -1
+657:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:(pos = text.indexOf('\t', startPos)) != -1 && pos <= width |==> pos <= width
+658:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:((pos = text.indexOf('\n', startPos)) != -1 && pos <= width) || ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width) |==> ((pos = text.indexOf('\n', startPos)) != -1 && pos <= width) != ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width)
+659:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):877:((pos = text.indexOf('\n', startPos)) != -1 && pos <= width) || ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width) |==> ((pos = text.indexOf('\n', startPos)) != -1 && pos <= width)
+660:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:((pos = text.indexOf('\n', startPos)) != -1 && pos <= width) || ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width) |==> ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width)
+661:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):878:((pos = text.indexOf('\n', startPos)) != -1 && pos <= width) || ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width) |==> true
+662:LVR:POS:0:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):880:1 |==> 0
+663:LVR:POS:NEG:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):880:1 |==> -1
+664:AOR:+(int,int):%(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):880:pos + 1 |==> pos % 1
+665:AOR:+(int,int):*(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):880:pos + 1 |==> pos * 1
+666:AOR:+(int,int):-(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):880:pos + 1 |==> pos - 1
+667:AOR:+(int,int):/(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):880:pos + 1 |==> pos / 1
+668:AOR:+(int,int):%(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):882:startPos + width |==> startPos % width
+669:AOR:+(int,int):*(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):882:startPos + width |==> startPos * width
+670:AOR:+(int,int):-(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):882:startPos + width |==> startPos - width
+671:AOR:+(int,int):/(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):882:startPos + width |==> startPos / width
+672:ROR:>=(int,int):==(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):882:(startPos + width) >= text.length() |==> (startPos + width) == text.length()
+673:ROR:>=(int,int):>(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):882:(startPos + width) >= text.length() |==> (startPos + width) > text.length()
+674:ROR:>=(int,int):TRUE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):882:(startPos + width) >= text.length() |==> true
+675:LVR:NEG:0:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):884:-1 |==> 0
+676:LVR:NEG:POS:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):884:-1 |==> 1
+677:AOR:+(int,int):%(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):889:startPos + width |==> startPos % width
+678:AOR:+(int,int):*(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):889:startPos + width |==> startPos * width
+679:AOR:+(int,int):-(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):889:startPos + width |==> startPos - width
+680:AOR:+(int,int):/(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):889:startPos + width |==> startPos / width
+681:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):889:pos = startPos + width |==> <NO-OP>
+682:ROR:>=(int,int):==(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):893:pos >= startPos |==> pos == startPos
+683:ROR:>=(int,int):>(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):893:pos >= startPos |==> pos > startPos
+684:ROR:>=(int,int):TRUE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):893:pos >= startPos |==> true
+685:ROR:!=(int,int):<(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):893:(c = text.charAt(pos)) != ' ' |==> (c = text.charAt(pos)) < ' '
+686:ROR:!=(int,int):>(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):893:(c = text.charAt(pos)) != ' ' |==> (c = text.charAt(pos)) > ' '
+687:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):893:(pos >= startPos) && ((c = text.charAt(pos)) != ' ') |==> (pos >= startPos) == ((c = text.charAt(pos)) != ' ')
+688:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):893:(pos >= startPos) && ((c = text.charAt(pos)) != ' ') |==> false
+689:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):893:(pos >= startPos) && ((c = text.charAt(pos)) != ' ') |==> ((c = text.charAt(pos)) != ' ')
+690:ROR:!=(int,int):<(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):894:c != '\n' |==> c < '\n'
+691:ROR:!=(int,int):>(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):894:c != '\n' |==> c > '\n'
+692:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):894:c != '\n' |==> true
+693:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):894:(pos >= startPos) && ((c = text.charAt(pos)) != ' ') && (c != '\n') |==> false
+694:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):893:(pos >= startPos) && ((c = text.charAt(pos)) != ' ') && (c != '\n') |==> (pos >= startPos) && ((c = text.charAt(pos)) != ' ')
+695:ROR:!=(int,int):<(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):894:c != '\r' |==> c < '\r'
+696:ROR:!=(int,int):>(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):894:c != '\r' |==> c > '\r'
+697:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):894:c != '\r' |==> true
+698:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):894:(pos >= startPos) && ((c = text.charAt(pos)) != ' ') && (c != '\n') && (c != '\r') |==> false
+699:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):893:(pos >= startPos) && ((c = text.charAt(pos)) != ' ') && (c != '\n') && (c != '\r') |==> (pos >= startPos) && ((c = text.charAt(pos)) != ' ') && (c != '\n')
+700:STD:<DEC>:<NO-OP>:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):896:--pos |==> <NO-OP>
+701:ROR:>(int,int):!=(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):900:pos > startPos |==> pos != startPos
+702:ROR:>(int,int):>=(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):900:pos > startPos |==> pos >= startPos
+703:ROR:>(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):900:pos > startPos |==> false
+704:AOR:+(int,int):%(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):907:startPos + width |==> startPos % width
+705:AOR:+(int,int):*(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):907:startPos + width |==> startPos * width
+706:AOR:+(int,int):-(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):907:startPos + width |==> startPos - width
+707:AOR:+(int,int):/(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):907:startPos + width |==> startPos / width
+708:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):907:pos = startPos + width |==> <NO-OP>
+709:ROR:<=(int,int):<(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):909:pos <= text.length() |==> pos < text.length()
+710:ROR:<=(int,int):==(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):909:pos <= text.length() |==> pos == text.length()
+711:ROR:<=(int,int):TRUE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):909:pos <= text.length() |==> true
+712:ROR:!=(int,int):<(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):909:(c = text.charAt(pos)) != ' ' |==> (c = text.charAt(pos)) < ' '
+713:ROR:!=(int,int):>(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):909:(c = text.charAt(pos)) != ' ' |==> (c = text.charAt(pos)) > ' '
+714:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):909:(pos <= text.length()) && ((c = text.charAt(pos)) != ' ') |==> (pos <= text.length()) == ((c = text.charAt(pos)) != ' ')
+715:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):909:(pos <= text.length()) && ((c = text.charAt(pos)) != ' ') |==> false
+716:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):909:(pos <= text.length()) && ((c = text.charAt(pos)) != ' ') |==> ((c = text.charAt(pos)) != ' ')
+717:ROR:!=(int,int):<(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):910:c != '\n' |==> c < '\n'
+718:ROR:!=(int,int):>(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):910:c != '\n' |==> c > '\n'
+719:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):910:c != '\n' |==> true
+720:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):910:(pos <= text.length()) && ((c = text.charAt(pos)) != ' ') && (c != '\n') |==> false
+721:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):909:(pos <= text.length()) && ((c = text.charAt(pos)) != ' ') && (c != '\n') |==> (pos <= text.length()) && ((c = text.charAt(pos)) != ' ')
+722:ROR:!=(int,int):<(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):910:c != '\r' |==> c < '\r'
+723:ROR:!=(int,int):>(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):910:c != '\r' |==> c > '\r'
+724:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):910:c != '\r' |==> true
+725:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):910:(pos <= text.length()) && ((c = text.charAt(pos)) != ' ') && (c != '\n') && (c != '\r') |==> false
+726:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):909:(pos <= text.length()) && ((c = text.charAt(pos)) != ' ') && (c != '\n') && (c != '\r') |==> (pos <= text.length()) && ((c = text.charAt(pos)) != ' ') && (c != '\n')
+727:STD:<INC>:<NO-OP>:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):912:++pos |==> <NO-OP>
+728:ROR:==(int,int):<=(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):915:pos == text.length() |==> pos <= text.length()
+729:ROR:==(int,int):>=(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):915:pos == text.length() |==> pos >= text.length()
+730:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):915:pos == text.length() |==> false
+731:LVR:NEG:0:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):915:-1 |==> 0
+732:LVR:NEG:POS:org.apache.commons.cli.HelpFormatter@findWrapPos(java.lang.String,int,int):915:-1 |==> 1
+733:LVR:0:POS:org.apache.commons.cli.HelpFormatter@createPadding(int):929:0 |==> 1
+734:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@createPadding(int):929:0 |==> -1
+735:ROR:<(int,int):!=(int,int):org.apache.commons.cli.HelpFormatter@createPadding(int):929:i < len |==> i != len
+736:ROR:<(int,int):<=(int,int):org.apache.commons.cli.HelpFormatter@createPadding(int):929:i < len |==> i <= len
+737:ROR:<(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@createPadding(int):929:i < len |==> false
+738:STD:<CALL>:<NO-OP>:org.apache.commons.cli.HelpFormatter@createPadding(int):931:sb.append(' ') |==> <NO-OP>
+739:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):946:s == null |==> false
+740:LVR:0:POS:org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):946:0 |==> 1
+741:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):946:0 |==> -1
+742:ROR:==(int,int):<=(int,int):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):946:s.length() == 0 |==> s.length() <= 0
+743:ROR:==(int,int):>=(int,int):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):946:s.length() == 0 |==> s.length() >= 0
+744:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):946:s.length() == 0 |==> false
+745:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):946:(s == null) || (s.length() == 0) |==> (s == null) != (s.length() == 0)
+746:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):946:(s == null) || (s.length() == 0) |==> (s == null)
+747:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):946:(s == null) || (s.length() == 0) |==> (s.length() == 0)
+748:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):946:(s == null) || (s.length() == 0) |==> true
+749:LVR:0:POS:org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:0 |==> 1
+750:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:0 |==> -1
+751:ROR:>(int,int):!=(int,int):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:pos > 0 |==> pos != 0
+752:ROR:>(int,int):>=(int,int):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:pos > 0 |==> pos >= 0
+753:ROR:>(int,int):FALSE(int,int):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:pos > 0 |==> false
+754:LVR:POS:0:org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:1 |==> 0
+755:LVR:POS:NEG:org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:1 |==> -1
+756:AOR:-(int,int):%(int,int):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:pos - 1 |==> pos % 1
+757:AOR:-(int,int):*(int,int):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:pos - 1 |==> pos * 1
+758:AOR:-(int,int):+(int,int):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:pos - 1 |==> pos + 1
+759:AOR:-(int,int):/(int,int):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:pos - 1 |==> pos / 1
+760:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:(pos > 0) && Character.isWhitespace(s.charAt(pos - 1)) |==> (pos > 0) == Character.isWhitespace(s.charAt(pos - 1))
+761:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:(pos > 0) && Character.isWhitespace(s.charAt(pos - 1)) |==> false
+762:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:(pos > 0) && Character.isWhitespace(s.charAt(pos - 1)) |==> (pos > 0)
+763:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):953:(pos > 0) && Character.isWhitespace(s.charAt(pos - 1)) |==> Character.isWhitespace(s.charAt(pos - 1))
+764:STD:<DEC>:<NO-OP>:org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):955:--pos |==> <NO-OP>
+765:LVR:0:POS:org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):958:0 |==> 1
+766:LVR:0:NEG:org.apache.commons.cli.HelpFormatter@rtrim(java.lang.String):958:0 |==> -1
+767:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.MissingArgumentException@<init>(org.apache.commons.cli.Option):53:this.option = option |==> <NO-OP>
+768:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@reset():71:description = null |==> <NO-OP>
+769:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@reset():72:argName = "arg" |==> <NO-OP>
+770:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@reset():73:longopt = null |==> <NO-OP>
+771:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@reset():74:type = null |==> <NO-OP>
+772:LVR:FALSE:TRUE:org.apache.commons.cli.OptionBuilder@reset():75:false |==> true
+773:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@reset():75:required = false |==> <NO-OP>
+774:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@reset():76:numberOfArgs = Option.UNINITIALIZED |==> <NO-OP>
+775:LVR:FALSE:TRUE:org.apache.commons.cli.OptionBuilder@reset():80:false |==> true
+776:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@reset():80:optionalArg = false |==> <NO-OP>
+777:LVR:0:POS:org.apache.commons.cli.OptionBuilder@reset():81:0 |==> 1
+778:LVR:0:NEG:org.apache.commons.cli.OptionBuilder@reset():81:0 |==> -1
+779:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@reset():81:valuesep = (char)0 |==> <NO-OP>
+780:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@withLongOpt(java.lang.String):92:OptionBuilder.longopt = newLongopt |==> <NO-OP>
+781:LVR:POS:0:org.apache.commons.cli.OptionBuilder@hasArg():104:1 |==> 0
+782:LVR:POS:NEG:org.apache.commons.cli.OptionBuilder@hasArg():104:1 |==> -1
+783:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@hasArg():104:OptionBuilder.numberOfArgs = 1 |==> <NO-OP>
+784:LVR:TRUE:FALSE:org.apache.commons.cli.OptionBuilder@hasArg(boolean):118:true |==> false
+785:ROR:==(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.OptionBuilder@hasArg(boolean):118:hasArg == true |==> false
+786:ROR:==(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.OptionBuilder@hasArg(boolean):118:hasArg == true |==> hasArg
+787:ROR:==(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.OptionBuilder@hasArg(boolean):118:hasArg == true |==> true
+788:LVR:POS:0:org.apache.commons.cli.OptionBuilder@hasArg(boolean):118:1 |==> 0
+789:LVR:POS:NEG:org.apache.commons.cli.OptionBuilder@hasArg(boolean):118:1 |==> -1
+790:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@hasArg(boolean):118:OptionBuilder.numberOfArgs = (hasArg == true) ? 1 : Option.UNINITIALIZED |==> <NO-OP>
+791:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@withArgName(java.lang.String):132:OptionBuilder.argName = name |==> <NO-OP>
+792:LVR:TRUE:FALSE:org.apache.commons.cli.OptionBuilder@isRequired():144:true |==> false
+793:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@isRequired():144:OptionBuilder.required = true |==> <NO-OP>
+794:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@withValueSeparator(char):169:OptionBuilder.valuesep = sep |==> <NO-OP>
+795:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@withValueSeparator():192:OptionBuilder.valuesep = '=' |==> <NO-OP>
+796:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@isRequired(boolean):206:OptionBuilder.required = newRequired |==> <NO-OP>
+797:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@hasArgs():218:OptionBuilder.numberOfArgs = Option.UNLIMITED_VALUES |==> <NO-OP>
+798:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@hasArgs(int):232:OptionBuilder.numberOfArgs = num |==> <NO-OP>
+799:LVR:POS:0:org.apache.commons.cli.OptionBuilder@hasOptionalArg():244:1 |==> 0
+800:LVR:POS:NEG:org.apache.commons.cli.OptionBuilder@hasOptionalArg():244:1 |==> -1
+801:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@hasOptionalArg():244:OptionBuilder.numberOfArgs = 1 |==> <NO-OP>
+802:LVR:TRUE:FALSE:org.apache.commons.cli.OptionBuilder@hasOptionalArg():245:true |==> false
+803:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@hasOptionalArg():245:OptionBuilder.optionalArg = true |==> <NO-OP>
+804:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@hasOptionalArgs():258:OptionBuilder.numberOfArgs = Option.UNLIMITED_VALUES |==> <NO-OP>
+805:LVR:TRUE:FALSE:org.apache.commons.cli.OptionBuilder@hasOptionalArgs():259:true |==> false
+806:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@hasOptionalArgs():259:OptionBuilder.optionalArg = true |==> <NO-OP>
+807:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@hasOptionalArgs(int):274:OptionBuilder.numberOfArgs = numArgs |==> <NO-OP>
+808:LVR:TRUE:FALSE:org.apache.commons.cli.OptionBuilder@hasOptionalArgs(int):275:true |==> false
+809:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@hasOptionalArgs(int):275:OptionBuilder.optionalArg = true |==> <NO-OP>
+810:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@withType(java.lang.Object):289:OptionBuilder.type = newType |==> <NO-OP>
+811:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.OptionBuilder@withDescription(java.lang.String):302:OptionBuilder.description = newDescription |==> <NO-OP>
+812:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.OptionBuilder@create():332:longopt == null |==> false
+813:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionBuilder@create(java.lang.String):358:option.setLongOpt(longopt) |==> <NO-OP>
+814:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionBuilder@create(java.lang.String):359:option.setRequired(required) |==> <NO-OP>
+815:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionBuilder@create(java.lang.String):360:option.setOptionalArg(optionalArg) |==> <NO-OP>
+816:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionBuilder@create(java.lang.String):361:option.setArgs(numberOfArgs) |==> <NO-OP>
+817:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionBuilder@create(java.lang.String):362:option.setType(type) |==> <NO-OP>
+818:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionBuilder@create(java.lang.String):363:option.setValueSeparator(valuesep) |==> <NO-OP>
+819:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionBuilder@create(java.lang.String):364:option.setArgName(argName) |==> <NO-OP>
+820:STD:<CALL>:<NO-OP>:org.apache.commons.cli.OptionBuilder@create(java.lang.String):368:OptionBuilder.reset() |==> <NO-OP>
+821:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):46:opt == null |==> false
+822:LVR:POS:0:org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):52:1 |==> 0
+823:LVR:POS:NEG:org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):52:1 |==> -1
+824:ROR:==(int,int):<=(int,int):org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):52:opt.length() == 1 |==> opt.length() <= 1
+825:ROR:==(int,int):>=(int,int):org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):52:opt.length() == 1 |==> opt.length() >= 1
+826:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):52:opt.length() == 1 |==> false
+827:LVR:0:POS:org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):54:0 |==> 1
+828:LVR:0:NEG:org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):54:0 |==> -1
+829:COR:isValidOpt(ch):TRUE:org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):56:isValidOpt(ch) |==> false
+830:COR:isValidOpt(ch):FALSE:org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):56:isValidOpt(ch) |==> true
+831:LVR:0:POS:org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):67:0 |==> 1
+832:LVR:0:NEG:org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):67:0 |==> -1
+833:ROR:<(int,int):!=(int,int):org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):67:i < chars.length |==> i != chars.length
+834:ROR:<(int,int):<=(int,int):org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):67:i < chars.length |==> i <= chars.length
+835:ROR:<(int,int):FALSE(int,int):org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):67:i < chars.length |==> false
+836:COR:isValidChar(chars[i]):TRUE:org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):69:isValidChar(chars[i]) |==> false
+837:COR:isValidChar(chars[i]):FALSE:org.apache.commons.cli.OptionValidator@validateOption(java.lang.String):69:isValidChar(chars[i]) |==> true
+838:ROR:==(int,int):<=(int,int):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:c == ' ' |==> c <= ' '
+839:ROR:==(int,int):>=(int,int):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:c == ' ' |==> c >= ' '
+840:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:c == ' ' |==> false
+841:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') |==> isValidChar(c) != (c == ' ')
+842:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') |==> isValidChar(c)
+843:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') |==> (c == ' ')
+844:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') |==> true
+845:ROR:==(int,int):<=(int,int):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:c == '?' |==> c <= '?'
+846:ROR:==(int,int):>=(int,int):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:c == '?' |==> c >= '?'
+847:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:c == '?' |==> false
+848:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') || (c == '?') |==> (isValidChar(c) || (c == ' ')) != (c == '?')
+849:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') || (c == '?') |==> isValidChar(c) || (c == ' ')
+850:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') || (c == '?') |==> (c == '?')
+851:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') || (c == '?') |==> true
+852:ROR:==(int,int):<=(int,int):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:c == '@' |==> c <= '@'
+853:ROR:==(int,int):>=(int,int):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:c == '@' |==> c >= '@'
+854:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:c == '@' |==> false
+855:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') || (c == '?') || c == '@' |==> (isValidChar(c) || (c == ' ') || (c == '?')) != (c == '@')
+856:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') || (c == '?') || c == '@' |==> isValidChar(c) || (c == ' ') || (c == '?')
+857:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') || (c == '?') || c == '@' |==> c == '@'
+858:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.OptionValidator@isValidOpt(char):86:isValidChar(c) || (c == ' ') || (c == '?') || c == '@' |==> true
+859:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' |==> ch <= '@'
+860:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' |==> ch >= '@'
+861:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' |==> false
+862:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):132:ch == ':' |==> ch <= ':'
+863:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):132:ch == ':' |==> ch >= ':'
+864:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):132:ch == ':' |==> false
+865:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' |==> ch == '@' != (ch == ':')
+866:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' |==> ch == '@'
+867:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):132:ch == '@' || ch == ':' |==> ch == ':'
+868:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):132:ch == '@' || ch == ':' |==> true
+869:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):133:ch == '%' |==> ch <= '%'
+870:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):133:ch == '%' |==> ch >= '%'
+871:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):133:ch == '%' |==> false
+872:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' |==> (ch == '@' || ch == ':') != (ch == '%')
+873:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' |==> ch == '@' || ch == ':'
+874:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):133:ch == '@' || ch == ':' || ch == '%' |==> ch == '%'
+875:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):133:ch == '@' || ch == ':' || ch == '%' |==> true
+876:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):134:ch == '+' |==> ch <= '+'
+877:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):134:ch == '+' |==> ch >= '+'
+878:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):134:ch == '+' |==> false
+879:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' |==> (ch == '@' || ch == ':' || ch == '%') != (ch == '+')
+880:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' |==> ch == '@' || ch == ':' || ch == '%'
+881:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):134:ch == '@' || ch == ':' || ch == '%' || ch == '+' |==> ch == '+'
+882:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):134:ch == '@' || ch == ':' || ch == '%' || ch == '+' |==> true
+883:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):135:ch == '#' |==> ch <= '#'
+884:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):135:ch == '#' |==> ch >= '#'
+885:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):135:ch == '#' |==> false
+886:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' |==> (ch == '@' || ch == ':' || ch == '%' || ch == '+') != (ch == '#')
+887:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' |==> ch == '@' || ch == ':' || ch == '%' || ch == '+'
+888:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):135:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' |==> ch == '#'
+889:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):135:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' |==> true
+890:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):136:ch == '<' |==> ch <= '<'
+891:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):136:ch == '<' |==> ch >= '<'
+892:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):136:ch == '<' |==> false
+893:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' |==> (ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#') != (ch == '<')
+894:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' |==> ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#'
+895:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):136:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' |==> ch == '<'
+896:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):136:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' |==> true
+897:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):137:ch == '>' |==> ch <= '>'
+898:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):137:ch == '>' |==> ch >= '>'
+899:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):137:ch == '>' |==> false
+900:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' |==> (ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<') != (ch == '>')
+901:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' |==> ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<'
+902:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):137:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' |==> ch == '>'
+903:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):137:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' |==> true
+904:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):138:ch == '*' |==> ch <= '*'
+905:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):138:ch == '*' |==> ch >= '*'
+906:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):138:ch == '*' |==> false
+907:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' |==> (ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>') != (ch == '*')
+908:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' |==> ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>'
+909:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):138:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' |==> ch == '*'
+910:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):138:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' |==> true
+911:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):139:ch == '/' |==> ch <= '/'
+912:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):139:ch == '/' |==> ch >= '/'
+913:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):139:ch == '/' |==> false
+914:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' |==> (ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*') != (ch == '/')
+915:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' |==> ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*'
+916:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):139:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' |==> ch == '/'
+917:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):139:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' |==> true
+918:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):140:ch == '!' |==> ch <= '!'
+919:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):140:ch == '!' |==> ch >= '!'
+920:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):140:ch == '!' |==> false
+921:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' || ch == '!' |==> (ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/') != (ch == '!')
+922:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):131:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' || ch == '!' |==> ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/'
+923:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):140:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' || ch == '!' |==> ch == '!'
+924:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.cli.PatternOptionBuilder@isValueCode(char):140:ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' || ch == '!' |==> true
+925:LVR:FALSE:TRUE:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):153:false |==> true
+926:LVR:0:POS:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):158:0 |==> 1
+927:LVR:0:NEG:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):158:0 |==> -1
+928:ROR:<(int,int):!=(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):158:i < pattern.length() |==> i != pattern.length()
+929:ROR:<(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):158:i < pattern.length() |==> i <= pattern.length()
+930:ROR:<(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):158:i < pattern.length() |==> false
+931:COR:isValueCode(ch):TRUE:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):164:isValueCode(ch) |==> false
+932:COR:isValueCode(ch):FALSE:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):164:isValueCode(ch) |==> true
+933:ROR:!=(int,int):<(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):166:opt != ' ' |==> opt < ' '
+934:ROR:!=(int,int):>(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):166:opt != ' ' |==> opt > ' '
+935:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):166:opt != ' ' |==> true
+936:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):168:type != null |==> true
+937:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):168:OptionBuilder.hasArg(type != null) |==> <NO-OP>
+938:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):169:OptionBuilder.isRequired(required) |==> <NO-OP>
+939:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):170:OptionBuilder.withType(type) |==> <NO-OP>
+940:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):173:options.addOption(OptionBuilder.create(opt)) |==> <NO-OP>
+941:LVR:FALSE:TRUE:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):174:false |==> true
+942:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):174:required = false |==> <NO-OP>
+943:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):175:type = null |==> <NO-OP>
+944:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):176:opt = ' ' |==> <NO-OP>
+945:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):179:opt = ch |==> <NO-OP>
+946:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):181:ch == '!' |==> ch <= '!'
+947:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):181:ch == '!' |==> ch >= '!'
+948:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):181:ch == '!' |==> false
+949:LVR:TRUE:FALSE:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):183:true |==> false
+950:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):183:required = true |==> <NO-OP>
+951:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):187:type = getValueClass(ch) |==> <NO-OP>
+952:ROR:!=(int,int):<(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):191:opt != ' ' |==> opt < ' '
+953:ROR:!=(int,int):>(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):191:opt != ' ' |==> opt > ' '
+954:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):191:opt != ' ' |==> true
+955:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):193:type != null |==> true
+956:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):193:OptionBuilder.hasArg(type != null) |==> <NO-OP>
+957:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):194:OptionBuilder.isRequired(required) |==> <NO-OP>
+958:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):195:OptionBuilder.withType(type) |==> <NO-OP>
+959:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PatternOptionBuilder@parsePattern(java.lang.String):198:options.addOption(OptionBuilder.create(opt)) |==> <NO-OP>
+960:LVR:FALSE:TRUE:org.apache.commons.cli.PosixParser@init():54:false |==> true
+961:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PosixParser@init():54:eatTheRest = false |==> <NO-OP>
+962:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@init():55:tokens.clear() |==> <NO-OP>
+963:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PosixParser@init():56:currentOption = null |==> <NO-OP>
+964:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):99:init() |==> <NO-OP>
+965:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):100:this.options = options |==> <NO-OP>
+966:COR:token.startsWith("--"):TRUE:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):112:token.startsWith("--") |==> false
+967:COR:token.startsWith("--"):FALSE:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):112:token.startsWith("--") |==> true
+968:LVR:NEG:0:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):115:-1 |==> 0
+969:LVR:NEG:POS:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):115:-1 |==> 1
+970:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):115:pos == -1 |==> pos <= -1
+971:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):115:pos == -1 |==> pos >= -1
+972:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):115:pos == -1 |==> false
+973:LVR:0:POS:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):115:0 |==> 1
+974:LVR:0:NEG:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):115:0 |==> -1
+975:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):117:!options.hasOption(opt) && stopAtNonOption |==> !options.hasOption(opt) == stopAtNonOption
+976:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):117:!options.hasOption(opt) && stopAtNonOption |==> false
+977:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):117:!options.hasOption(opt) && stopAtNonOption |==> !options.hasOption(opt)
+978:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):117:!options.hasOption(opt) && stopAtNonOption |==> stopAtNonOption
+979:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):119:process(token) |==> <NO-OP>
+980:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):123:tokens.add(opt) |==> <NO-OP>
+981:LVR:NEG:0:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):124:-1 |==> 0
+982:LVR:NEG:POS:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):124:-1 |==> 1
+983:ROR:!=(int,int):<(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):124:pos != -1 |==> pos < -1
+984:ROR:!=(int,int):>(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):124:pos != -1 |==> pos > -1
+985:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):124:pos != -1 |==> true
+986:LVR:POS:0:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):125:1 |==> 0
+987:LVR:POS:NEG:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):125:1 |==> -1
+988:AOR:+(int,int):%(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):125:pos + 1 |==> pos % 1
+989:AOR:+(int,int):*(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):125:pos + 1 |==> pos * 1
+990:AOR:+(int,int):-(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):125:pos + 1 |==> pos - 1
+991:AOR:+(int,int):/(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):125:pos + 1 |==> pos / 1
+992:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):125:tokens.add(token.substring(pos + 1)) |==> <NO-OP>
+993:COR:"-".equals(token):TRUE:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):131:"-".equals(token) |==> false
+994:COR:"-".equals(token):FALSE:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):131:"-".equals(token) |==> true
+995:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):133:tokens.add(token) |==> <NO-OP>
+996:COR:token.startsWith("-"):TRUE:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):135:token.startsWith("-") |==> false
+997:COR:token.startsWith("-"):FALSE:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):135:token.startsWith("-") |==> true
+998:LVR:POS:0:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):137:2 |==> 0
+999:LVR:POS:NEG:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):137:2 |==> -2
+1000:ROR:==(int,int):<=(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):137:token.length() == 2 |==> token.length() <= 2
+1001:ROR:==(int,int):>=(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):137:token.length() == 2 |==> token.length() >= 2
+1002:ROR:==(int,int):FALSE(int,int):org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):137:token.length() == 2 |==> false
+1003:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):139:processOptionToken(token, stopAtNonOption) |==> <NO-OP>
+1004:COR:options.hasOption(token):TRUE:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):141:options.hasOption(token) |==> false
+1005:COR:options.hasOption(token):FALSE:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):141:options.hasOption(token) |==> true
+1006:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):143:tokens.add(token) |==> <NO-OP>
+1007:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):148:burstToken(token, stopAtNonOption) |==> <NO-OP>
+1008:COR:stopAtNonOption:TRUE:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):151:stopAtNonOption |==> false
+1009:COR:stopAtNonOption:FALSE:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):151:stopAtNonOption |==> true
+1010:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):153:process(token) |==> <NO-OP>
+1011:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):157:tokens.add(token) |==> <NO-OP>
+1012:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@flatten(org.apache.commons.cli.Options,java.lang.String[],boolean):160:gobble(iter) |==> <NO-OP>
+1013:COR:eatTheRest:TRUE:org.apache.commons.cli.PosixParser@gobble(java.util.Iterator):173:eatTheRest |==> false
+1014:COR:eatTheRest:FALSE:org.apache.commons.cli.PosixParser@gobble(java.util.Iterator):173:eatTheRest |==> true
+1015:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@gobble(java.util.Iterator):177:tokens.add(iter.next()) |==> <NO-OP>
+1016:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.cli.PosixParser@process(java.lang.String):199:currentOption != null |==> true
+1017:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.PosixParser@process(java.lang.String):199:currentOption != null && currentOption.hasArg() |==> currentOption != null == currentOption.hasArg()
+1018:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.PosixParser@process(java.lang.String):199:currentOption != null && currentOption.hasArg() |==> false
+1019:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PosixParser@process(java.lang.String):199:currentOption != null && currentOption.hasArg() |==> currentOption != null
+1020:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PosixParser@process(java.lang.String):199:currentOption != null && currentOption.hasArg() |==> currentOption.hasArg()
+1021:COR:currentOption.hasArg():TRUE:org.apache.commons.cli.PosixParser@process(java.lang.String):201:currentOption.hasArg() |==> false
+1022:COR:currentOption.hasArg():FALSE:org.apache.commons.cli.PosixParser@process(java.lang.String):201:currentOption.hasArg() |==> true
+1023:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@process(java.lang.String):203:tokens.add(value) |==> <NO-OP>
+1024:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PosixParser@process(java.lang.String):204:currentOption = null |==> <NO-OP>
+1025:COR:currentOption.hasArgs():TRUE:org.apache.commons.cli.PosixParser@process(java.lang.String):206:currentOption.hasArgs() |==> false
+1026:COR:currentOption.hasArgs():FALSE:org.apache.commons.cli.PosixParser@process(java.lang.String):206:currentOption.hasArgs() |==> true
+1027:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@process(java.lang.String):208:tokens.add(value) |==> <NO-OP>
+1028:LVR:TRUE:FALSE:org.apache.commons.cli.PosixParser@process(java.lang.String):213:true |==> false
+1029:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PosixParser@process(java.lang.String):213:eatTheRest = true |==> <NO-OP>
+1030:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@process(java.lang.String):214:tokens.add("--") |==> <NO-OP>
+1031:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@process(java.lang.String):215:tokens.add(value) |==> <NO-OP>
+1032:COR:options.hasOption(token):TRUE:org.apache.commons.cli.PosixParser@processOptionToken(java.lang.String,boolean):234:options.hasOption(token) |==> false
+1033:COR:options.hasOption(token):FALSE:org.apache.commons.cli.PosixParser@processOptionToken(java.lang.String,boolean):234:options.hasOption(token) |==> true
+1034:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PosixParser@processOptionToken(java.lang.String,boolean):236:currentOption = options.getOption(token) |==> <NO-OP>
+1035:COR:stopAtNonOption:TRUE:org.apache.commons.cli.PosixParser@processOptionToken(java.lang.String,boolean):238:stopAtNonOption |==> false
+1036:COR:stopAtNonOption:FALSE:org.apache.commons.cli.PosixParser@processOptionToken(java.lang.String,boolean):238:stopAtNonOption |==> true
+1037:LVR:TRUE:FALSE:org.apache.commons.cli.PosixParser@processOptionToken(java.lang.String,boolean):240:true |==> false
+1038:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PosixParser@processOptionToken(java.lang.String,boolean):240:eatTheRest = true |==> <NO-OP>
+1039:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@processOptionToken(java.lang.String,boolean):243:tokens.add(token) |==> <NO-OP>
+1040:LVR:POS:0:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):274:1 |==> 0
+1041:LVR:POS:NEG:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):274:1 |==> -1
+1042:ROR:<(int,int):!=(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):274:i < token.length() |==> i != token.length()
+1043:ROR:<(int,int):<=(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):274:i < token.length() |==> i <= token.length()
+1044:ROR:<(int,int):FALSE(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):274:i < token.length() |==> false
+1045:COR:options.hasOption(ch):TRUE:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):278:options.hasOption(ch) |==> false
+1046:COR:options.hasOption(ch):FALSE:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):278:options.hasOption(ch) |==> true
+1047:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):280:tokens.add("-" + ch) |==> <NO-OP>
+1048:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):281:currentOption = options.getOption(ch) |==> <NO-OP>
+1049:LVR:POS:0:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:1 |==> 0
+1050:LVR:POS:NEG:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:1 |==> -1
+1051:AOR:+(int,int):%(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:i + 1 |==> i % 1
+1052:AOR:+(int,int):*(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:i + 1 |==> i * 1
+1053:AOR:+(int,int):-(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:i + 1 |==> i - 1
+1054:AOR:+(int,int):/(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:i + 1 |==> i / 1
+1055:ROR:!=(int,int):<(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:token.length() != (i + 1) |==> token.length() < (i + 1)
+1056:ROR:!=(int,int):>(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:token.length() != (i + 1) |==> token.length() > (i + 1)
+1057:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:token.length() != (i + 1) |==> true
+1058:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:currentOption.hasArg() && (token.length() != (i + 1)) |==> currentOption.hasArg() == (token.length() != (i + 1))
+1059:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:currentOption.hasArg() && (token.length() != (i + 1)) |==> false
+1060:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:currentOption.hasArg() && (token.length() != (i + 1)) |==> currentOption.hasArg()
+1061:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):283:currentOption.hasArg() && (token.length() != (i + 1)) |==> (token.length() != (i + 1))
+1062:LVR:POS:0:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):285:1 |==> 0
+1063:LVR:POS:NEG:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):285:1 |==> -1
+1064:AOR:+(int,int):%(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):285:i + 1 |==> i % 1
+1065:AOR:+(int,int):*(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):285:i + 1 |==> i * 1
+1066:AOR:+(int,int):-(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):285:i + 1 |==> i - 1
+1067:AOR:+(int,int):/(int,int):org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):285:i + 1 |==> i / 1
+1068:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):285:tokens.add(token.substring(i + 1)) |==> <NO-OP>
+1069:COR:stopAtNonOption:TRUE:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):290:stopAtNonOption |==> false
+1070:COR:stopAtNonOption:FALSE:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):290:stopAtNonOption |==> true
+1071:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):292:process(token.substring(i)) |==> <NO-OP>
+1072:STD:<CALL>:<NO-OP>:org.apache.commons.cli.PosixParser@burstToken(java.lang.String,boolean):297:tokens.add(token) |==> <NO-OP>
+1073:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.TypeHandler@createValue(java.lang.String,java.lang.Class):62:PatternOptionBuilder.STRING_VALUE == clazz |==> false
+1074:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.TypeHandler@createValue(java.lang.String,java.lang.Class):66:PatternOptionBuilder.OBJECT_VALUE == clazz |==> false
+1075:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.TypeHandler@createValue(java.lang.String,java.lang.Class):70:PatternOptionBuilder.NUMBER_VALUE == clazz |==> false
+1076:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.TypeHandler@createValue(java.lang.String,java.lang.Class):74:PatternOptionBuilder.DATE_VALUE == clazz |==> false
+1077:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.TypeHandler@createValue(java.lang.String,java.lang.Class):78:PatternOptionBuilder.CLASS_VALUE == clazz |==> false
+1078:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.TypeHandler@createValue(java.lang.String,java.lang.Class):82:PatternOptionBuilder.FILE_VALUE == clazz |==> false
+1079:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.TypeHandler@createValue(java.lang.String,java.lang.Class):86:PatternOptionBuilder.EXISTING_FILE_VALUE == clazz |==> false
+1080:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.TypeHandler@createValue(java.lang.String,java.lang.Class):90:PatternOptionBuilder.FILES_VALUE == clazz |==> false
+1081:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.TypeHandler@createValue(java.lang.String,java.lang.Class):94:PatternOptionBuilder.URL_VALUE == clazz |==> false
+1082:STD:<CALL>:<NO-OP>:org.apache.commons.cli.TypeHandler@createObject(java.lang.String):121:System.err.println("Unable to find the class: " + str) |==> <NO-OP>
+1083:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.TypeHandler@createObject(java.lang.String):130:instance = cl.newInstance() |==> <NO-OP>
+1084:STD:<CALL>:<NO-OP>:org.apache.commons.cli.TypeHandler@createObject(java.lang.String):134:System.err.println(e.getClass().getName() + "; Unable to create an instance of: " + str) |==> <NO-OP>
+1085:LVR:NEG:0:org.apache.commons.cli.TypeHandler@createNumber(java.lang.String):152:-1 |==> 0
+1086:LVR:NEG:POS:org.apache.commons.cli.TypeHandler@createNumber(java.lang.String):152:-1 |==> 1
+1087:ROR:!=(int,int):<(int,int):org.apache.commons.cli.TypeHandler@createNumber(java.lang.String):152:str.indexOf('.') != -1 |==> str.indexOf('.') < -1
+1088:ROR:!=(int,int):>(int,int):org.apache.commons.cli.TypeHandler@createNumber(java.lang.String):152:str.indexOf('.') != -1 |==> str.indexOf('.') > -1
+1089:ROR:!=(int,int):TRUE(int,int):org.apache.commons.cli.TypeHandler@createNumber(java.lang.String):152:str.indexOf('.') != -1 |==> true
+1090:STD:<CALL>:<NO-OP>:org.apache.commons.cli.TypeHandler@createNumber(java.lang.String):163:System.err.println(nfe.getMessage()) |==> <NO-OP>
+1091:STD:<CALL>:<NO-OP>:org.apache.commons.cli.TypeHandler@createClass(java.lang.String):183:System.err.println("Unable to find: " + str) |==> <NO-OP>
+1092:STD:<CALL>:<NO-OP>:org.apache.commons.cli.TypeHandler@createURL(java.lang.String):216:System.err.println("Unable to parse the URL: " + str) |==> <NO-OP>
+1093:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.UnrecognizedOptionException@<init>(java.lang.String,java.lang.String):54:this.option = option |==> <NO-OP>
+1094:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.cli.Util@stripLeadingHyphens(java.lang.String):36:str == null |==> false
+1095:COR:str.startsWith("--"):TRUE:org.apache.commons.cli.Util@stripLeadingHyphens(java.lang.String):39:str.startsWith("--") |==> false
+1096:COR:str.startsWith("--"):FALSE:org.apache.commons.cli.Util@stripLeadingHyphens(java.lang.String):39:str.startsWith("--") |==> true
+1097:LVR:POS:0:org.apache.commons.cli.Util@stripLeadingHyphens(java.lang.String):41:2 |==> 0
+1098:LVR:POS:NEG:org.apache.commons.cli.Util@stripLeadingHyphens(java.lang.String):41:2 |==> -2
+1099:COR:str.startsWith("-"):TRUE:org.apache.commons.cli.Util@stripLeadingHyphens(java.lang.String):43:str.startsWith("-") |==> false
+1100:COR:str.startsWith("-"):FALSE:org.apache.commons.cli.Util@stripLeadingHyphens(java.lang.String):43:str.startsWith("-") |==> true
+1101:LVR:POS:0:org.apache.commons.cli.Util@stripLeadingHyphens(java.lang.String):45:1 |==> 0
+1102:LVR:POS:NEG:org.apache.commons.cli.Util@stripLeadingHyphens(java.lang.String):45:1 |==> -1
+1103:COR:str.startsWith("\""):TRUE:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):62:str.startsWith("\"") |==> false
+1104:COR:str.startsWith("\""):FALSE:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):62:str.startsWith("\"") |==> true
+1105:LVR:POS:0:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):63:1 |==> 0
+1106:LVR:POS:NEG:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):63:1 |==> -1
+1107:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):63:str = str.substring(1, str.length()) |==> <NO-OP>
+1108:COR:str.endsWith("\""):TRUE:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):65:str.endsWith("\"") |==> false
+1109:COR:str.endsWith("\""):FALSE:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):65:str.endsWith("\"") |==> true
+1110:LVR:0:POS:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):66:0 |==> 1
+1111:LVR:0:NEG:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):66:0 |==> -1
+1112:LVR:POS:0:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):66:1 |==> 0
+1113:LVR:POS:NEG:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):66:1 |==> -1
+1114:AOR:-(int,int):%(int,int):org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):66:str.length() - 1 |==> str.length() % 1
+1115:AOR:-(int,int):*(int,int):org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):66:str.length() - 1 |==> str.length() * 1
+1116:AOR:-(int,int):+(int,int):org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):66:str.length() - 1 |==> str.length() + 1
+1117:AOR:-(int,int):/(int,int):org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):66:str.length() - 1 |==> str.length() / 1
+1118:STD:<ASSIGN>:<NO-OP>:org.apache.commons.cli.Util@stripLeadingAndTrailingQuotes(java.lang.String):66:str = str.substring(0, str.length() - 1) |==> <NO-OP>

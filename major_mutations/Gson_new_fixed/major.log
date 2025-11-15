@@ -1,0 +1,14 @@
+[08/24 16:11:38] [INFO   ] org.mutationtesting.major.plugin.MajorPluginTaskListener.<init>:
+    Created MajorPluginTaskListener with options: []
+[08/24 16:11:38] [INFO   ] org.mutationtesting.major.plugin.MajorPluginTaskListener.initMutator:
+    No mutator provided: using default mutation provider
+[08/24 16:11:39] [INFO   ] org.mutationtesting.major.mutation.Mutator.initOperatorSymbols:
+    Initializing operator symbols for opcode mapping
+[08/24 16:11:39] [INFO   ] org.mutationtesting.major.mutation.Mutator.mutateTree:
+    Mutating tree: Env[AttrContext[Scope[this]],outer=Env[AttrContext[Scope[com.google.gson.ExclusionStrategy]]]]
+[08/24 16:11:39] [INFO   ] org.mutationtesting.major.mutation.Mutator.visitClassDef:
+    CLASS: com.google.gson.ExclusionStrategy
+[08/24 16:11:39] [INFO   ] org.mutationtesting.major.mutation.Mutator.visitMethodDef:
+    METHOD: shouldSkipField([FieldAttributes f])boolean
+[08/24 16:11:39] [INFO   ] org.mutationtesting.major.mutation.Mutator.visitMethodDef:
+    METHOD: shouldSkipClass([Class<?> clazz])boolean

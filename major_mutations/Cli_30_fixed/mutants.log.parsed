@@ -1,0 +1,3184 @@
+JINHANA1 this.group = group
+JINHANB1 NOOP
+JINHANA2 this.option = option
+JINHANB2 NOOP
+JINHANA3 optionMap.put(option.getKey(), option)
+JINHANB3 NOOP
+JINHANA4 option == null
+JINHANB4 false
+JINHANA5 selected = null
+JINHANB5 NOOP
+JINHANA6 selected == null
+JINHANB6 false
+JINHANA7 selected == null || selected.equals(option.getKey())
+JINHANB7 selected == null != selected.equals(option.getKey())
+JINHANA8 selected == null || selected.equals(option.getKey())
+JINHANB8 selected == null
+JINHANA9 selected == null || selected.equals(option.getKey())
+JINHANB9 selected.equals(option.getKey())
+JINHANA10 selected == null || selected.equals(option.getKey())
+JINHANB10 true
+JINHANA11 selected = option.getKey()
+JINHANB11 NOOP
+JINHANA12 this.required = required
+JINHANB12 NOOP
+JINHANA13 buff.append("[")
+JINHANB13 NOOP
+JINHANA14 option.getOpt() != null
+JINHANB14 true
+JINHANA15 buff.append("-")
+JINHANB15 NOOP
+JINHANA16 buff.append(option.getOpt())
+JINHANB16 NOOP
+JINHANA17 buff.append("--")
+JINHANB17 NOOP
+JINHANA18 buff.append(option.getLongOpt())
+JINHANB18 NOOP
+JINHANA19 buff.append(" ")
+JINHANB19 NOOP
+JINHANA20 buff.append(option.getDescription())
+JINHANB20 NOOP
+JINHANA21 iter.hasNext()
+JINHANB21 false
+JINHANA22 iter.hasNext()
+JINHANB22 true
+JINHANA23 buff.append(", ")
+JINHANB23 NOOP
+JINHANA24 buff.append("]")
+JINHANB24 NOOP
+JINHANA25 false
+JINHANB25 true
+JINHANA26 OptionValidator.validateOption(opt)
+JINHANB26 NOOP
+JINHANA27 this.opt = opt
+JINHANB27 NOOP
+JINHANA28 this.longOpt = longOpt
+JINHANB28 NOOP
+JINHANA29 hasArg
+JINHANB29 false
+JINHANA30 hasArg
+JINHANB30 true
+JINHANA31 1
+JINHANB31 0
+JINHANA32 1
+JINHANB32 -1
+JINHANA33 this.numberOfArgs = 1
+JINHANB33 NOOP
+JINHANA34 this.description = description
+JINHANB34 NOOP
+JINHANA35 0
+JINHANB35 1
+JINHANA36 0
+JINHANB36 -1
+JINHANA37 opt == null
+JINHANB37 false
+JINHANA38 this.type = type
+JINHANB38 NOOP
+JINHANA39 this.longOpt = longOpt
+JINHANB39 NOOP
+JINHANA40 this.optionalArg = optionalArg
+JINHANB40 NOOP
+JINHANA41 longOpt != null
+JINHANB41 true
+JINHANA42 0
+JINHANB42 1
+JINHANA43 0
+JINHANB43 -1
+JINHANA44 numberOfArgs > 0
+JINHANB44 numberOfArgs != 0
+JINHANA45 numberOfArgs > 0
+JINHANB45 numberOfArgs >= 0
+JINHANA46 numberOfArgs > 0
+JINHANB46 false
+JINHANA47 numberOfArgs == UNLIMITED_VALUES
+JINHANB47 numberOfArgs <= UNLIMITED_VALUES
+JINHANA48 numberOfArgs == UNLIMITED_VALUES
+JINHANB48 numberOfArgs >= UNLIMITED_VALUES
+JINHANA49 numberOfArgs == UNLIMITED_VALUES
+JINHANB49 false
+JINHANA50 numberOfArgs > 0 || numberOfArgs == UNLIMITED_VALUES
+JINHANB50 numberOfArgs > 0 != (numberOfArgs == UNLIMITED_VALUES)
+JINHANA51 numberOfArgs > 0 || numberOfArgs == UNLIMITED_VALUES
+JINHANB51 numberOfArgs > 0
+JINHANA52 numberOfArgs > 0 || numberOfArgs == UNLIMITED_VALUES
+JINHANB52 numberOfArgs == UNLIMITED_VALUES
+JINHANA53 numberOfArgs > 0 || numberOfArgs == UNLIMITED_VALUES
+JINHANB53 true
+JINHANA54 this.description = description
+JINHANB54 NOOP
+JINHANA55 this.required = required
+JINHANB55 NOOP
+JINHANA56 this.argName = argName
+JINHANB56 NOOP
+JINHANA57 argName != null
+JINHANB57 true
+JINHANA58 0
+JINHANB58 1
+JINHANA59 0
+JINHANB59 -1
+JINHANA60 argName.length() > 0
+JINHANB60 argName.length() != 0
+JINHANA61 argName.length() > 0
+JINHANB61 argName.length() >= 0
+JINHANA62 argName.length() > 0
+JINHANB62 false
+JINHANA63 argName != null && argName.length() > 0
+JINHANB63 argName != null == argName.length() > 0
+JINHANA64 argName != null && argName.length() > 0
+JINHANB64 false
+JINHANA65 argName != null && argName.length() > 0
+JINHANB65 argName != null
+JINHANA66 argName != null && argName.length() > 0
+JINHANB66 argName.length() > 0
+JINHANA67 1
+JINHANB67 0
+JINHANA68 1
+JINHANB68 -1
+JINHANA69 numberOfArgs > 1
+JINHANB69 numberOfArgs != 1
+JINHANA70 numberOfArgs > 1
+JINHANB70 numberOfArgs >= 1
+JINHANA71 numberOfArgs > 1
+JINHANB71 false
+JINHANA72 numberOfArgs == UNLIMITED_VALUES
+JINHANB72 numberOfArgs <= UNLIMITED_VALUES
+JINHANA73 numberOfArgs == UNLIMITED_VALUES
+JINHANB73 numberOfArgs >= UNLIMITED_VALUES
+JINHANA74 numberOfArgs == UNLIMITED_VALUES
+JINHANB74 false
+JINHANA75 numberOfArgs > 1 || numberOfArgs == UNLIMITED_VALUES
+JINHANB75 numberOfArgs > 1 != (numberOfArgs == UNLIMITED_VALUES)
+JINHANA76 numberOfArgs > 1 || numberOfArgs == UNLIMITED_VALUES
+JINHANB76 numberOfArgs > 1
+JINHANA77 numberOfArgs > 1 || numberOfArgs == UNLIMITED_VALUES
+JINHANB77 numberOfArgs == UNLIMITED_VALUES
+JINHANA78 numberOfArgs > 1 || numberOfArgs == UNLIMITED_VALUES
+JINHANB78 true
+JINHANA79 this.numberOfArgs = num
+JINHANB79 NOOP
+JINHANA80 this.valuesep = sep
+JINHANB80 NOOP
+JINHANA81 0
+JINHANB81 1
+JINHANA82 0
+JINHANB82 -1
+JINHANA83 valuesep > 0
+JINHANB83 valuesep != 0
+JINHANA84 valuesep > 0
+JINHANB84 valuesep >= 0
+JINHANA85 valuesep > 0
+JINHANB85 false
+JINHANA86 processValue(value)
+JINHANB86 NOOP
+JINHANA87 hasValueSeparator()
+JINHANB87 false
+JINHANA88 hasValueSeparator()
+JINHANB88 true
+JINHANA89 -1
+JINHANB89 0
+JINHANA90 -1
+JINHANB90 1
+JINHANA91 index != -1
+JINHANB91 index < -1
+JINHANA92 index != -1
+JINHANB92 index > -1
+JINHANA93 index != -1
+JINHANB93 true
+JINHANA94 1
+JINHANB94 0
+JINHANA95 1
+JINHANB95 -1
+JINHANA96 numberOfArgs - 1
+JINHANB96 numberOfArgs % 1
+JINHANA97 numberOfArgs - 1
+JINHANB97 numberOfArgs * 1
+JINHANA98 numberOfArgs - 1
+JINHANB98 numberOfArgs + 1
+JINHANA99 numberOfArgs - 1
+JINHANB99 numberOfArgs / 1
+JINHANA100 values.size() == (numberOfArgs - 1)
+JINHANB100 values.size() <= (numberOfArgs - 1)
+JINHANA101 values.size() == (numberOfArgs - 1)
+JINHANB101 values.size() >= (numberOfArgs - 1)
+JINHANA102 values.size() == (numberOfArgs - 1)
+JINHANB102 false
+JINHANA103 0
+JINHANB103 1
+JINHANA104 0
+JINHANB104 -1
+JINHANA105 add(value.substring(0, index))
+JINHANB105 NOOP
+JINHANA106 1
+JINHANB106 0
+JINHANA107 1
+JINHANB107 -1
+JINHANA108 index + 1
+JINHANB108 index % 1
+JINHANA109 index + 1
+JINHANB109 index * 1
+JINHANA110 index + 1
+JINHANB110 index - 1
+JINHANA111 index + 1
+JINHANB111 index / 1
+JINHANA112 value = value.substring(index + 1)
+JINHANB112 NOOP
+JINHANA113 index = value.indexOf(sep)
+JINHANB113 NOOP
+JINHANA114 add(value)
+JINHANB114 NOOP
+JINHANA115 acceptsArg()
+JINHANB115 false
+JINHANA116 acceptsArg()
+JINHANB116 true
+JINHANA117 values.add(value)
+JINHANB117 NOOP
+JINHANA118 hasNoValues()
+JINHANB118 false
+JINHANA119 hasNoValues()
+JINHANB119 true
+JINHANA120 0
+JINHANB120 1
+JINHANA121 0
+JINHANB121 -1
+JINHANA122 hasNoValues()
+JINHANB122 false
+JINHANA123 hasNoValues()
+JINHANB123 true
+JINHANA124 value != null
+JINHANB124 true
+JINHANA125 hasNoValues()
+JINHANB125 false
+JINHANA126 hasNoValues()
+JINHANB126 true
+JINHANA127 buf.append(opt)
+JINHANB127 NOOP
+JINHANA128 longOpt != null
+JINHANB128 true
+JINHANA129 buf.append(" ").append(longOpt)
+JINHANB129 NOOP
+JINHANA130 buf.append(" ")
+JINHANB130 NOOP
+JINHANA131 hasArgs()
+JINHANB131 false
+JINHANA132 hasArgs()
+JINHANB132 true
+JINHANA133 buf.append("[ARG...]")
+JINHANB133 NOOP
+JINHANA134 hasArg()
+JINHANB134 false
+JINHANA135 hasArg()
+JINHANB135 true
+JINHANA136 buf.append(" [ARG]")
+JINHANB136 NOOP
+JINHANA137 buf.append(" :: ").append(description)
+JINHANB137 NOOP
+JINHANA138 type != null
+JINHANB138 true
+JINHANA139 buf.append(" :: ").append(type)
+JINHANB139 NOOP
+JINHANA140 buf.append(" ]")
+JINHANB140 NOOP
+JINHANA141 this == o
+JINHANB141 false
+JINHANA142 true
+JINHANB142 false
+JINHANA143 o == null
+JINHANB143 false
+JINHANA144 getClass() != o.getClass()
+JINHANB144 true
+JINHANA145 o == null || getClass() != o.getClass()
+JINHANB145 o == null != (getClass() != o.getClass())
+JINHANA146 o == null || getClass() != o.getClass()
+JINHANB146 o == null
+JINHANA147 o == null || getClass() != o.getClass()
+JINHANB147 getClass() != o.getClass()
+JINHANA148 o == null || getClass() != o.getClass()
+JINHANB148 true
+JINHANA149 false
+JINHANB149 true
+JINHANA150 opt != null
+JINHANB150 true
+JINHANA151 option.opt != null
+JINHANB151 true
+JINHANA152 false
+JINHANB152 true
+JINHANA153 longOpt != null
+JINHANB153 true
+JINHANA154 option.longOpt != null
+JINHANB154 true
+JINHANA155 false
+JINHANB155 true
+JINHANA156 true
+JINHANB156 false
+JINHANA157 opt != null
+JINHANB157 true
+JINHANA158 0
+JINHANB158 1
+JINHANA159 0
+JINHANB159 -1
+JINHANA160 31
+JINHANB160 0
+JINHANA161 31
+JINHANB161 -31
+JINHANA162 31 * result
+JINHANB162 31 % result
+JINHANA163 31 * result
+JINHANB163 31 + result
+JINHANA164 31 * result
+JINHANB164 31 - result
+JINHANA165 31 * result
+JINHANB165 31 / result
+JINHANA166 longOpt != null
+JINHANB166 true
+JINHANA167 0
+JINHANB167 1
+JINHANA168 0
+JINHANB168 -1
+JINHANA169 31 * result + (longOpt != null ? longOpt.hashCode() : 0)
+JINHANB169 31 * result % (longOpt != null ? longOpt.hashCode() : 0)
+JINHANA170 31 * result + (longOpt != null ? longOpt.hashCode() : 0)
+JINHANB170 31 * result * (longOpt != null ? longOpt.hashCode() : 0)
+JINHANA171 31 * result + (longOpt != null ? longOpt.hashCode() : 0)
+JINHANB171 31 * result - (longOpt != null ? longOpt.hashCode() : 0)
+JINHANA172 31 * result + (longOpt != null ? longOpt.hashCode() : 0)
+JINHANB172 31 * result / (longOpt != null ? longOpt.hashCode() : 0)
+JINHANA173 result = 31 * result + (longOpt != null ? longOpt.hashCode() : 0)
+JINHANB173 NOOP
+JINHANA174 option.values = new ArrayList(values)
+JINHANB174 NOOP
+JINHANA175 values.clear()
+JINHANB175 NOOP
+JINHANA176 hasArg() || hasArgs()
+JINHANB176 hasArg() != hasArgs()
+JINHANA177 hasArg() || hasArgs()
+JINHANB177 hasArg()
+JINHANA178 hasArg() || hasArgs()
+JINHANB178 hasArgs()
+JINHANA179 hasArg() || hasArgs()
+JINHANB179 true
+JINHANA180 hasArg() || hasArgs() || hasOptionalArg()
+JINHANB180 (hasArg() || hasArgs()) != hasOptionalArg()
+JINHANA181 hasArg() || hasArgs() || hasOptionalArg()
+JINHANB181 hasArg() || hasArgs()
+JINHANA182 hasArg() || hasArgs() || hasOptionalArg()
+JINHANB182 hasOptionalArg()
+JINHANA183 hasArg() || hasArgs() || hasOptionalArg()
+JINHANB183 true
+JINHANA184 0
+JINHANB184 1
+JINHANA185 0
+JINHANB185 -1
+JINHANA186 numberOfArgs <= 0
+JINHANB186 numberOfArgs < 0
+JINHANA187 numberOfArgs <= 0
+JINHANB187 numberOfArgs == 0
+JINHANA188 numberOfArgs <= 0
+JINHANB188 true
+JINHANA189 values.size() < numberOfArgs
+JINHANB189 values.size() != numberOfArgs
+JINHANA190 values.size() < numberOfArgs
+JINHANB190 values.size() <= numberOfArgs
+JINHANA191 values.size() < numberOfArgs
+JINHANB191 false
+JINHANA192 numberOfArgs <= 0 || values.size() < numberOfArgs
+JINHANB192 numberOfArgs <= 0 != values.size() < numberOfArgs
+JINHANA193 numberOfArgs <= 0 || values.size() < numberOfArgs
+JINHANB193 numberOfArgs <= 0
+JINHANA194 numberOfArgs <= 0 || values.size() < numberOfArgs
+JINHANB194 values.size() < numberOfArgs
+JINHANA195 numberOfArgs <= 0 || values.size() < numberOfArgs
+JINHANB195 true
+JINHANA196 (hasArg() || hasArgs() || hasOptionalArg()) && (numberOfArgs <= 0 || values.size() < numberOfArgs)
+JINHANB196 (hasArg() || hasArgs() || hasOptionalArg()) == (numberOfArgs <= 0 || values.size() < numberOfArgs)
+JINHANA197 (hasArg() || hasArgs() || hasOptionalArg()) && (numberOfArgs <= 0 || values.size() < numberOfArgs)
+JINHANB197 false
+JINHANA198 (hasArg() || hasArgs() || hasOptionalArg()) && (numberOfArgs <= 0 || values.size() < numberOfArgs)
+JINHANB198 (hasArg() || hasArgs() || hasOptionalArg())
+JINHANA199 (hasArg() || hasArgs() || hasOptionalArg()) && (numberOfArgs <= 0 || values.size() < numberOfArgs)
+JINHANB199 (numberOfArgs <= 0 || values.size() < numberOfArgs)
+JINHANA200 optionalArg
+JINHANB200 false
+JINHANA201 optionalArg
+JINHANB201 true
+JINHANA202 false
+JINHANB202 true
+JINHANA203 numberOfArgs == UNLIMITED_VALUES
+JINHANB203 numberOfArgs <= UNLIMITED_VALUES
+JINHANA204 numberOfArgs == UNLIMITED_VALUES
+JINHANB204 numberOfArgs >= UNLIMITED_VALUES
+JINHANA205 numberOfArgs == UNLIMITED_VALUES
+JINHANB205 false
+JINHANA206 1
+JINHANB206 0
+JINHANA207 1
+JINHANB207 -1
+JINHANA208 values.size() < 1
+JINHANB208 values.size() != 1
+JINHANA209 values.size() < 1
+JINHANB209 values.size() <= 1
+JINHANA210 values.size() < 1
+JINHANB210 false
+JINHANA211 this.matchingOptions = matchingOptions
+JINHANB211 NOOP
+JINHANA212 buff.append(option)
+JINHANB212 NOOP
+JINHANA213 buff.append("\'  (could be: ")
+JINHANB213 NOOP
+JINHANA214 buff.append("\'")
+JINHANB214 NOOP
+JINHANA215 buff.append(it.next())
+JINHANB215 NOOP
+JINHANA216 buff.append("\'")
+JINHANB216 NOOP
+JINHANA217 it.hasNext()
+JINHANB217 false
+JINHANA218 it.hasNext()
+JINHANB218 true
+JINHANA219 buff.append(", ")
+JINHANB219 NOOP
+JINHANA220 buff.append(")")
+JINHANB220 NOOP
+JINHANA221 this.option = option
+JINHANB221 NOOP
+JINHANA222 this.options = options
+JINHANB222 NOOP
+JINHANA223 this.requiredOptions = new ArrayList(options.getRequiredOptions())
+JINHANB223 NOOP
+JINHANA224 false
+JINHANB224 true
+JINHANA225 false
+JINHANB225 true
+JINHANA226 opt.clearValues()
+JINHANB226 NOOP
+JINHANA227 group.setSelected(null)
+JINHANB227 NOOP
+JINHANA228 setOptions(options)
+JINHANB228 NOOP
+JINHANA229 cmd = new CommandLine()
+JINHANB229 NOOP
+JINHANA230 false
+JINHANB230 true
+JINHANA231 arguments == null
+JINHANB231 false
+JINHANA232 0
+JINHANB232 1
+JINHANA233 0
+JINHANB233 -1
+JINHANA234 arguments = new String[0]
+JINHANB234 NOOP
+JINHANA235 "--".equals(t)
+JINHANB235 false
+JINHANA236 "--".equals(t)
+JINHANB236 true
+JINHANA237 true
+JINHANB237 false
+JINHANA238 eatTheRest = true
+JINHANB238 NOOP
+JINHANA239 "-".equals(t)
+JINHANB239 false
+JINHANA240 "-".equals(t)
+JINHANB240 true
+JINHANA241 stopAtNonOption
+JINHANB241 false
+JINHANA242 stopAtNonOption
+JINHANB242 true
+JINHANA243 true
+JINHANB243 false
+JINHANA244 eatTheRest = true
+JINHANB244 NOOP
+JINHANA245 cmd.addArg(t)
+JINHANB245 NOOP
+JINHANA246 t.startsWith("-")
+JINHANB246 false
+JINHANA247 t.startsWith("-")
+JINHANB247 true
+JINHANA248 stopAtNonOption && !getOptions().hasOption(t)
+JINHANB248 stopAtNonOption == !getOptions().hasOption(t)
+JINHANA249 stopAtNonOption && !getOptions().hasOption(t)
+JINHANB249 false
+JINHANA250 stopAtNonOption && !getOptions().hasOption(t)
+JINHANB250 stopAtNonOption
+JINHANA251 stopAtNonOption && !getOptions().hasOption(t)
+JINHANB251 !getOptions().hasOption(t)
+JINHANA252 true
+JINHANB252 false
+JINHANA253 eatTheRest = true
+JINHANB253 NOOP
+JINHANA254 cmd.addArg(t)
+JINHANB254 NOOP
+JINHANA255 processOption(t, iterator)
+JINHANB255 NOOP
+JINHANA256 cmd.addArg(t)
+JINHANB256 NOOP
+JINHANA257 stopAtNonOption
+JINHANB257 false
+JINHANA258 stopAtNonOption
+JINHANB258 true
+JINHANA259 true
+JINHANB259 false
+JINHANA260 eatTheRest = true
+JINHANB260 NOOP
+JINHANA261 eatTheRest
+JINHANB261 false
+JINHANA262 eatTheRest
+JINHANB262 true
+JINHANA263 "--".equals(str)
+JINHANB263 false
+JINHANA264 "--".equals(str)
+JINHANB264 true
+JINHANA265 cmd.addArg(str)
+JINHANB265 NOOP
+JINHANA266 processProperties(properties)
+JINHANB266 NOOP
+JINHANA267 checkRequiredOptions()
+JINHANB267 NOOP
+JINHANA268 properties == null
+JINHANB268 false
+JINHANA269 opt == null
+JINHANB269 false
+JINHANA270 group != null
+JINHANB270 true
+JINHANA271 group.getSelected() != null
+JINHANB271 true
+JINHANA272 group != null && group.getSelected() != null
+JINHANB272 group != null == (group.getSelected() != null)
+JINHANA273 group != null && group.getSelected() != null
+JINHANB273 false
+JINHANA274 group != null && group.getSelected() != null
+JINHANB274 group != null
+JINHANA275 group != null && group.getSelected() != null
+JINHANB275 group.getSelected() != null
+JINHANA276 !cmd.hasOption(option) && !selected
+JINHANB276 !cmd.hasOption(option) == !selected
+JINHANA277 !cmd.hasOption(option) && !selected
+JINHANB277 false
+JINHANA278 !cmd.hasOption(option) && !selected
+JINHANB278 !cmd.hasOption(option)
+JINHANA279 !cmd.hasOption(option) && !selected
+JINHANB279 !selected
+JINHANA280 opt.hasArg()
+JINHANB280 false
+JINHANA281 opt.hasArg()
+JINHANB281 true
+JINHANA282 opt.getValues() == null
+JINHANB282 false
+JINHANA283 0
+JINHANB283 1
+JINHANA284 0
+JINHANB284 -1
+JINHANA285 opt.getValues().length == 0
+JINHANB285 opt.getValues().length <= 0
+JINHANA286 opt.getValues().length == 0
+JINHANB286 opt.getValues().length >= 0
+JINHANA287 opt.getValues().length == 0
+JINHANB287 false
+JINHANA288 opt.getValues() == null || opt.getValues().length == 0
+JINHANB288 opt.getValues() == null != (opt.getValues().length == 0)
+JINHANA289 opt.getValues() == null || opt.getValues().length == 0
+JINHANB289 opt.getValues() == null
+JINHANA290 opt.getValues() == null || opt.getValues().length == 0
+JINHANB290 opt.getValues().length == 0
+JINHANA291 opt.getValues() == null || opt.getValues().length == 0
+JINHANB291 true
+JINHANA292 opt.addValueForProcessing(value)
+JINHANB292 NOOP
+JINHANA293 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)
+JINHANB293 "yes".equalsIgnoreCase(value) != "true".equalsIgnoreCase(value)
+JINHANA294 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)
+JINHANB294 "yes".equalsIgnoreCase(value)
+JINHANA295 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)
+JINHANB295 "true".equalsIgnoreCase(value)
+JINHANA296 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)
+JINHANB296 true
+JINHANA297 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value)
+JINHANB297 ("yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)) != "1".equalsIgnoreCase(value)
+JINHANA298 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value)
+JINHANB298 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)
+JINHANA299 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value)
+JINHANB299 "1".equalsIgnoreCase(value)
+JINHANA300 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value)
+JINHANB300 true
+JINHANA301 cmd.addOption(opt)
+JINHANB301 NOOP
+JINHANA302 updateRequiredOptions(opt)
+JINHANB302 NOOP
+JINHANA303 getRequiredOptions().isEmpty()
+JINHANB303 false
+JINHANA304 getRequiredOptions().isEmpty()
+JINHANB304 true
+JINHANA305 getOptions().hasOption(str) && str.startsWith("-")
+JINHANB305 getOptions().hasOption(str) == str.startsWith("-")
+JINHANA306 getOptions().hasOption(str) && str.startsWith("-")
+JINHANB306 false
+JINHANA307 getOptions().hasOption(str) && str.startsWith("-")
+JINHANB307 getOptions().hasOption(str)
+JINHANA308 getOptions().hasOption(str) && str.startsWith("-")
+JINHANB308 str.startsWith("-")
+JINHANA309 iter.previous()
+JINHANB309 NOOP
+JINHANA310 opt.addValueForProcessing(Util.stripLeadingAndTrailingQuotes(str))
+JINHANB310 NOOP
+JINHANA311 iter.previous()
+JINHANB311 NOOP
+JINHANA312 opt.getValues() == null
+JINHANB312 false
+JINHANA313 opt.getValues() == null && !opt.hasOptionalArg()
+JINHANB313 opt.getValues() == null == !opt.hasOptionalArg()
+JINHANA314 opt.getValues() == null && !opt.hasOptionalArg()
+JINHANB314 false
+JINHANA315 opt.getValues() == null && !opt.hasOptionalArg()
+JINHANB315 opt.getValues() == null
+JINHANA316 opt.getValues() == null && !opt.hasOptionalArg()
+JINHANB316 !opt.hasOptionalArg()
+JINHANA317 hasOption
+JINHANB317 false
+JINHANA318 hasOption
+JINHANB318 true
+JINHANA319 updateRequiredOptions(opt)
+JINHANB319 NOOP
+JINHANA320 opt.hasArg()
+JINHANB320 false
+JINHANA321 opt.hasArg()
+JINHANB321 true
+JINHANA322 processArgs(opt, iter)
+JINHANB322 NOOP
+JINHANA323 cmd.addOption(opt)
+JINHANB323 NOOP
+JINHANA324 opt.isRequired()
+JINHANB324 false
+JINHANA325 opt.isRequired()
+JINHANB325 true
+JINHANA326 getRequiredOptions().remove(opt.getKey())
+JINHANB326 NOOP
+JINHANA327 getOptions().getOptionGroup(opt) != null
+JINHANB327 true
+JINHANA328 group.isRequired()
+JINHANB328 false
+JINHANA329 group.isRequired()
+JINHANB329 true
+JINHANA330 getRequiredOptions().remove(group)
+JINHANB330 NOOP
+JINHANA331 group.setSelected(opt)
+JINHANB331 NOOP
+JINHANA332 group.isRequired()
+JINHANB332 false
+JINHANA333 group.isRequired()
+JINHANB333 true
+JINHANA334 requiredOpts.add(group)
+JINHANB334 NOOP
+JINHANA335 false
+JINHANB335 true
+JINHANA336 option.setRequired(false)
+JINHANB336 NOOP
+JINHANA337 addOption(option)
+JINHANB337 NOOP
+JINHANA338 optionGroups.put(option.getKey(), group)
+JINHANB338 NOOP
+JINHANA339 addOption(opt, null, hasArg, description)
+JINHANB339 NOOP
+JINHANA340 addOption(new Option(opt, longOpt, hasArg, description))
+JINHANB340 NOOP
+JINHANA341 opt.hasLongOpt()
+JINHANB341 false
+JINHANA342 opt.hasLongOpt()
+JINHANB342 true
+JINHANA343 longOpts.put(opt.getLongOpt(), opt)
+JINHANB343 NOOP
+JINHANA344 opt.isRequired()
+JINHANB344 false
+JINHANA345 opt.isRequired()
+JINHANB345 true
+JINHANA346 requiredOpts.contains(key)
+JINHANB346 false
+JINHANA347 requiredOpts.contains(key)
+JINHANB347 true
+JINHANA348 requiredOpts.remove(requiredOpts.indexOf(key))
+JINHANB348 NOOP
+JINHANA349 requiredOpts.add(key)
+JINHANB349 NOOP
+JINHANA350 shortOpts.put(key, opt)
+JINHANB350 NOOP
+JINHANA351 opt = Util.stripLeadingHyphens(opt)
+JINHANB351 NOOP
+JINHANA352 shortOpts.containsKey(opt)
+JINHANB352 false
+JINHANA353 shortOpts.containsKey(opt)
+JINHANB353 true
+JINHANA354 opt = Util.stripLeadingHyphens(opt)
+JINHANB354 NOOP
+JINHANA355 longOpt.startsWith(opt)
+JINHANB355 false
+JINHANA356 longOpt.startsWith(opt)
+JINHANB356 true
+JINHANA357 matchingOpts.add(longOpt)
+JINHANB357 NOOP
+JINHANA358 opt = Util.stripLeadingHyphens(opt)
+JINHANB358 NOOP
+JINHANA359 shortOpts.containsKey(opt) || longOpts.containsKey(opt)
+JINHANB359 shortOpts.containsKey(opt) != longOpts.containsKey(opt)
+JINHANA360 shortOpts.containsKey(opt) || longOpts.containsKey(opt)
+JINHANB360 shortOpts.containsKey(opt)
+JINHANA361 shortOpts.containsKey(opt) || longOpts.containsKey(opt)
+JINHANB361 longOpts.containsKey(opt)
+JINHANA362 shortOpts.containsKey(opt) || longOpts.containsKey(opt)
+JINHANB362 true
+JINHANA363 opt = Util.stripLeadingHyphens(opt)
+JINHANB363 NOOP
+JINHANA364 opt = Util.stripLeadingHyphens(opt)
+JINHANB364 NOOP
+JINHANA365 buf.append("[ Options: [ short ")
+JINHANB365 NOOP
+JINHANA366 buf.append(shortOpts.toString())
+JINHANB366 NOOP
+JINHANA367 buf.append(" ] [ long ")
+JINHANB367 NOOP
+JINHANA368 buf.append(longOpts)
+JINHANB368 NOOP
+JINHANA369 buf.append(" ]")
+JINHANB369 NOOP
+JINHANA370 System.err.println("Exception found converting " + opt + " to desired type: " + pe.getMessage())
+JINHANB370 NOOP
+JINHANA371 option == null
+JINHANB371 false
+JINHANA372 res == null
+JINHANB372 false
+JINHANA373 values == null
+JINHANB373 false
+JINHANA374 0
+JINHANB374 1
+JINHANA375 0
+JINHANB375 -1
+JINHANA376 opt.equals(option.getOpt()) || opt.equals(option.getLongOpt())
+JINHANB376 opt.equals(option.getOpt()) != opt.equals(option.getLongOpt())
+JINHANA377 opt.equals(option.getOpt()) || opt.equals(option.getLongOpt())
+JINHANB377 opt.equals(option.getOpt())
+JINHANA378 opt.equals(option.getOpt()) || opt.equals(option.getLongOpt())
+JINHANB378 opt.equals(option.getLongOpt())
+JINHANA379 opt.equals(option.getOpt()) || opt.equals(option.getLongOpt())
+JINHANB379 true
+JINHANA380 values.addAll(option.getValuesList())
+JINHANB380 NOOP
+JINHANA381 values.isEmpty()
+JINHANB381 false
+JINHANA382 values.isEmpty()
+JINHANB382 true
+JINHANA383 opt = Util.stripLeadingHyphens(opt)
+JINHANB383 NOOP
+JINHANA384 opt.equals(option.getOpt())
+JINHANB384 false
+JINHANA385 opt.equals(option.getOpt())
+JINHANB385 true
+JINHANA386 opt.equals(option.getLongOpt())
+JINHANB386 false
+JINHANA387 opt.equals(option.getLongOpt())
+JINHANB387 true
+JINHANA388 answer != null
+JINHANB388 true
+JINHANA389 opt.equals(option.getOpt()) || opt.equals(option.getLongOpt())
+JINHANB389 opt.equals(option.getOpt()) != opt.equals(option.getLongOpt())
+JINHANA390 opt.equals(option.getOpt()) || opt.equals(option.getLongOpt())
+JINHANB390 opt.equals(option.getOpt())
+JINHANA391 opt.equals(option.getOpt()) || opt.equals(option.getLongOpt())
+JINHANB391 opt.equals(option.getLongOpt())
+JINHANA392 opt.equals(option.getOpt()) || opt.equals(option.getLongOpt())
+JINHANB392 true
+JINHANA393 2
+JINHANB393 0
+JINHANA394 2
+JINHANB394 -2
+JINHANA395 values.size() >= 2
+JINHANB395 values.size() == 2
+JINHANA396 values.size() >= 2
+JINHANB396 values.size() > 2
+JINHANA397 values.size() >= 2
+JINHANB397 true
+JINHANA398 0
+JINHANB398 1
+JINHANA399 0
+JINHANB399 -1
+JINHANA400 1
+JINHANB400 0
+JINHANA401 1
+JINHANB401 -1
+JINHANA402 props.put(values.get(0), values.get(1))
+JINHANB402 NOOP
+JINHANA403 1
+JINHANB403 0
+JINHANA404 1
+JINHANB404 -1
+JINHANA405 values.size() == 1
+JINHANB405 values.size() <= 1
+JINHANA406 values.size() == 1
+JINHANB406 values.size() >= 1
+JINHANA407 values.size() == 1
+JINHANB407 false
+JINHANA408 0
+JINHANB408 1
+JINHANA409 0
+JINHANB409 -1
+JINHANA410 props.put(values.get(0), "true")
+JINHANB410 NOOP
+JINHANA411 args.toArray(answer)
+JINHANB411 NOOP
+JINHANA412 args.add(arg)
+JINHANB412 NOOP
+JINHANA413 options.add(opt)
+JINHANB413 NOOP
+JINHANA414 this.missingOptions = missingOptions
+JINHANB414 NOOP
+JINHANA415 1
+JINHANB415 0
+JINHANA416 1
+JINHANB416 -1
+JINHANA417 missingOptions.size() == 1
+JINHANB417 missingOptions.size() <= 1
+JINHANA418 missingOptions.size() == 1
+JINHANB418 missingOptions.size() >= 1
+JINHANA419 missingOptions.size() == 1
+JINHANB419 false
+JINHANA420 buff.append(missingOptions.size() == 1 ? "" : "s")
+JINHANB420 NOOP
+JINHANA421 buff.append(": ")
+JINHANB421 NOOP
+JINHANA422 buff.append(it.next())
+JINHANB422 NOOP
+JINHANA423 it.hasNext()
+JINHANB423 false
+JINHANA424 it.hasNext()
+JINHANB424 true
+JINHANA425 buff.append(", ")
+JINHANB425 NOOP
+JINHANA426 false
+JINHANB426 true
+JINHANA427 this.options = options
+JINHANB427 NOOP
+JINHANA428 this.stopAtNonOption = stopAtNonOption
+JINHANB428 NOOP
+JINHANA429 false
+JINHANB429 true
+JINHANA430 skipParsing = false
+JINHANB430 NOOP
+JINHANA431 currentOption = null
+JINHANB431 NOOP
+JINHANA432 expectedOpts = new ArrayList(options.getRequiredOptions())
+JINHANB432 NOOP
+JINHANA433 group.setSelected(null)
+JINHANB433 NOOP
+JINHANA434 cmd = new CommandLine()
+JINHANB434 NOOP
+JINHANA435 arguments != null
+JINHANB435 true
+JINHANA436 0
+JINHANB436 1
+JINHANA437 0
+JINHANB437 -1
+JINHANA438 i < arguments.length
+JINHANB438 i != arguments.length
+JINHANA439 i < arguments.length
+JINHANB439 i <= arguments.length
+JINHANA440 i < arguments.length
+JINHANB440 false
+JINHANA441 handleToken(arguments[i])
+JINHANB441 NOOP
+JINHANA442 checkRequiredArgs()
+JINHANB442 NOOP
+JINHANA443 handleProperties(properties)
+JINHANB443 NOOP
+JINHANA444 checkRequiredOptions()
+JINHANB444 NOOP
+JINHANA445 properties == null
+JINHANB445 false
+JINHANA446 opt == null
+JINHANB446 false
+JINHANA447 group != null
+JINHANB447 true
+JINHANA448 group.getSelected() != null
+JINHANB448 true
+JINHANA449 group != null && group.getSelected() != null
+JINHANB449 group != null == (group.getSelected() != null)
+JINHANA450 group != null && group.getSelected() != null
+JINHANB450 false
+JINHANA451 group != null && group.getSelected() != null
+JINHANB451 group != null
+JINHANA452 group != null && group.getSelected() != null
+JINHANB452 group.getSelected() != null
+JINHANA453 !cmd.hasOption(option) && !selected
+JINHANB453 !cmd.hasOption(option) == !selected
+JINHANA454 !cmd.hasOption(option) && !selected
+JINHANB454 false
+JINHANA455 !cmd.hasOption(option) && !selected
+JINHANB455 !cmd.hasOption(option)
+JINHANA456 !cmd.hasOption(option) && !selected
+JINHANB456 !selected
+JINHANA457 opt.hasArg()
+JINHANB457 false
+JINHANA458 opt.hasArg()
+JINHANB458 true
+JINHANA459 opt.getValues() == null
+JINHANB459 false
+JINHANA460 0
+JINHANB460 1
+JINHANA461 0
+JINHANB461 -1
+JINHANA462 opt.getValues().length == 0
+JINHANB462 opt.getValues().length <= 0
+JINHANA463 opt.getValues().length == 0
+JINHANB463 opt.getValues().length >= 0
+JINHANA464 opt.getValues().length == 0
+JINHANB464 false
+JINHANA465 opt.getValues() == null || opt.getValues().length == 0
+JINHANB465 opt.getValues() == null != (opt.getValues().length == 0)
+JINHANA466 opt.getValues() == null || opt.getValues().length == 0
+JINHANB466 opt.getValues() == null
+JINHANA467 opt.getValues() == null || opt.getValues().length == 0
+JINHANB467 opt.getValues().length == 0
+JINHANA468 opt.getValues() == null || opt.getValues().length == 0
+JINHANB468 true
+JINHANA469 opt.addValueForProcessing(value)
+JINHANB469 NOOP
+JINHANA470 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)
+JINHANB470 "yes".equalsIgnoreCase(value) != "true".equalsIgnoreCase(value)
+JINHANA471 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)
+JINHANB471 "yes".equalsIgnoreCase(value)
+JINHANA472 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)
+JINHANB472 "true".equalsIgnoreCase(value)
+JINHANA473 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)
+JINHANB473 true
+JINHANA474 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value)
+JINHANB474 ("yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)) != "1".equalsIgnoreCase(value)
+JINHANA475 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value)
+JINHANB475 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value)
+JINHANA476 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value)
+JINHANB476 "1".equalsIgnoreCase(value)
+JINHANA477 "yes".equalsIgnoreCase(value) || "true".equalsIgnoreCase(value) || "1".equalsIgnoreCase(value)
+JINHANB477 true
+JINHANA478 handleOption(opt)
+JINHANB478 NOOP
+JINHANA479 currentOption = null
+JINHANB479 NOOP
+JINHANA480 expectedOpts.isEmpty()
+JINHANB480 false
+JINHANA481 expectedOpts.isEmpty()
+JINHANB481 true
+JINHANA482 currentOption != null
+JINHANB482 true
+JINHANA483 currentOption != null && currentOption.requiresArg()
+JINHANB483 currentOption != null == currentOption.requiresArg()
+JINHANA484 currentOption != null && currentOption.requiresArg()
+JINHANB484 false
+JINHANA485 currentOption != null && currentOption.requiresArg()
+JINHANB485 currentOption != null
+JINHANA486 currentOption != null && currentOption.requiresArg()
+JINHANB486 currentOption.requiresArg()
+JINHANA487 currentToken = token
+JINHANB487 NOOP
+JINHANA488 skipParsing
+JINHANB488 false
+JINHANA489 skipParsing
+JINHANB489 true
+JINHANA490 cmd.addArg(token)
+JINHANB490 NOOP
+JINHANA491 "--".equals(token)
+JINHANB491 false
+JINHANA492 "--".equals(token)
+JINHANB492 true
+JINHANA493 true
+JINHANB493 false
+JINHANA494 skipParsing = true
+JINHANB494 NOOP
+JINHANA495 currentOption != null
+JINHANB495 true
+JINHANA496 currentOption != null && currentOption.acceptsArg()
+JINHANB496 currentOption != null == currentOption.acceptsArg()
+JINHANA497 currentOption != null && currentOption.acceptsArg()
+JINHANB497 false
+JINHANA498 currentOption != null && currentOption.acceptsArg()
+JINHANB498 currentOption != null
+JINHANA499 currentOption != null && currentOption.acceptsArg()
+JINHANB499 currentOption.acceptsArg()
+JINHANA500 currentOption != null && currentOption.acceptsArg() && isArgument(token)
+JINHANB500 (currentOption != null && currentOption.acceptsArg()) == isArgument(token)
+JINHANA501 currentOption != null && currentOption.acceptsArg() && isArgument(token)
+JINHANB501 false
+JINHANA502 currentOption != null && currentOption.acceptsArg() && isArgument(token)
+JINHANB502 currentOption != null && currentOption.acceptsArg()
+JINHANA503 currentOption != null && currentOption.acceptsArg() && isArgument(token)
+JINHANB503 isArgument(token)
+JINHANA504 currentOption.addValueForProcessing(Util.stripLeadingAndTrailingQuotes(token))
+JINHANB504 NOOP
+JINHANA505 token.startsWith("--")
+JINHANB505 false
+JINHANA506 token.startsWith("--")
+JINHANB506 true
+JINHANA507 handleLongOption(token)
+JINHANB507 NOOP
+JINHANA508 token.startsWith("-") && !"-".equals(token)
+JINHANB508 token.startsWith("-") == !"-".equals(token)
+JINHANA509 token.startsWith("-") && !"-".equals(token)
+JINHANB509 false
+JINHANA510 token.startsWith("-") && !"-".equals(token)
+JINHANB510 token.startsWith("-")
+JINHANA511 token.startsWith("-") && !"-".equals(token)
+JINHANB511 !"-".equals(token)
+JINHANA512 handleShortAndLongOption(token)
+JINHANB512 NOOP
+JINHANA513 handleUnknownToken(token)
+JINHANB513 NOOP
+JINHANA514 currentOption != null
+JINHANB514 true
+JINHANA515 currentOption != null && !currentOption.acceptsArg()
+JINHANB515 currentOption != null == !currentOption.acceptsArg()
+JINHANA516 currentOption != null && !currentOption.acceptsArg()
+JINHANB516 false
+JINHANA517 currentOption != null && !currentOption.acceptsArg()
+JINHANB517 currentOption != null
+JINHANA518 currentOption != null && !currentOption.acceptsArg()
+JINHANB518 !currentOption.acceptsArg()
+JINHANA519 currentOption = null
+JINHANB519 NOOP
+JINHANA520 !isOption(token) || isNegativeNumber(token)
+JINHANB520 !isOption(token) != isNegativeNumber(token)
+JINHANA521 !isOption(token) || isNegativeNumber(token)
+JINHANB521 !isOption(token)
+JINHANA522 !isOption(token) || isNegativeNumber(token)
+JINHANB522 isNegativeNumber(token)
+JINHANA523 !isOption(token) || isNegativeNumber(token)
+JINHANB523 true
+JINHANA524 Double.parseDouble(token)
+JINHANB524 NOOP
+JINHANA525 true
+JINHANB525 false
+JINHANA526 false
+JINHANB526 true
+JINHANA527 isLongOption(token) || isShortOption(token)
+JINHANB527 isLongOption(token) != isShortOption(token)
+JINHANA528 isLongOption(token) || isShortOption(token)
+JINHANB528 isLongOption(token)
+JINHANA529 isLongOption(token) || isShortOption(token)
+JINHANB529 isShortOption(token)
+JINHANA530 isLongOption(token) || isShortOption(token)
+JINHANB530 true
+JINHANA531 2
+JINHANB531 0
+JINHANA532 2
+JINHANB532 -2
+JINHANA533 token.length() >= 2
+JINHANB533 token.length() == 2
+JINHANA534 token.length() >= 2
+JINHANB534 token.length() > 2
+JINHANA535 token.length() >= 2
+JINHANB535 true
+JINHANA536 token.startsWith("-") && token.length() >= 2
+JINHANB536 token.startsWith("-") == token.length() >= 2
+JINHANA537 token.startsWith("-") && token.length() >= 2
+JINHANB537 false
+JINHANA538 token.startsWith("-") && token.length() >= 2
+JINHANB538 token.startsWith("-")
+JINHANA539 token.startsWith("-") && token.length() >= 2
+JINHANB539 token.length() >= 2
+JINHANA540 1
+JINHANB540 0
+JINHANA541 1
+JINHANB541 -1
+JINHANA542 2
+JINHANB542 0
+JINHANA543 2
+JINHANB543 -2
+JINHANA544 token.startsWith("-") && token.length() >= 2 && options.hasShortOption(token.substring(1, 2))
+JINHANB544 (token.startsWith("-") && token.length() >= 2) == options.hasShortOption(token.substring(1, 2))
+JINHANA545 token.startsWith("-") && token.length() >= 2 && options.hasShortOption(token.substring(1, 2))
+JINHANB545 false
+JINHANA546 token.startsWith("-") && token.length() >= 2 && options.hasShortOption(token.substring(1, 2))
+JINHANB546 token.startsWith("-") && token.length() >= 2
+JINHANA547 token.startsWith("-") && token.length() >= 2 && options.hasShortOption(token.substring(1, 2))
+JINHANB547 options.hasShortOption(token.substring(1, 2))
+JINHANA548 1
+JINHANB548 0
+JINHANA549 1
+JINHANB549 -1
+JINHANA550 token.length() == 1
+JINHANB550 token.length() <= 1
+JINHANA551 token.length() == 1
+JINHANB551 token.length() >= 1
+JINHANA552 token.length() == 1
+JINHANB552 false
+JINHANA553 !token.startsWith("-") || token.length() == 1
+JINHANB553 !token.startsWith("-") != (token.length() == 1)
+JINHANA554 !token.startsWith("-") || token.length() == 1
+JINHANB554 !token.startsWith("-")
+JINHANA555 !token.startsWith("-") || token.length() == 1
+JINHANB555 token.length() == 1
+JINHANA556 !token.startsWith("-") || token.length() == 1
+JINHANB556 true
+JINHANA557 false
+JINHANB557 true
+JINHANA558 -1
+JINHANB558 0
+JINHANA559 -1
+JINHANB559 1
+JINHANA560 pos == -1
+JINHANB560 pos <= -1
+JINHANA561 pos == -1
+JINHANB561 pos >= -1
+JINHANA562 pos == -1
+JINHANB562 false
+JINHANA563 0
+JINHANB563 1
+JINHANA564 0
+JINHANB564 -1
+JINHANA565 options.getMatchingOptions(t).isEmpty()
+JINHANB565 false
+JINHANA566 options.getMatchingOptions(t).isEmpty()
+JINHANB566 true
+JINHANA567 true
+JINHANB567 false
+JINHANA568 getLongPrefix(token) != null
+JINHANB568 true
+JINHANA569 getLongPrefix(token) != null && !token.startsWith("--")
+JINHANB569 getLongPrefix(token) != null == !token.startsWith("--")
+JINHANA570 getLongPrefix(token) != null && !token.startsWith("--")
+JINHANB570 false
+JINHANA571 getLongPrefix(token) != null && !token.startsWith("--")
+JINHANB571 getLongPrefix(token) != null
+JINHANA572 getLongPrefix(token) != null && !token.startsWith("--")
+JINHANB572 !token.startsWith("--")
+JINHANA573 true
+JINHANB573 false
+JINHANA574 false
+JINHANB574 true
+JINHANA575 1
+JINHANB575 0
+JINHANA576 1
+JINHANB576 -1
+JINHANA577 token.length() > 1
+JINHANB577 token.length() != 1
+JINHANA578 token.length() > 1
+JINHANB578 token.length() >= 1
+JINHANA579 token.length() > 1
+JINHANB579 false
+JINHANA580 token.startsWith("-") && token.length() > 1
+JINHANB580 token.startsWith("-") == token.length() > 1
+JINHANA581 token.startsWith("-") && token.length() > 1
+JINHANB581 false
+JINHANA582 token.startsWith("-") && token.length() > 1
+JINHANB582 token.startsWith("-")
+JINHANA583 token.startsWith("-") && token.length() > 1
+JINHANB583 token.length() > 1
+JINHANA584 token.startsWith("-") && token.length() > 1 && !stopAtNonOption
+JINHANB584 (token.startsWith("-") && token.length() > 1) == !stopAtNonOption
+JINHANA585 token.startsWith("-") && token.length() > 1 && !stopAtNonOption
+JINHANB585 false
+JINHANA586 token.startsWith("-") && token.length() > 1 && !stopAtNonOption
+JINHANB586 token.startsWith("-") && token.length() > 1
+JINHANA587 token.startsWith("-") && token.length() > 1 && !stopAtNonOption
+JINHANB587 !stopAtNonOption
+JINHANA588 cmd.addArg(token)
+JINHANB588 NOOP
+JINHANA589 stopAtNonOption
+JINHANB589 false
+JINHANA590 stopAtNonOption
+JINHANB590 true
+JINHANA591 true
+JINHANB591 false
+JINHANA592 skipParsing = true
+JINHANB592 NOOP
+JINHANA593 -1
+JINHANB593 0
+JINHANA594 -1
+JINHANB594 1
+JINHANA595 token.indexOf('=') == -1
+JINHANB595 token.indexOf('=') <= -1
+JINHANA596 token.indexOf('=') == -1
+JINHANB596 token.indexOf('=') >= -1
+JINHANA597 token.indexOf('=') == -1
+JINHANB597 false
+JINHANA598 handleLongOptionWithoutEqual(token)
+JINHANB598 NOOP
+JINHANA599 handleLongOptionWithEqual(token)
+JINHANB599 NOOP
+JINHANA600 matchingOpts.isEmpty()
+JINHANB600 false
+JINHANA601 matchingOpts.isEmpty()
+JINHANB601 true
+JINHANA602 handleUnknownToken(currentToken)
+JINHANB602 NOOP
+JINHANA603 1
+JINHANB603 0
+JINHANA604 1
+JINHANB604 -1
+JINHANA605 matchingOpts.size() > 1
+JINHANB605 matchingOpts.size() != 1
+JINHANA606 matchingOpts.size() > 1
+JINHANB606 matchingOpts.size() >= 1
+JINHANA607 matchingOpts.size() > 1
+JINHANB607 false
+JINHANA608 0
+JINHANB608 1
+JINHANA609 0
+JINHANB609 -1
+JINHANA610 handleOption(options.getOption((String)matchingOpts.get(0)))
+JINHANB610 NOOP
+JINHANA611 1
+JINHANB611 0
+JINHANA612 1
+JINHANB612 -1
+JINHANA613 pos + 1
+JINHANB613 pos % 1
+JINHANA614 pos + 1
+JINHANB614 pos * 1
+JINHANA615 pos + 1
+JINHANB615 pos - 1
+JINHANA616 pos + 1
+JINHANB616 pos / 1
+JINHANA617 0
+JINHANB617 1
+JINHANA618 0
+JINHANB618 -1
+JINHANA619 matchingOpts.isEmpty()
+JINHANB619 false
+JINHANA620 matchingOpts.isEmpty()
+JINHANB620 true
+JINHANA621 handleUnknownToken(currentToken)
+JINHANB621 NOOP
+JINHANA622 1
+JINHANB622 0
+JINHANA623 1
+JINHANB623 -1
+JINHANA624 matchingOpts.size() > 1
+JINHANB624 matchingOpts.size() != 1
+JINHANA625 matchingOpts.size() > 1
+JINHANB625 matchingOpts.size() >= 1
+JINHANA626 matchingOpts.size() > 1
+JINHANB626 false
+JINHANA627 0
+JINHANB627 1
+JINHANA628 0
+JINHANB628 -1
+JINHANA629 option.acceptsArg()
+JINHANB629 false
+JINHANA630 option.acceptsArg()
+JINHANB630 true
+JINHANA631 handleOption(option)
+JINHANB631 NOOP
+JINHANA632 currentOption.addValueForProcessing(value)
+JINHANB632 NOOP
+JINHANA633 currentOption = null
+JINHANB633 NOOP
+JINHANA634 handleUnknownToken(currentToken)
+JINHANB634 NOOP
+JINHANA635 1
+JINHANB635 0
+JINHANA636 1
+JINHANB636 -1
+JINHANA637 t.length() == 1
+JINHANB637 t.length() <= 1
+JINHANA638 t.length() == 1
+JINHANB638 t.length() >= 1
+JINHANA639 t.length() == 1
+JINHANB639 false
+JINHANA640 options.hasShortOption(t)
+JINHANB640 false
+JINHANA641 options.hasShortOption(t)
+JINHANB641 true
+JINHANA642 handleOption(options.getOption(t))
+JINHANB642 NOOP
+JINHANA643 handleUnknownToken(token)
+JINHANB643 NOOP
+JINHANA644 -1
+JINHANB644 0
+JINHANA645 -1
+JINHANB645 1
+JINHANA646 pos == -1
+JINHANB646 pos <= -1
+JINHANA647 pos == -1
+JINHANB647 pos >= -1
+JINHANA648 pos == -1
+JINHANB648 false
+JINHANA649 options.hasShortOption(t)
+JINHANB649 false
+JINHANA650 options.hasShortOption(t)
+JINHANB650 true
+JINHANA651 handleOption(options.getOption(t))
+JINHANB651 NOOP
+JINHANA652 options.getMatchingOptions(t).isEmpty()
+JINHANB652 false
+JINHANA653 options.getMatchingOptions(t).isEmpty()
+JINHANB653 true
+JINHANA654 handleLongOptionWithoutEqual(token)
+JINHANB654 NOOP
+JINHANA655 opt != null
+JINHANB655 true
+JINHANA656 opt != null && options.getOption(opt).acceptsArg()
+JINHANB656 opt != null == options.getOption(opt).acceptsArg()
+JINHANA657 opt != null && options.getOption(opt).acceptsArg()
+JINHANB657 false
+JINHANA658 opt != null && options.getOption(opt).acceptsArg()
+JINHANB658 opt != null
+JINHANA659 opt != null && options.getOption(opt).acceptsArg()
+JINHANB659 options.getOption(opt).acceptsArg()
+JINHANA660 handleOption(options.getOption(opt))
+JINHANB660 NOOP
+JINHANA661 currentOption.addValueForProcessing(t.substring(opt.length()))
+JINHANB661 NOOP
+JINHANA662 currentOption = null
+JINHANB662 NOOP
+JINHANA663 isJavaProperty(t)
+JINHANB663 false
+JINHANA664 isJavaProperty(t)
+JINHANB664 true
+JINHANA665 0
+JINHANB665 1
+JINHANA666 0
+JINHANB666 -1
+JINHANA667 1
+JINHANB667 0
+JINHANA668 1
+JINHANB668 -1
+JINHANA669 handleOption(options.getOption(t.substring(0, 1)))
+JINHANB669 NOOP
+JINHANA670 1
+JINHANB670 0
+JINHANA671 1
+JINHANB671 -1
+JINHANA672 currentOption.addValueForProcessing(t.substring(1))
+JINHANB672 NOOP
+JINHANA673 currentOption = null
+JINHANB673 NOOP
+JINHANA674 handleConcatenatedOptions(token)
+JINHANB674 NOOP
+JINHANA675 0
+JINHANB675 1
+JINHANA676 0
+JINHANB676 -1
+JINHANA677 1
+JINHANB677 0
+JINHANA678 1
+JINHANB678 -1
+JINHANA679 pos + 1
+JINHANB679 pos % 1
+JINHANA680 pos + 1
+JINHANB680 pos * 1
+JINHANA681 pos + 1
+JINHANB681 pos - 1
+JINHANA682 pos + 1
+JINHANB682 pos / 1
+JINHANA683 1
+JINHANB683 0
+JINHANA684 1
+JINHANB684 -1
+JINHANA685 opt.length() == 1
+JINHANB685 opt.length() <= 1
+JINHANA686 opt.length() == 1
+JINHANB686 opt.length() >= 1
+JINHANA687 opt.length() == 1
+JINHANB687 false
+JINHANA688 option != null
+JINHANB688 true
+JINHANA689 option != null && option.acceptsArg()
+JINHANB689 option != null == option.acceptsArg()
+JINHANA690 option != null && option.acceptsArg()
+JINHANB690 false
+JINHANA691 option != null && option.acceptsArg()
+JINHANB691 option != null
+JINHANA692 option != null && option.acceptsArg()
+JINHANB692 option.acceptsArg()
+JINHANA693 handleOption(option)
+JINHANB693 NOOP
+JINHANA694 currentOption.addValueForProcessing(value)
+JINHANB694 NOOP
+JINHANA695 currentOption = null
+JINHANB695 NOOP
+JINHANA696 handleUnknownToken(token)
+JINHANB696 NOOP
+JINHANA697 isJavaProperty(opt)
+JINHANB697 false
+JINHANA698 isJavaProperty(opt)
+JINHANB698 true
+JINHANA699 0
+JINHANB699 1
+JINHANA700 0
+JINHANB700 -1
+JINHANA701 1
+JINHANB701 0
+JINHANA702 1
+JINHANB702 -1
+JINHANA703 handleOption(options.getOption(opt.substring(0, 1)))
+JINHANB703 NOOP
+JINHANA704 1
+JINHANB704 0
+JINHANA705 1
+JINHANB705 -1
+JINHANA706 currentOption.addValueForProcessing(opt.substring(1))
+JINHANB706 NOOP
+JINHANA707 currentOption.addValueForProcessing(value)
+JINHANB707 NOOP
+JINHANA708 currentOption = null
+JINHANB708 NOOP
+JINHANA709 handleLongOptionWithEqual(token)
+JINHANB709 NOOP
+JINHANA710 2
+JINHANB710 0
+JINHANA711 2
+JINHANB711 -2
+JINHANA712 t.length() - 2
+JINHANB712 t.length() % 2
+JINHANA713 t.length() - 2
+JINHANB713 t.length() * 2
+JINHANA714 t.length() - 2
+JINHANB714 t.length() + 2
+JINHANA715 t.length() - 2
+JINHANB715 t.length() / 2
+JINHANA716 1
+JINHANB716 0
+JINHANA717 1
+JINHANB717 -1
+JINHANA718 i > 1
+JINHANB718 i != 1
+JINHANA719 i > 1
+JINHANB719 i >= 1
+JINHANA720 i > 1
+JINHANB720 false
+JINHANA721 0
+JINHANB721 1
+JINHANA722 0
+JINHANB722 -1
+JINHANA723 options.hasLongOption(prefix)
+JINHANB723 false
+JINHANA724 options.hasLongOption(prefix)
+JINHANB724 true
+JINHANA725 opt = prefix
+JINHANB725 NOOP
+JINHANA726 0
+JINHANB726 1
+JINHANA727 0
+JINHANB727 -1
+JINHANA728 1
+JINHANB728 0
+JINHANA729 1
+JINHANB729 -1
+JINHANA730 option != null
+JINHANB730 true
+JINHANA731 2
+JINHANB731 0
+JINHANA732 2
+JINHANB732 -2
+JINHANA733 option.getArgs() >= 2
+JINHANB733 option.getArgs() == 2
+JINHANA734 option.getArgs() >= 2
+JINHANB734 option.getArgs() > 2
+JINHANA735 option.getArgs() >= 2
+JINHANB735 true
+JINHANA736 option.getArgs() == Option.UNLIMITED_VALUES
+JINHANB736 option.getArgs() <= Option.UNLIMITED_VALUES
+JINHANA737 option.getArgs() == Option.UNLIMITED_VALUES
+JINHANB737 option.getArgs() >= Option.UNLIMITED_VALUES
+JINHANA738 option.getArgs() == Option.UNLIMITED_VALUES
+JINHANB738 false
+JINHANA739 option.getArgs() >= 2 || option.getArgs() == Option.UNLIMITED_VALUES
+JINHANB739 option.getArgs() >= 2 != (option.getArgs() == Option.UNLIMITED_VALUES)
+JINHANA740 option.getArgs() >= 2 || option.getArgs() == Option.UNLIMITED_VALUES
+JINHANB740 option.getArgs() >= 2
+JINHANA741 option.getArgs() >= 2 || option.getArgs() == Option.UNLIMITED_VALUES
+JINHANB741 option.getArgs() == Option.UNLIMITED_VALUES
+JINHANA742 option.getArgs() >= 2 || option.getArgs() == Option.UNLIMITED_VALUES
+JINHANB742 true
+JINHANA743 option != null && (option.getArgs() >= 2 || option.getArgs() == Option.UNLIMITED_VALUES)
+JINHANB743 option != null == (option.getArgs() >= 2 || option.getArgs() == Option.UNLIMITED_VALUES)
+JINHANA744 option != null && (option.getArgs() >= 2 || option.getArgs() == Option.UNLIMITED_VALUES)
+JINHANB744 false
+JINHANA745 option != null && (option.getArgs() >= 2 || option.getArgs() == Option.UNLIMITED_VALUES)
+JINHANB745 option != null
+JINHANA746 option != null && (option.getArgs() >= 2 || option.getArgs() == Option.UNLIMITED_VALUES)
+JINHANB746 (option.getArgs() >= 2 || option.getArgs() == Option.UNLIMITED_VALUES)
+JINHANA747 checkRequiredArgs()
+JINHANB747 NOOP
+JINHANA748 option = (Option)option.clone()
+JINHANB748 NOOP
+JINHANA749 updateRequiredOptions(option)
+JINHANB749 NOOP
+JINHANA750 cmd.addOption(option)
+JINHANB750 NOOP
+JINHANA751 option.hasArg()
+JINHANB751 false
+JINHANA752 option.hasArg()
+JINHANB752 true
+JINHANA753 currentOption = option
+JINHANB753 NOOP
+JINHANA754 currentOption = null
+JINHANB754 NOOP
+JINHANA755 option.isRequired()
+JINHANB755 false
+JINHANA756 option.isRequired()
+JINHANB756 true
+JINHANA757 expectedOpts.remove(option.getKey())
+JINHANB757 NOOP
+JINHANA758 options.getOptionGroup(option) != null
+JINHANB758 true
+JINHANA759 group.isRequired()
+JINHANB759 false
+JINHANA760 group.isRequired()
+JINHANB760 true
+JINHANA761 expectedOpts.remove(group)
+JINHANB761 NOOP
+JINHANA762 group.setSelected(option)
+JINHANB762 NOOP
+JINHANA763 1
+JINHANB763 0
+JINHANA764 1
+JINHANB764 -1
+JINHANA765 i < token.length()
+JINHANB765 i != token.length()
+JINHANA766 i < token.length()
+JINHANB766 i <= token.length()
+JINHANA767 i < token.length()
+JINHANB767 false
+JINHANA768 options.hasOption(ch)
+JINHANB768 false
+JINHANA769 options.hasOption(ch)
+JINHANB769 true
+JINHANA770 handleOption(options.getOption(ch))
+JINHANB770 NOOP
+JINHANA771 currentOption != null
+JINHANB771 true
+JINHANA772 1
+JINHANB772 0
+JINHANA773 1
+JINHANB773 -1
+JINHANA774 i + 1
+JINHANB774 i % 1
+JINHANA775 i + 1
+JINHANB775 i * 1
+JINHANA776 i + 1
+JINHANB776 i - 1
+JINHANA777 i + 1
+JINHANB777 i / 1
+JINHANA778 token.length() != (i + 1)
+JINHANB778 token.length() < (i + 1)
+JINHANA779 token.length() != (i + 1)
+JINHANB779 token.length() > (i + 1)
+JINHANA780 token.length() != (i + 1)
+JINHANB780 true
+JINHANA781 currentOption != null && (token.length() != (i + 1))
+JINHANB781 currentOption != null == (token.length() != (i + 1))
+JINHANA782 currentOption != null && (token.length() != (i + 1))
+JINHANB782 false
+JINHANA783 currentOption != null && (token.length() != (i + 1))
+JINHANB783 currentOption != null
+JINHANA784 currentOption != null && (token.length() != (i + 1))
+JINHANB784 (token.length() != (i + 1))
+JINHANA785 1
+JINHANB785 0
+JINHANA786 1
+JINHANB786 -1
+JINHANA787 i + 1
+JINHANB787 i % 1
+JINHANA788 i + 1
+JINHANB788 i * 1
+JINHANA789 i + 1
+JINHANB789 i - 1
+JINHANA790 i + 1
+JINHANB790 i / 1
+JINHANA791 currentOption.addValueForProcessing(token.substring(i + 1))
+JINHANB791 NOOP
+JINHANA792 1
+JINHANB792 0
+JINHANA793 1
+JINHANB793 -1
+JINHANA794 i > 1
+JINHANB794 i != 1
+JINHANA795 i > 1
+JINHANB795 i >= 1
+JINHANA796 i > 1
+JINHANB796 false
+JINHANA797 stopAtNonOption && i > 1
+JINHANB797 stopAtNonOption == i > 1
+JINHANA798 stopAtNonOption && i > 1
+JINHANB798 false
+JINHANA799 stopAtNonOption && i > 1
+JINHANB799 stopAtNonOption
+JINHANA800 stopAtNonOption && i > 1
+JINHANB800 i > 1
+JINHANA801 handleUnknownToken(stopAtNonOption && i > 1 ? token.substring(i) : token)
+JINHANB801 NOOP
+JINHANA802 false
+JINHANB802 true
+JINHANA803 0
+JINHANB803 1
+JINHANA804 0
+JINHANB804 -1
+JINHANA805 i < arguments.length
+JINHANB805 i != arguments.length
+JINHANA806 i < arguments.length
+JINHANB806 i <= arguments.length
+JINHANA807 i < arguments.length
+JINHANB807 false
+JINHANA808 "--".equals(arg)
+JINHANB808 false
+JINHANA809 "--".equals(arg)
+JINHANB809 true
+JINHANA810 true
+JINHANB810 false
+JINHANA811 eatTheRest = true
+JINHANB811 NOOP
+JINHANA812 tokens.add("--")
+JINHANB812 NOOP
+JINHANA813 "-".equals(arg)
+JINHANB813 false
+JINHANA814 "-".equals(arg)
+JINHANB814 true
+JINHANA815 tokens.add("-")
+JINHANB815 NOOP
+JINHANA816 arg.startsWith("-")
+JINHANB816 false
+JINHANA817 arg.startsWith("-")
+JINHANB817 true
+JINHANA818 options.hasOption(opt)
+JINHANB818 false
+JINHANA819 options.hasOption(opt)
+JINHANB819 true
+JINHANA820 tokens.add(arg)
+JINHANB820 NOOP
+JINHANA821 -1
+JINHANB821 0
+JINHANA822 -1
+JINHANB822 1
+JINHANA823 opt.indexOf('=') != -1
+JINHANB823 opt.indexOf('=') < -1
+JINHANA824 opt.indexOf('=') != -1
+JINHANB824 opt.indexOf('=') > -1
+JINHANA825 opt.indexOf('=') != -1
+JINHANB825 true
+JINHANA826 0
+JINHANB826 1
+JINHANA827 0
+JINHANB827 -1
+JINHANA828 opt.indexOf('=') != -1 && options.hasOption(opt.substring(0, opt.indexOf('=')))
+JINHANB828 opt.indexOf('=') != -1 == options.hasOption(opt.substring(0, opt.indexOf('=')))
+JINHANA829 opt.indexOf('=') != -1 && options.hasOption(opt.substring(0, opt.indexOf('=')))
+JINHANB829 false
+JINHANA830 opt.indexOf('=') != -1 && options.hasOption(opt.substring(0, opt.indexOf('=')))
+JINHANB830 opt.indexOf('=') != -1
+JINHANA831 opt.indexOf('=') != -1 && options.hasOption(opt.substring(0, opt.indexOf('=')))
+JINHANB831 options.hasOption(opt.substring(0, opt.indexOf('=')))
+JINHANA832 0
+JINHANB832 1
+JINHANA833 0
+JINHANB833 -1
+JINHANA834 tokens.add(arg.substring(0, arg.indexOf('=')))
+JINHANB834 NOOP
+JINHANA835 1
+JINHANB835 0
+JINHANA836 1
+JINHANB836 -1
+JINHANA837 arg.indexOf('=') + 1
+JINHANB837 arg.indexOf('=') % 1
+JINHANA838 arg.indexOf('=') + 1
+JINHANB838 arg.indexOf('=') * 1
+JINHANA839 arg.indexOf('=') + 1
+JINHANB839 arg.indexOf('=') - 1
+JINHANA840 arg.indexOf('=') + 1
+JINHANB840 arg.indexOf('=') / 1
+JINHANA841 tokens.add(arg.substring(arg.indexOf('=') + 1))
+JINHANB841 NOOP
+JINHANA842 0
+JINHANB842 1
+JINHANA843 0
+JINHANB843 -1
+JINHANA844 2
+JINHANB844 0
+JINHANA845 2
+JINHANB845 -2
+JINHANA846 options.hasOption(arg.substring(0, 2))
+JINHANB846 false
+JINHANA847 options.hasOption(arg.substring(0, 2))
+JINHANB847 true
+JINHANA848 0
+JINHANB848 1
+JINHANA849 0
+JINHANB849 -1
+JINHANA850 2
+JINHANB850 0
+JINHANA851 2
+JINHANB851 -2
+JINHANA852 tokens.add(arg.substring(0, 2))
+JINHANB852 NOOP
+JINHANA853 2
+JINHANB853 0
+JINHANA854 2
+JINHANB854 -2
+JINHANA855 tokens.add(arg.substring(2))
+JINHANB855 NOOP
+JINHANA856 eatTheRest = stopAtNonOption
+JINHANB856 NOOP
+JINHANA857 tokens.add(arg)
+JINHANB857 NOOP
+JINHANA858 tokens.add(arg)
+JINHANB858 NOOP
+JINHANA859 eatTheRest
+JINHANB859 false
+JINHANA860 eatTheRest
+JINHANB860 true
+JINHANA861 i++
+JINHANB861 NOOP
+JINHANA862 i < arguments.length
+JINHANB862 i != arguments.length
+JINHANA863 i < arguments.length
+JINHANB863 i <= arguments.length
+JINHANA864 i < arguments.length
+JINHANB864 false
+JINHANA865 tokens.add(arguments[i])
+JINHANB865 NOOP
+JINHANA866 this.defaultWidth = width
+JINHANB866 NOOP
+JINHANA867 this.defaultLeftPad = padding
+JINHANB867 NOOP
+JINHANA868 this.defaultDescPad = padding
+JINHANB868 NOOP
+JINHANA869 this.defaultSyntaxPrefix = prefix
+JINHANB869 NOOP
+JINHANA870 this.defaultNewLine = newline
+JINHANB870 NOOP
+JINHANA871 this.defaultOptPrefix = prefix
+JINHANB871 NOOP
+JINHANA872 this.defaultLongOptPrefix = prefix
+JINHANB872 NOOP
+JINHANA873 this.longOptSeparator = longOptSeparator
+JINHANB873 NOOP
+JINHANA874 this.defaultArgName = name
+JINHANB874 NOOP
+JINHANA875 comparator == null
+JINHANB875 false
+JINHANA876 this.optionComparator = new OptionComparator()
+JINHANB876 NOOP
+JINHANA877 this.optionComparator = comparator
+JINHANB877 NOOP
+JINHANA878 false
+JINHANB878 true
+JINHANA879 printHelp(defaultWidth, cmdLineSyntax, null, options, null, false)
+JINHANB879 NOOP
+JINHANA880 printHelp(defaultWidth, cmdLineSyntax, null, options, null, autoUsage)
+JINHANB880 NOOP
+JINHANA881 false
+JINHANB881 true
+JINHANA882 printHelp(cmdLineSyntax, header, options, footer, false)
+JINHANB882 NOOP
+JINHANA883 printHelp(defaultWidth, cmdLineSyntax, header, options, footer, autoUsage)
+JINHANB883 NOOP
+JINHANA884 false
+JINHANB884 true
+JINHANA885 printHelp(width, cmdLineSyntax, header, options, footer, false)
+JINHANB885 NOOP
+JINHANA886 printHelp(pw, width, cmdLineSyntax, header, options, defaultLeftPad, defaultDescPad, footer, autoUsage)
+JINHANB886 NOOP
+JINHANA887 pw.flush()
+JINHANB887 NOOP
+JINHANA888 false
+JINHANB888 true
+JINHANA889 printHelp(pw, width, cmdLineSyntax, header, options, leftPad, descPad, footer, false)
+JINHANB889 NOOP
+JINHANA890 cmdLineSyntax == null
+JINHANB890 false
+JINHANA891 0
+JINHANB891 1
+JINHANA892 0
+JINHANB892 -1
+JINHANA893 cmdLineSyntax.length() == 0
+JINHANB893 cmdLineSyntax.length() <= 0
+JINHANA894 cmdLineSyntax.length() == 0
+JINHANB894 cmdLineSyntax.length() >= 0
+JINHANA895 cmdLineSyntax.length() == 0
+JINHANB895 false
+JINHANA896 (cmdLineSyntax == null) || (cmdLineSyntax.length() == 0)
+JINHANB896 (cmdLineSyntax == null) != (cmdLineSyntax.length() == 0)
+JINHANA897 (cmdLineSyntax == null) || (cmdLineSyntax.length() == 0)
+JINHANB897 (cmdLineSyntax == null)
+JINHANA898 (cmdLineSyntax == null) || (cmdLineSyntax.length() == 0)
+JINHANB898 (cmdLineSyntax.length() == 0)
+JINHANA899 (cmdLineSyntax == null) || (cmdLineSyntax.length() == 0)
+JINHANB899 true
+JINHANA900 autoUsage
+JINHANB900 false
+JINHANA901 autoUsage
+JINHANB901 true
+JINHANA902 printUsage(pw, width, cmdLineSyntax, options)
+JINHANB902 NOOP
+JINHANA903 printUsage(pw, width, cmdLineSyntax)
+JINHANB903 NOOP
+JINHANA904 header != null
+JINHANB904 true
+JINHANA905 0
+JINHANB905 1
+JINHANA906 0
+JINHANB906 -1
+JINHANA907 header.trim().length() > 0
+JINHANB907 header.trim().length() != 0
+JINHANA908 header.trim().length() > 0
+JINHANB908 header.trim().length() >= 0
+JINHANA909 header.trim().length() > 0
+JINHANB909 false
+JINHANA910 (header != null) && (header.trim().length() > 0)
+JINHANB910 (header != null) == (header.trim().length() > 0)
+JINHANA911 (header != null) && (header.trim().length() > 0)
+JINHANB911 false
+JINHANA912 (header != null) && (header.trim().length() > 0)
+JINHANB912 (header != null)
+JINHANA913 (header != null) && (header.trim().length() > 0)
+JINHANB913 (header.trim().length() > 0)
+JINHANA914 printWrapped(pw, width, header)
+JINHANB914 NOOP
+JINHANA915 printOptions(pw, width, options, leftPad, descPad)
+JINHANB915 NOOP
+JINHANA916 footer != null
+JINHANB916 true
+JINHANA917 0
+JINHANB917 1
+JINHANA918 0
+JINHANB918 -1
+JINHANA919 footer.trim().length() > 0
+JINHANB919 footer.trim().length() != 0
+JINHANA920 footer.trim().length() > 0
+JINHANB920 footer.trim().length() >= 0
+JINHANA921 footer.trim().length() > 0
+JINHANB921 false
+JINHANA922 (footer != null) && (footer.trim().length() > 0)
+JINHANB922 (footer != null) == (footer.trim().length() > 0)
+JINHANA923 (footer != null) && (footer.trim().length() > 0)
+JINHANB923 false
+JINHANA924 (footer != null) && (footer.trim().length() > 0)
+JINHANB924 (footer != null)
+JINHANA925 (footer != null) && (footer.trim().length() > 0)
+JINHANB925 (footer.trim().length() > 0)
+JINHANA926 printWrapped(pw, width, footer)
+JINHANB926 NOOP
+JINHANA927 Collections.sort(optList, getOptionComparator())
+JINHANB927 NOOP
+JINHANA928 group != null
+JINHANB928 true
+JINHANA929 processedGroups.contains(group)
+JINHANB929 false
+JINHANA930 processedGroups.contains(group)
+JINHANB930 true
+JINHANA931 processedGroups.add(group)
+JINHANB931 NOOP
+JINHANA932 appendOptionGroup(buff, group)
+JINHANB932 NOOP
+JINHANA933 appendOption(buff, option, option.isRequired())
+JINHANB933 NOOP
+JINHANA934 i.hasNext()
+JINHANB934 false
+JINHANA935 i.hasNext()
+JINHANB935 true
+JINHANA936 buff.append(" ")
+JINHANB936 NOOP
+JINHANA937 1
+JINHANB937 0
+JINHANA938 1
+JINHANB938 -1
+JINHANA939 buff.toString().indexOf(' ') + 1
+JINHANB939 buff.toString().indexOf(' ') % 1
+JINHANA940 buff.toString().indexOf(' ') + 1
+JINHANB940 buff.toString().indexOf(' ') * 1
+JINHANA941 buff.toString().indexOf(' ') + 1
+JINHANB941 buff.toString().indexOf(' ') - 1
+JINHANA942 buff.toString().indexOf(' ') + 1
+JINHANB942 buff.toString().indexOf(' ') / 1
+JINHANA943 printWrapped(pw, width, buff.toString().indexOf(' ') + 1, buff.toString())
+JINHANB943 NOOP
+JINHANA944 group.isRequired()
+JINHANB944 false
+JINHANA945 group.isRequired()
+JINHANB945 true
+JINHANA946 buff.append("[")
+JINHANB946 NOOP
+JINHANA947 Collections.sort(optList, getOptionComparator())
+JINHANB947 NOOP
+JINHANA948 true
+JINHANB948 false
+JINHANA949 appendOption(buff, (Option)i.next(), true)
+JINHANB949 NOOP
+JINHANA950 i.hasNext()
+JINHANB950 false
+JINHANA951 i.hasNext()
+JINHANB951 true
+JINHANA952 buff.append(" | ")
+JINHANB952 NOOP
+JINHANA953 group.isRequired()
+JINHANB953 false
+JINHANA954 group.isRequired()
+JINHANB954 true
+JINHANA955 buff.append("]")
+JINHANB955 NOOP
+JINHANA956 required
+JINHANB956 false
+JINHANA957 required
+JINHANB957 true
+JINHANA958 buff.append("[")
+JINHANB958 NOOP
+JINHANA959 option.getOpt() != null
+JINHANB959 true
+JINHANA960 buff.append("-").append(option.getOpt())
+JINHANB960 NOOP
+JINHANA961 buff.append("--").append(option.getLongOpt())
+JINHANB961 NOOP
+JINHANA962 option.hasArg() && option.hasArgName()
+JINHANB962 option.hasArg() == option.hasArgName()
+JINHANA963 option.hasArg() && option.hasArgName()
+JINHANB963 false
+JINHANA964 option.hasArg() && option.hasArgName()
+JINHANB964 option.hasArg()
+JINHANA965 option.hasArg() && option.hasArgName()
+JINHANB965 option.hasArgName()
+JINHANA966 option.getOpt() == null
+JINHANB966 false
+JINHANA967 buff.append(option.getOpt() == null ? longOptSeparator : " ")
+JINHANB967 NOOP
+JINHANA968 buff.append("<").append(option.getArgName()).append(">")
+JINHANB968 NOOP
+JINHANA969 required
+JINHANB969 false
+JINHANA970 required
+JINHANB970 true
+JINHANA971 buff.append("]")
+JINHANB971 NOOP
+JINHANA972 1
+JINHANB972 0
+JINHANA973 1
+JINHANB973 -1
+JINHANA974 cmdLineSyntax.indexOf(' ') + 1
+JINHANB974 cmdLineSyntax.indexOf(' ') % 1
+JINHANA975 cmdLineSyntax.indexOf(' ') + 1
+JINHANB975 cmdLineSyntax.indexOf(' ') * 1
+JINHANA976 cmdLineSyntax.indexOf(' ') + 1
+JINHANB976 cmdLineSyntax.indexOf(' ') - 1
+JINHANA977 cmdLineSyntax.indexOf(' ') + 1
+JINHANB977 cmdLineSyntax.indexOf(' ') / 1
+JINHANA978 defaultSyntaxPrefix.length() + argPos
+JINHANB978 defaultSyntaxPrefix.length() % argPos
+JINHANA979 defaultSyntaxPrefix.length() + argPos
+JINHANB979 defaultSyntaxPrefix.length() * argPos
+JINHANA980 defaultSyntaxPrefix.length() + argPos
+JINHANB980 defaultSyntaxPrefix.length() - argPos
+JINHANA981 defaultSyntaxPrefix.length() + argPos
+JINHANB981 defaultSyntaxPrefix.length() / argPos
+JINHANA982 printWrapped(pw, width, defaultSyntaxPrefix.length() + argPos, defaultSyntaxPrefix + cmdLineSyntax)
+JINHANB982 NOOP
+JINHANA983 renderOptions(sb, width, options, leftPad, descPad)
+JINHANB983 NOOP
+JINHANA984 pw.println(sb.toString())
+JINHANB984 NOOP
+JINHANA985 0
+JINHANB985 1
+JINHANA986 0
+JINHANB986 -1
+JINHANA987 printWrapped(pw, width, 0, text)
+JINHANB987 NOOP
+JINHANA988 renderWrappedText(sb, width, nextLineTabStop, text)
+JINHANB988 NOOP
+JINHANA989 pw.println(sb.toString())
+JINHANB989 NOOP
+JINHANA990 0
+JINHANB990 1
+JINHANA991 0
+JINHANB991 -1
+JINHANA992 Collections.sort(optList, getOptionComparator())
+JINHANB992 NOOP
+JINHANA993 option.getOpt() == null
+JINHANB993 false
+JINHANA994 optBuf.append(lpad).append("   " + defaultLongOptPrefix).append(option.getLongOpt())
+JINHANB994 NOOP
+JINHANA995 optBuf.append(lpad).append(defaultOptPrefix).append(option.getOpt())
+JINHANB995 NOOP
+JINHANA996 option.hasLongOpt()
+JINHANB996 false
+JINHANA997 option.hasLongOpt()
+JINHANB997 true
+JINHANA998 optBuf.append(',').append(defaultLongOptPrefix).append(option.getLongOpt())
+JINHANB998 NOOP
+JINHANA999 option.hasArg()
+JINHANB999 false
+JINHANA1000 option.hasArg()
+JINHANB1000 true
+JINHANA1001 option.hasArgName()
+JINHANB1001 false
+JINHANA1002 option.hasArgName()
+JINHANB1002 true
+JINHANA1003 option.hasLongOpt()
+JINHANB1003 false
+JINHANA1004 option.hasLongOpt()
+JINHANB1004 true
+JINHANA1005 optBuf.append(option.hasLongOpt() ? longOptSeparator : " ")
+JINHANB1005 NOOP
+JINHANA1006 optBuf.append("<").append(option.getArgName()).append(">")
+JINHANB1006 NOOP
+JINHANA1007 optBuf.append(' ')
+JINHANB1007 NOOP
+JINHANA1008 prefixList.add(optBuf)
+JINHANB1008 NOOP
+JINHANA1009 optBuf.length() > max
+JINHANB1009 optBuf.length() != max
+JINHANA1010 optBuf.length() > max
+JINHANB1010 optBuf.length() >= max
+JINHANA1011 optBuf.length() > max
+JINHANB1011 false
+JINHANA1012 max = (optBuf.length() > max) ? optBuf.length() : max
+JINHANB1012 NOOP
+JINHANA1013 0
+JINHANB1013 1
+JINHANA1014 0
+JINHANB1014 -1
+JINHANA1015 optBuf.length() < max
+JINHANB1015 optBuf.length() != max
+JINHANA1016 optBuf.length() < max
+JINHANB1016 optBuf.length() <= max
+JINHANA1017 optBuf.length() < max
+JINHANB1017 false
+JINHANA1018 max - optBuf.length()
+JINHANB1018 max % optBuf.length()
+JINHANA1019 max - optBuf.length()
+JINHANB1019 max * optBuf.length()
+JINHANA1020 max - optBuf.length()
+JINHANB1020 max + optBuf.length()
+JINHANA1021 max - optBuf.length()
+JINHANB1021 max / optBuf.length()
+JINHANA1022 optBuf.append(createPadding(max - optBuf.length()))
+JINHANB1022 NOOP
+JINHANA1023 optBuf.append(dpad)
+JINHANB1023 NOOP
+JINHANA1024 max + descPad
+JINHANB1024 max % descPad
+JINHANA1025 max + descPad
+JINHANB1025 max * descPad
+JINHANA1026 max + descPad
+JINHANB1026 max - descPad
+JINHANA1027 max + descPad
+JINHANB1027 max / descPad
+JINHANA1028 option.getDescription() != null
+JINHANB1028 true
+JINHANA1029 optBuf.append(option.getDescription())
+JINHANB1029 NOOP
+JINHANA1030 renderWrappedText(sb, width, nextLineTabStop, optBuf.toString())
+JINHANB1030 NOOP
+JINHANA1031 i.hasNext()
+JINHANB1031 false
+JINHANA1032 i.hasNext()
+JINHANB1032 true
+JINHANA1033 sb.append(defaultNewLine)
+JINHANB1033 NOOP
+JINHANA1034 0
+JINHANB1034 1
+JINHANA1035 0
+JINHANB1035 -1
+JINHANA1036 -1
+JINHANB1036 0
+JINHANA1037 -1
+JINHANB1037 1
+JINHANA1038 pos == -1
+JINHANB1038 pos <= -1
+JINHANA1039 pos == -1
+JINHANB1039 pos >= -1
+JINHANA1040 pos == -1
+JINHANB1040 false
+JINHANA1041 sb.append(rtrim(text))
+JINHANB1041 NOOP
+JINHANA1042 0
+JINHANB1042 1
+JINHANA1043 0
+JINHANB1043 -1
+JINHANA1044 sb.append(rtrim(text.substring(0, pos))).append(defaultNewLine)
+JINHANB1044 NOOP
+JINHANA1045 nextLineTabStop >= width
+JINHANB1045 nextLineTabStop == width
+JINHANA1046 nextLineTabStop >= width
+JINHANB1046 nextLineTabStop > width
+JINHANA1047 nextLineTabStop >= width
+JINHANB1047 true
+JINHANA1048 1
+JINHANB1048 0
+JINHANA1049 1
+JINHANB1049 -1
+JINHANA1050 nextLineTabStop = 1
+JINHANB1050 NOOP
+JINHANA1051 text = padding + text.substring(pos).trim()
+JINHANB1051 NOOP
+JINHANA1052 0
+JINHANB1052 1
+JINHANA1053 0
+JINHANB1053 -1
+JINHANA1054 pos = findWrapPos(text, width, 0)
+JINHANB1054 NOOP
+JINHANA1055 -1
+JINHANB1055 0
+JINHANA1056 -1
+JINHANB1056 1
+JINHANA1057 pos == -1
+JINHANB1057 pos <= -1
+JINHANA1058 pos == -1
+JINHANB1058 pos >= -1
+JINHANA1059 pos == -1
+JINHANB1059 false
+JINHANA1060 sb.append(text)
+JINHANB1060 NOOP
+JINHANA1061 text.length() > width
+JINHANB1061 text.length() != width
+JINHANA1062 text.length() > width
+JINHANB1062 text.length() >= width
+JINHANA1063 text.length() > width
+JINHANB1063 false
+JINHANA1064 1
+JINHANB1064 0
+JINHANA1065 1
+JINHANB1065 -1
+JINHANA1066 nextLineTabStop - 1
+JINHANB1066 nextLineTabStop % 1
+JINHANA1067 nextLineTabStop - 1
+JINHANB1067 nextLineTabStop * 1
+JINHANA1068 nextLineTabStop - 1
+JINHANB1068 nextLineTabStop + 1
+JINHANA1069 nextLineTabStop - 1
+JINHANB1069 nextLineTabStop / 1
+JINHANA1070 pos == nextLineTabStop - 1
+JINHANB1070 pos <= nextLineTabStop - 1
+JINHANA1071 pos == nextLineTabStop - 1
+JINHANB1071 pos >= nextLineTabStop - 1
+JINHANA1072 pos == nextLineTabStop - 1
+JINHANB1072 false
+JINHANA1073 (text.length() > width) && (pos == nextLineTabStop - 1)
+JINHANB1073 (text.length() > width) == (pos == nextLineTabStop - 1)
+JINHANA1074 (text.length() > width) && (pos == nextLineTabStop - 1)
+JINHANB1074 false
+JINHANA1075 (text.length() > width) && (pos == nextLineTabStop - 1)
+JINHANB1075 (text.length() > width)
+JINHANA1076 (text.length() > width) && (pos == nextLineTabStop - 1)
+JINHANB1076 (pos == nextLineTabStop - 1)
+JINHANA1077 pos = width
+JINHANB1077 NOOP
+JINHANA1078 0
+JINHANB1078 1
+JINHANA1079 0
+JINHANB1079 -1
+JINHANA1080 sb.append(rtrim(text.substring(0, pos))).append(defaultNewLine)
+JINHANB1080 NOOP
+JINHANA1081 -1
+JINHANB1081 0
+JINHANA1082 -1
+JINHANB1082 1
+JINHANA1083 -1
+JINHANB1083 0
+JINHANA1084 -1
+JINHANB1084 1
+JINHANA1085 (pos = text.indexOf('\n', startPos)) != -1
+JINHANB1085 (pos = text.indexOf('\n', startPos)) < -1
+JINHANA1086 (pos = text.indexOf('\n', startPos)) != -1
+JINHANB1086 (pos = text.indexOf('\n', startPos)) > -1
+JINHANA1087 (pos = text.indexOf('\n', startPos)) != -1
+JINHANB1087 true
+JINHANA1088 pos <= width
+JINHANB1088 pos < width
+JINHANA1089 pos <= width
+JINHANB1089 pos == width
+JINHANA1090 pos <= width
+JINHANB1090 true
+JINHANA1091 (pos = text.indexOf('\n', startPos)) != -1 && pos <= width
+JINHANB1091 (pos = text.indexOf('\n', startPos)) != -1 == pos <= width
+JINHANA1092 (pos = text.indexOf('\n', startPos)) != -1 && pos <= width
+JINHANB1092 false
+JINHANA1093 (pos = text.indexOf('\n', startPos)) != -1 && pos <= width
+JINHANB1093 (pos = text.indexOf('\n', startPos)) != -1
+JINHANA1094 (pos = text.indexOf('\n', startPos)) != -1 && pos <= width
+JINHANB1094 pos <= width
+JINHANA1095 -1
+JINHANB1095 0
+JINHANA1096 -1
+JINHANB1096 1
+JINHANA1097 (pos = text.indexOf('\t', startPos)) != -1
+JINHANB1097 (pos = text.indexOf('\t', startPos)) < -1
+JINHANA1098 (pos = text.indexOf('\t', startPos)) != -1
+JINHANB1098 (pos = text.indexOf('\t', startPos)) > -1
+JINHANA1099 (pos = text.indexOf('\t', startPos)) != -1
+JINHANB1099 true
+JINHANA1100 pos <= width
+JINHANB1100 pos < width
+JINHANA1101 pos <= width
+JINHANB1101 pos == width
+JINHANA1102 pos <= width
+JINHANB1102 true
+JINHANA1103 (pos = text.indexOf('\t', startPos)) != -1 && pos <= width
+JINHANB1103 (pos = text.indexOf('\t', startPos)) != -1 == pos <= width
+JINHANA1104 (pos = text.indexOf('\t', startPos)) != -1 && pos <= width
+JINHANB1104 false
+JINHANA1105 (pos = text.indexOf('\t', startPos)) != -1 && pos <= width
+JINHANB1105 (pos = text.indexOf('\t', startPos)) != -1
+JINHANA1106 (pos = text.indexOf('\t', startPos)) != -1 && pos <= width
+JINHANB1106 pos <= width
+JINHANA1107 ((pos = text.indexOf('\n', startPos)) != -1 && pos <= width) || ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width)
+JINHANB1107 ((pos = text.indexOf('\n', startPos)) != -1 && pos <= width) != ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width)
+JINHANA1108 ((pos = text.indexOf('\n', startPos)) != -1 && pos <= width) || ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width)
+JINHANB1108 ((pos = text.indexOf('\n', startPos)) != -1 && pos <= width)
+JINHANA1109 ((pos = text.indexOf('\n', startPos)) != -1 && pos <= width) || ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width)
+JINHANB1109 ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width)
+JINHANA1110 ((pos = text.indexOf('\n', startPos)) != -1 && pos <= width) || ((pos = text.indexOf('\t', startPos)) != -1 && pos <= width)
+JINHANB1110 true
+JINHANA1111 1
+JINHANB1111 0
+JINHANA1112 1
+JINHANB1112 -1
+JINHANA1113 pos + 1
+JINHANB1113 pos % 1
+JINHANA1114 pos + 1
+JINHANB1114 pos * 1
+JINHANA1115 pos + 1
+JINHANB1115 pos - 1
+JINHANA1116 pos + 1
+JINHANB1116 pos / 1
+JINHANA1117 startPos + width
+JINHANB1117 startPos % width
+JINHANA1118 startPos + width
+JINHANB1118 startPos * width
+JINHANA1119 startPos + width
+JINHANB1119 startPos - width
+JINHANA1120 startPos + width
+JINHANB1120 startPos / width
+JINHANA1121 startPos + width >= text.length()
+JINHANB1121 startPos + width == text.length()
+JINHANA1122 startPos + width >= text.length()
+JINHANB1122 startPos + width > text.length()
+JINHANA1123 startPos + width >= text.length()
+JINHANB1123 true
+JINHANA1124 -1
+JINHANB1124 0
+JINHANA1125 -1
+JINHANB1125 1
+JINHANA1126 startPos + width
+JINHANB1126 startPos % width
+JINHANA1127 startPos + width
+JINHANB1127 startPos * width
+JINHANA1128 startPos + width
+JINHANB1128 startPos - width
+JINHANA1129 startPos + width
+JINHANB1129 startPos / width
+JINHANA1130 pos = startPos + width
+JINHANB1130 NOOP
+JINHANA1131 pos >= startPos
+JINHANB1131 pos == startPos
+JINHANA1132 pos >= startPos
+JINHANB1132 pos > startPos
+JINHANA1133 pos >= startPos
+JINHANB1133 true
+JINHANA1134 (c = text.charAt(pos)) != ' '
+JINHANB1134 (c = text.charAt(pos)) < ' '
+JINHANA1135 (c = text.charAt(pos)) != ' '
+JINHANB1135 (c = text.charAt(pos)) > ' '
+JINHANA1136 (pos >= startPos) && ((c = text.charAt(pos)) != ' ')
+JINHANB1136 (pos >= startPos) == ((c = text.charAt(pos)) != ' ')
+JINHANA1137 (pos >= startPos) && ((c = text.charAt(pos)) != ' ')
+JINHANB1137 false
+JINHANA1138 (pos >= startPos) && ((c = text.charAt(pos)) != ' ')
+JINHANB1138 ((c = text.charAt(pos)) != ' ')
+JINHANA1139 c != '\n'
+JINHANB1139 c < '\n'
+JINHANA1140 c != '\n'
+JINHANB1140 c > '\n'
+JINHANA1141 c != '\n'
+JINHANB1141 true
+JINHANA1142 (pos >= startPos) && ((c = text.charAt(pos)) != ' ') && (c != '\n')
+JINHANB1142 false
+JINHANA1143 (pos >= startPos) && ((c = text.charAt(pos)) != ' ') && (c != '\n')
+JINHANB1143 (pos >= startPos) && ((c = text.charAt(pos)) != ' ')
+JINHANA1144 c != '\r'
+JINHANB1144 c < '\r'
+JINHANA1145 c != '\r'
+JINHANB1145 c > '\r'
+JINHANA1146 c != '\r'
+JINHANB1146 true
+JINHANA1147 (pos >= startPos) && ((c = text.charAt(pos)) != ' ') && (c != '\n') && (c != '\r')
+JINHANB1147 false
+JINHANA1148 (pos >= startPos) && ((c = text.charAt(pos)) != ' ') && (c != '\n') && (c != '\r')
+JINHANB1148 (pos >= startPos) && ((c = text.charAt(pos)) != ' ') && (c != '\n')
+JINHANA1149 --pos
+JINHANB1149 NOOP
+JINHANA1150 pos > startPos
+JINHANB1150 pos != startPos
+JINHANA1151 pos > startPos
+JINHANB1151 pos >= startPos
+JINHANA1152 pos > startPos
+JINHANB1152 false
+JINHANA1153 startPos + width
+JINHANB1153 startPos % width
+JINHANA1154 startPos + width
+JINHANB1154 startPos * width
+JINHANA1155 startPos + width
+JINHANB1155 startPos - width
+JINHANA1156 startPos + width
+JINHANB1156 startPos / width
+JINHANA1157 pos = startPos + width
+JINHANB1157 NOOP
+JINHANA1158 pos <= text.length()
+JINHANB1158 pos < text.length()
+JINHANA1159 pos <= text.length()
+JINHANB1159 pos == text.length()
+JINHANA1160 pos <= text.length()
+JINHANB1160 true
+JINHANA1161 (c = text.charAt(pos)) != ' '
+JINHANB1161 (c = text.charAt(pos)) < ' '
+JINHANA1162 (c = text.charAt(pos)) != ' '
+JINHANB1162 (c = text.charAt(pos)) > ' '
+JINHANA1163 (pos <= text.length()) && ((c = text.charAt(pos)) != ' ')
+JINHANB1163 (pos <= text.length()) == ((c = text.charAt(pos)) != ' ')
+JINHANA1164 (pos <= text.length()) && ((c = text.charAt(pos)) != ' ')
+JINHANB1164 false
+JINHANA1165 (pos <= text.length()) && ((c = text.charAt(pos)) != ' ')
+JINHANB1165 ((c = text.charAt(pos)) != ' ')
+JINHANA1166 c != '\n'
+JINHANB1166 c < '\n'
+JINHANA1167 c != '\n'
+JINHANB1167 c > '\n'
+JINHANA1168 c != '\n'
+JINHANB1168 true
+JINHANA1169 (pos <= text.length()) && ((c = text.charAt(pos)) != ' ') && (c != '\n')
+JINHANB1169 false
+JINHANA1170 (pos <= text.length()) && ((c = text.charAt(pos)) != ' ') && (c != '\n')
+JINHANB1170 (pos <= text.length()) && ((c = text.charAt(pos)) != ' ')
+JINHANA1171 c != '\r'
+JINHANB1171 c < '\r'
+JINHANA1172 c != '\r'
+JINHANB1172 c > '\r'
+JINHANA1173 c != '\r'
+JINHANB1173 true
+JINHANA1174 (pos <= text.length()) && ((c = text.charAt(pos)) != ' ') && (c != '\n') && (c != '\r')
+JINHANB1174 false
+JINHANA1175 (pos <= text.length()) && ((c = text.charAt(pos)) != ' ') && (c != '\n') && (c != '\r')
+JINHANB1175 (pos <= text.length()) && ((c = text.charAt(pos)) != ' ') && (c != '\n')
+JINHANA1176 ++pos
+JINHANB1176 NOOP
+JINHANA1177 pos == text.length()
+JINHANB1177 pos <= text.length()
+JINHANA1178 pos == text.length()
+JINHANB1178 pos >= text.length()
+JINHANA1179 pos == text.length()
+JINHANB1179 false
+JINHANA1180 -1
+JINHANB1180 0
+JINHANA1181 -1
+JINHANB1181 1
+JINHANA1182 0
+JINHANB1182 1
+JINHANA1183 0
+JINHANB1183 -1
+JINHANA1184 i < len
+JINHANB1184 i != len
+JINHANA1185 i < len
+JINHANB1185 i <= len
+JINHANA1186 i < len
+JINHANB1186 false
+JINHANA1187 sb.append(' ')
+JINHANB1187 NOOP
+JINHANA1188 s == null
+JINHANB1188 false
+JINHANA1189 0
+JINHANB1189 1
+JINHANA1190 0
+JINHANB1190 -1
+JINHANA1191 s.length() == 0
+JINHANB1191 s.length() <= 0
+JINHANA1192 s.length() == 0
+JINHANB1192 s.length() >= 0
+JINHANA1193 s.length() == 0
+JINHANB1193 false
+JINHANA1194 (s == null) || (s.length() == 0)
+JINHANB1194 (s == null) != (s.length() == 0)
+JINHANA1195 (s == null) || (s.length() == 0)
+JINHANB1195 (s == null)
+JINHANA1196 (s == null) || (s.length() == 0)
+JINHANB1196 (s.length() == 0)
+JINHANA1197 (s == null) || (s.length() == 0)
+JINHANB1197 true
+JINHANA1198 0
+JINHANB1198 1
+JINHANA1199 0
+JINHANB1199 -1
+JINHANA1200 pos > 0
+JINHANB1200 pos != 0
+JINHANA1201 pos > 0
+JINHANB1201 pos >= 0
+JINHANA1202 pos > 0
+JINHANB1202 false
+JINHANA1203 1
+JINHANB1203 0
+JINHANA1204 1
+JINHANB1204 -1
+JINHANA1205 pos - 1
+JINHANB1205 pos % 1
+JINHANA1206 pos - 1
+JINHANB1206 pos * 1
+JINHANA1207 pos - 1
+JINHANB1207 pos + 1
+JINHANA1208 pos - 1
+JINHANB1208 pos / 1
+JINHANA1209 (pos > 0) && Character.isWhitespace(s.charAt(pos - 1))
+JINHANB1209 (pos > 0) == Character.isWhitespace(s.charAt(pos - 1))
+JINHANA1210 (pos > 0) && Character.isWhitespace(s.charAt(pos - 1))
+JINHANB1210 false
+JINHANA1211 (pos > 0) && Character.isWhitespace(s.charAt(pos - 1))
+JINHANB1211 (pos > 0)
+JINHANA1212 (pos > 0) && Character.isWhitespace(s.charAt(pos - 1))
+JINHANB1212 Character.isWhitespace(s.charAt(pos - 1))
+JINHANA1213 --pos
+JINHANB1213 NOOP
+JINHANA1214 0
+JINHANB1214 1
+JINHANA1215 0
+JINHANB1215 -1
+JINHANA1216 this.option = option
+JINHANB1216 NOOP
+JINHANA1217 description = null
+JINHANB1217 NOOP
+JINHANA1218 argName = "arg"
+JINHANB1218 NOOP
+JINHANA1219 longopt = null
+JINHANB1219 NOOP
+JINHANA1220 type = null
+JINHANB1220 NOOP
+JINHANA1221 false
+JINHANB1221 true
+JINHANA1222 required = false
+JINHANB1222 NOOP
+JINHANA1223 numberOfArgs = Option.UNINITIALIZED
+JINHANB1223 NOOP
+JINHANA1224 false
+JINHANB1224 true
+JINHANA1225 optionalArg = false
+JINHANB1225 NOOP
+JINHANA1226 0
+JINHANB1226 1
+JINHANA1227 0
+JINHANB1227 -1
+JINHANA1228 valuesep = (char)0
+JINHANB1228 NOOP
+JINHANA1229 OptionBuilder.longopt = newLongopt
+JINHANB1229 NOOP
+JINHANA1230 1
+JINHANB1230 0
+JINHANA1231 1
+JINHANB1231 -1
+JINHANA1232 OptionBuilder.numberOfArgs = 1
+JINHANB1232 NOOP
+JINHANA1233 hasArg
+JINHANB1233 false
+JINHANA1234 hasArg
+JINHANB1234 true
+JINHANA1235 1
+JINHANB1235 0
+JINHANA1236 1
+JINHANB1236 -1
+JINHANA1237 OptionBuilder.numberOfArgs = hasArg ? 1 : Option.UNINITIALIZED
+JINHANB1237 NOOP
+JINHANA1238 OptionBuilder.argName = name
+JINHANB1238 NOOP
+JINHANA1239 true
+JINHANB1239 false
+JINHANA1240 OptionBuilder.required = true
+JINHANB1240 NOOP
+JINHANA1241 OptionBuilder.valuesep = sep
+JINHANB1241 NOOP
+JINHANA1242 OptionBuilder.valuesep = '='
+JINHANB1242 NOOP
+JINHANA1243 OptionBuilder.required = newRequired
+JINHANB1243 NOOP
+JINHANA1244 OptionBuilder.numberOfArgs = Option.UNLIMITED_VALUES
+JINHANB1244 NOOP
+JINHANA1245 OptionBuilder.numberOfArgs = num
+JINHANB1245 NOOP
+JINHANA1246 1
+JINHANB1246 0
+JINHANA1247 1
+JINHANB1247 -1
+JINHANA1248 OptionBuilder.numberOfArgs = 1
+JINHANB1248 NOOP
+JINHANA1249 true
+JINHANB1249 false
+JINHANA1250 OptionBuilder.optionalArg = true
+JINHANB1250 NOOP
+JINHANA1251 OptionBuilder.numberOfArgs = Option.UNLIMITED_VALUES
+JINHANB1251 NOOP
+JINHANA1252 true
+JINHANB1252 false
+JINHANA1253 OptionBuilder.optionalArg = true
+JINHANB1253 NOOP
+JINHANA1254 OptionBuilder.numberOfArgs = numArgs
+JINHANB1254 NOOP
+JINHANA1255 true
+JINHANB1255 false
+JINHANA1256 OptionBuilder.optionalArg = true
+JINHANB1256 NOOP
+JINHANA1257 OptionBuilder.type = newType
+JINHANB1257 NOOP
+JINHANA1258 OptionBuilder.description = newDescription
+JINHANB1258 NOOP
+JINHANA1259 longopt == null
+JINHANB1259 false
+JINHANA1260 OptionBuilder.reset()
+JINHANB1260 NOOP
+JINHANA1261 option = new Option(opt, description)
+JINHANB1261 NOOP
+JINHANA1262 option.setLongOpt(longopt)
+JINHANB1262 NOOP
+JINHANA1263 option.setRequired(required)
+JINHANB1263 NOOP
+JINHANA1264 option.setOptionalArg(optionalArg)
+JINHANB1264 NOOP
+JINHANA1265 option.setArgs(numberOfArgs)
+JINHANB1265 NOOP
+JINHANA1266 option.setType(type)
+JINHANB1266 NOOP
+JINHANA1267 option.setValueSeparator(valuesep)
+JINHANB1267 NOOP
+JINHANA1268 option.setArgName(argName)
+JINHANB1268 NOOP
+JINHANA1269 OptionBuilder.reset()
+JINHANB1269 NOOP
+JINHANA1270 opt == null
+JINHANB1270 false
+JINHANA1271 1
+JINHANB1271 0
+JINHANA1272 1
+JINHANB1272 -1
+JINHANA1273 opt.length() == 1
+JINHANB1273 opt.length() <= 1
+JINHANA1274 opt.length() == 1
+JINHANB1274 opt.length() >= 1
+JINHANA1275 opt.length() == 1
+JINHANB1275 false
+JINHANA1276 0
+JINHANB1276 1
+JINHANA1277 0
+JINHANB1277 -1
+JINHANA1278 isValidOpt(ch)
+JINHANB1278 false
+JINHANA1279 isValidOpt(ch)
+JINHANB1279 true
+JINHANA1280 0
+JINHANB1280 1
+JINHANA1281 0
+JINHANB1281 -1
+JINHANA1282 i < chars.length
+JINHANB1282 i != chars.length
+JINHANA1283 i < chars.length
+JINHANB1283 i <= chars.length
+JINHANA1284 i < chars.length
+JINHANB1284 false
+JINHANA1285 isValidChar(chars[i])
+JINHANB1285 false
+JINHANA1286 isValidChar(chars[i])
+JINHANB1286 true
+JINHANA1287 c == '?'
+JINHANB1287 c <= '?'
+JINHANA1288 c == '?'
+JINHANB1288 c >= '?'
+JINHANA1289 c == '?'
+JINHANB1289 false
+JINHANA1290 isValidChar(c) || c == '?'
+JINHANB1290 isValidChar(c) != (c == '?')
+JINHANA1291 isValidChar(c) || c == '?'
+JINHANB1291 isValidChar(c)
+JINHANA1292 isValidChar(c) || c == '?'
+JINHANB1292 c == '?'
+JINHANA1293 isValidChar(c) || c == '?'
+JINHANB1293 true
+JINHANA1294 c == '@'
+JINHANB1294 c <= '@'
+JINHANA1295 c == '@'
+JINHANB1295 c >= '@'
+JINHANA1296 c == '@'
+JINHANB1296 false
+JINHANA1297 isValidChar(c) || c == '?' || c == '@'
+JINHANB1297 (isValidChar(c) || c == '?') != (c == '@')
+JINHANA1298 isValidChar(c) || c == '?' || c == '@'
+JINHANB1298 isValidChar(c) || c == '?'
+JINHANA1299 isValidChar(c) || c == '?' || c == '@'
+JINHANB1299 c == '@'
+JINHANA1300 isValidChar(c) || c == '?' || c == '@'
+JINHANB1300 true
+JINHANA1301 ch == '@'
+JINHANB1301 ch <= '@'
+JINHANA1302 ch == '@'
+JINHANB1302 ch >= '@'
+JINHANA1303 ch == '@'
+JINHANB1303 false
+JINHANA1304 ch == ':'
+JINHANB1304 ch <= ':'
+JINHANA1305 ch == ':'
+JINHANB1305 ch >= ':'
+JINHANA1306 ch == ':'
+JINHANB1306 false
+JINHANA1307 ch == '@' || ch == ':'
+JINHANB1307 ch == '@' != (ch == ':')
+JINHANA1308 ch == '@' || ch == ':'
+JINHANB1308 ch == '@'
+JINHANA1309 ch == '@' || ch == ':'
+JINHANB1309 ch == ':'
+JINHANA1310 ch == '@' || ch == ':'
+JINHANB1310 true
+JINHANA1311 ch == '%'
+JINHANB1311 ch <= '%'
+JINHANA1312 ch == '%'
+JINHANB1312 ch >= '%'
+JINHANA1313 ch == '%'
+JINHANB1313 false
+JINHANA1314 ch == '@' || ch == ':' || ch == '%'
+JINHANB1314 (ch == '@' || ch == ':') != (ch == '%')
+JINHANA1315 ch == '@' || ch == ':' || ch == '%'
+JINHANB1315 ch == '@' || ch == ':'
+JINHANA1316 ch == '@' || ch == ':' || ch == '%'
+JINHANB1316 ch == '%'
+JINHANA1317 ch == '@' || ch == ':' || ch == '%'
+JINHANB1317 true
+JINHANA1318 ch == '+'
+JINHANB1318 ch <= '+'
+JINHANA1319 ch == '+'
+JINHANB1319 ch >= '+'
+JINHANA1320 ch == '+'
+JINHANB1320 false
+JINHANA1321 ch == '@' || ch == ':' || ch == '%' || ch == '+'
+JINHANB1321 (ch == '@' || ch == ':' || ch == '%') != (ch == '+')
+JINHANA1322 ch == '@' || ch == ':' || ch == '%' || ch == '+'
+JINHANB1322 ch == '@' || ch == ':' || ch == '%'
+JINHANA1323 ch == '@' || ch == ':' || ch == '%' || ch == '+'
+JINHANB1323 ch == '+'
+JINHANA1324 ch == '@' || ch == ':' || ch == '%' || ch == '+'
+JINHANB1324 true
+JINHANA1325 ch == '#'
+JINHANB1325 ch <= '#'
+JINHANA1326 ch == '#'
+JINHANB1326 ch >= '#'
+JINHANA1327 ch == '#'
+JINHANB1327 false
+JINHANA1328 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#'
+JINHANB1328 (ch == '@' || ch == ':' || ch == '%' || ch == '+') != (ch == '#')
+JINHANA1329 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#'
+JINHANB1329 ch == '@' || ch == ':' || ch == '%' || ch == '+'
+JINHANA1330 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#'
+JINHANB1330 ch == '#'
+JINHANA1331 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#'
+JINHANB1331 true
+JINHANA1332 ch == '<'
+JINHANB1332 ch <= '<'
+JINHANA1333 ch == '<'
+JINHANB1333 ch >= '<'
+JINHANA1334 ch == '<'
+JINHANB1334 false
+JINHANA1335 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<'
+JINHANB1335 (ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#') != (ch == '<')
+JINHANA1336 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<'
+JINHANB1336 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#'
+JINHANA1337 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<'
+JINHANB1337 ch == '<'
+JINHANA1338 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<'
+JINHANB1338 true
+JINHANA1339 ch == '>'
+JINHANB1339 ch <= '>'
+JINHANA1340 ch == '>'
+JINHANB1340 ch >= '>'
+JINHANA1341 ch == '>'
+JINHANB1341 false
+JINHANA1342 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>'
+JINHANB1342 (ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<') != (ch == '>')
+JINHANA1343 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>'
+JINHANB1343 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<'
+JINHANA1344 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>'
+JINHANB1344 ch == '>'
+JINHANA1345 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>'
+JINHANB1345 true
+JINHANA1346 ch == '*'
+JINHANB1346 ch <= '*'
+JINHANA1347 ch == '*'
+JINHANB1347 ch >= '*'
+JINHANA1348 ch == '*'
+JINHANB1348 false
+JINHANA1349 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*'
+JINHANB1349 (ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>') != (ch == '*')
+JINHANA1350 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*'
+JINHANB1350 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>'
+JINHANA1351 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*'
+JINHANB1351 ch == '*'
+JINHANA1352 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*'
+JINHANB1352 true
+JINHANA1353 ch == '/'
+JINHANB1353 ch <= '/'
+JINHANA1354 ch == '/'
+JINHANB1354 ch >= '/'
+JINHANA1355 ch == '/'
+JINHANB1355 false
+JINHANA1356 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/'
+JINHANB1356 (ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*') != (ch == '/')
+JINHANA1357 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/'
+JINHANB1357 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*'
+JINHANA1358 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/'
+JINHANB1358 ch == '/'
+JINHANA1359 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/'
+JINHANB1359 true
+JINHANA1360 ch == '!'
+JINHANB1360 ch <= '!'
+JINHANA1361 ch == '!'
+JINHANB1361 ch >= '!'
+JINHANA1362 ch == '!'
+JINHANB1362 false
+JINHANA1363 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' || ch == '!'
+JINHANB1363 (ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/') != (ch == '!')
+JINHANA1364 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' || ch == '!'
+JINHANB1364 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/'
+JINHANA1365 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' || ch == '!'
+JINHANB1365 ch == '!'
+JINHANA1366 ch == '@' || ch == ':' || ch == '%' || ch == '+' || ch == '#' || ch == '<' || ch == '>' || ch == '*' || ch == '/' || ch == '!'
+JINHANB1366 true
+JINHANA1367 false
+JINHANB1367 true
+JINHANA1368 0
+JINHANB1368 1
+JINHANA1369 0
+JINHANB1369 -1
+JINHANA1370 i < pattern.length()
+JINHANB1370 i != pattern.length()
+JINHANA1371 i < pattern.length()
+JINHANB1371 i <= pattern.length()
+JINHANA1372 i < pattern.length()
+JINHANB1372 false
+JINHANA1373 isValueCode(ch)
+JINHANB1373 false
+JINHANA1374 isValueCode(ch)
+JINHANB1374 true
+JINHANA1375 opt != ' '
+JINHANB1375 opt < ' '
+JINHANA1376 opt != ' '
+JINHANB1376 opt > ' '
+JINHANA1377 opt != ' '
+JINHANB1377 true
+JINHANA1378 type != null
+JINHANB1378 true
+JINHANA1379 OptionBuilder.hasArg(type != null)
+JINHANB1379 NOOP
+JINHANA1380 OptionBuilder.isRequired(required)
+JINHANB1380 NOOP
+JINHANA1381 OptionBuilder.withType(type)
+JINHANB1381 NOOP
+JINHANA1382 options.addOption(OptionBuilder.create(opt))
+JINHANB1382 NOOP
+JINHANA1383 false
+JINHANB1383 true
+JINHANA1384 required = false
+JINHANB1384 NOOP
+JINHANA1385 type = null
+JINHANB1385 NOOP
+JINHANA1386 opt = ' '
+JINHANB1386 NOOP
+JINHANA1387 opt = ch
+JINHANB1387 NOOP
+JINHANA1388 ch == '!'
+JINHANB1388 ch <= '!'
+JINHANA1389 ch == '!'
+JINHANB1389 ch >= '!'
+JINHANA1390 ch == '!'
+JINHANB1390 false
+JINHANA1391 true
+JINHANB1391 false
+JINHANA1392 required = true
+JINHANB1392 NOOP
+JINHANA1393 type = getValueClass(ch)
+JINHANB1393 NOOP
+JINHANA1394 opt != ' '
+JINHANB1394 opt < ' '
+JINHANA1395 opt != ' '
+JINHANB1395 opt > ' '
+JINHANA1396 opt != ' '
+JINHANB1396 true
+JINHANA1397 type != null
+JINHANB1397 true
+JINHANA1398 OptionBuilder.hasArg(type != null)
+JINHANB1398 NOOP
+JINHANA1399 OptionBuilder.isRequired(required)
+JINHANB1399 NOOP
+JINHANA1400 OptionBuilder.withType(type)
+JINHANB1400 NOOP
+JINHANA1401 options.addOption(OptionBuilder.create(opt))
+JINHANB1401 NOOP
+JINHANA1402 false
+JINHANB1402 true
+JINHANA1403 eatTheRest = false
+JINHANB1403 NOOP
+JINHANA1404 tokens.clear()
+JINHANB1404 NOOP
+JINHANA1405 init()
+JINHANB1405 NOOP
+JINHANA1406 this.options = options
+JINHANB1406 NOOP
+JINHANA1407 "-".equals(token) || "--".equals(token)
+JINHANB1407 "-".equals(token) != "--".equals(token)
+JINHANA1408 "-".equals(token) || "--".equals(token)
+JINHANB1408 "-".equals(token)
+JINHANA1409 "-".equals(token) || "--".equals(token)
+JINHANB1409 "--".equals(token)
+JINHANA1410 "-".equals(token) || "--".equals(token)
+JINHANB1410 true
+JINHANA1411 tokens.add(token)
+JINHANB1411 NOOP
+JINHANA1412 token.startsWith("--")
+JINHANB1412 false
+JINHANA1413 token.startsWith("--")
+JINHANB1413 true
+JINHANA1414 -1
+JINHANB1414 0
+JINHANA1415 -1
+JINHANB1415 1
+JINHANA1416 pos == -1
+JINHANB1416 pos <= -1
+JINHANA1417 pos == -1
+JINHANB1417 pos >= -1
+JINHANA1418 pos == -1
+JINHANB1418 false
+JINHANA1419 0
+JINHANB1419 1
+JINHANA1420 0
+JINHANB1420 -1
+JINHANA1421 matchingOpts.isEmpty()
+JINHANB1421 false
+JINHANA1422 matchingOpts.isEmpty()
+JINHANB1422 true
+JINHANA1423 processNonOptionToken(token, stopAtNonOption)
+JINHANB1423 NOOP
+JINHANA1424 1
+JINHANB1424 0
+JINHANA1425 1
+JINHANB1425 -1
+JINHANA1426 matchingOpts.size() > 1
+JINHANB1426 matchingOpts.size() != 1
+JINHANA1427 matchingOpts.size() > 1
+JINHANB1427 matchingOpts.size() >= 1
+JINHANA1428 matchingOpts.size() > 1
+JINHANB1428 false
+JINHANA1429 0
+JINHANB1429 1
+JINHANA1430 0
+JINHANB1430 -1
+JINHANA1431 currentOption = options.getOption((String)matchingOpts.get(0))
+JINHANB1431 NOOP
+JINHANA1432 tokens.add("--" + currentOption.getLongOpt())
+JINHANB1432 NOOP
+JINHANA1433 -1
+JINHANB1433 0
+JINHANA1434 -1
+JINHANB1434 1
+JINHANA1435 pos != -1
+JINHANB1435 pos < -1
+JINHANA1436 pos != -1
+JINHANB1436 pos > -1
+JINHANA1437 pos != -1
+JINHANB1437 true
+JINHANA1438 1
+JINHANB1438 0
+JINHANA1439 1
+JINHANB1439 -1
+JINHANA1440 pos + 1
+JINHANB1440 pos % 1
+JINHANA1441 pos + 1
+JINHANB1441 pos * 1
+JINHANA1442 pos + 1
+JINHANB1442 pos - 1
+JINHANA1443 pos + 1
+JINHANB1443 pos / 1
+JINHANA1444 tokens.add(token.substring(pos + 1))
+JINHANB1444 NOOP
+JINHANA1445 token.startsWith("-")
+JINHANB1445 false
+JINHANA1446 token.startsWith("-")
+JINHANB1446 true
+JINHANA1447 2
+JINHANB1447 0
+JINHANA1448 2
+JINHANB1448 -2
+JINHANA1449 token.length() == 2
+JINHANB1449 token.length() <= 2
+JINHANA1450 token.length() == 2
+JINHANB1450 token.length() >= 2
+JINHANA1451 token.length() == 2
+JINHANB1451 false
+JINHANA1452 token.length() == 2 || options.hasOption(token)
+JINHANB1452 token.length() == 2 != options.hasOption(token)
+JINHANA1453 token.length() == 2 || options.hasOption(token)
+JINHANB1453 token.length() == 2
+JINHANA1454 token.length() == 2 || options.hasOption(token)
+JINHANB1454 options.hasOption(token)
+JINHANA1455 token.length() == 2 || options.hasOption(token)
+JINHANB1455 true
+JINHANA1456 processOptionToken(token, stopAtNonOption)
+JINHANB1456 NOOP
+JINHANA1457 options.getMatchingOptions(token).isEmpty()
+JINHANB1457 false
+JINHANA1458 options.getMatchingOptions(token).isEmpty()
+JINHANB1458 true
+JINHANA1459 1
+JINHANB1459 0
+JINHANA1460 1
+JINHANB1460 -1
+JINHANA1461 matchingOpts.size() > 1
+JINHANB1461 matchingOpts.size() != 1
+JINHANA1462 matchingOpts.size() > 1
+JINHANB1462 matchingOpts.size() >= 1
+JINHANA1463 matchingOpts.size() > 1
+JINHANB1463 false
+JINHANA1464 0
+JINHANB1464 1
+JINHANA1465 0
+JINHANB1465 -1
+JINHANA1466 processOptionToken("-" + opt.getLongOpt(), stopAtNonOption)
+JINHANB1466 NOOP
+JINHANA1467 burstToken(token, stopAtNonOption)
+JINHANB1467 NOOP
+JINHANA1468 processNonOptionToken(token, stopAtNonOption)
+JINHANB1468 NOOP
+JINHANA1469 gobble(iter)
+JINHANB1469 NOOP
+JINHANA1470 eatTheRest
+JINHANB1470 false
+JINHANA1471 eatTheRest
+JINHANB1471 true
+JINHANA1472 tokens.add(iter.next())
+JINHANB1472 NOOP
+JINHANA1473 currentOption == null
+JINHANB1473 false
+JINHANA1474 currentOption == null || !currentOption.hasArg()
+JINHANB1474 currentOption == null != !currentOption.hasArg()
+JINHANA1475 currentOption == null || !currentOption.hasArg()
+JINHANB1475 currentOption == null
+JINHANA1476 currentOption == null || !currentOption.hasArg()
+JINHANB1476 !currentOption.hasArg()
+JINHANA1477 currentOption == null || !currentOption.hasArg()
+JINHANB1477 true
+JINHANA1478 stopAtNonOption && (currentOption == null || !currentOption.hasArg())
+JINHANB1478 stopAtNonOption == (currentOption == null || !currentOption.hasArg())
+JINHANA1479 stopAtNonOption && (currentOption == null || !currentOption.hasArg())
+JINHANB1479 false
+JINHANA1480 stopAtNonOption && (currentOption == null || !currentOption.hasArg())
+JINHANB1480 stopAtNonOption
+JINHANA1481 stopAtNonOption && (currentOption == null || !currentOption.hasArg())
+JINHANB1481 (currentOption == null || !currentOption.hasArg())
+JINHANA1482 true
+JINHANB1482 false
+JINHANA1483 eatTheRest = true
+JINHANB1483 NOOP
+JINHANA1484 tokens.add("--")
+JINHANB1484 NOOP
+JINHANA1485 tokens.add(value)
+JINHANB1485 NOOP
+JINHANA1486 stopAtNonOption && !options.hasOption(token)
+JINHANB1486 stopAtNonOption == !options.hasOption(token)
+JINHANA1487 stopAtNonOption && !options.hasOption(token)
+JINHANB1487 false
+JINHANA1488 stopAtNonOption && !options.hasOption(token)
+JINHANB1488 stopAtNonOption
+JINHANA1489 stopAtNonOption && !options.hasOption(token)
+JINHANB1489 !options.hasOption(token)
+JINHANA1490 true
+JINHANB1490 false
+JINHANA1491 eatTheRest = true
+JINHANB1491 NOOP
+JINHANA1492 options.hasOption(token)
+JINHANB1492 false
+JINHANA1493 options.hasOption(token)
+JINHANB1493 true
+JINHANA1494 currentOption = options.getOption(token)
+JINHANB1494 NOOP
+JINHANA1495 tokens.add(token)
+JINHANB1495 NOOP
+JINHANA1496 1
+JINHANB1496 0
+JINHANA1497 1
+JINHANB1497 -1
+JINHANA1498 i < token.length()
+JINHANB1498 i != token.length()
+JINHANA1499 i < token.length()
+JINHANB1499 i <= token.length()
+JINHANA1500 i < token.length()
+JINHANB1500 false
+JINHANA1501 options.hasOption(ch)
+JINHANB1501 false
+JINHANA1502 options.hasOption(ch)
+JINHANB1502 true
+JINHANA1503 tokens.add("-" + ch)
+JINHANB1503 NOOP
+JINHANA1504 currentOption = options.getOption(ch)
+JINHANB1504 NOOP
+JINHANA1505 1
+JINHANB1505 0
+JINHANA1506 1
+JINHANB1506 -1
+JINHANA1507 i + 1
+JINHANB1507 i % 1
+JINHANA1508 i + 1
+JINHANB1508 i * 1
+JINHANA1509 i + 1
+JINHANB1509 i - 1
+JINHANA1510 i + 1
+JINHANB1510 i / 1
+JINHANA1511 token.length() != (i + 1)
+JINHANB1511 token.length() < (i + 1)
+JINHANA1512 token.length() != (i + 1)
+JINHANB1512 token.length() > (i + 1)
+JINHANA1513 token.length() != (i + 1)
+JINHANB1513 true
+JINHANA1514 currentOption.hasArg() && (token.length() != (i + 1))
+JINHANB1514 currentOption.hasArg() == (token.length() != (i + 1))
+JINHANA1515 currentOption.hasArg() && (token.length() != (i + 1))
+JINHANB1515 false
+JINHANA1516 currentOption.hasArg() && (token.length() != (i + 1))
+JINHANB1516 currentOption.hasArg()
+JINHANA1517 currentOption.hasArg() && (token.length() != (i + 1))
+JINHANB1517 (token.length() != (i + 1))
+JINHANA1518 1
+JINHANB1518 0
+JINHANA1519 1
+JINHANB1519 -1
+JINHANA1520 i + 1
+JINHANB1520 i % 1
+JINHANA1521 i + 1
+JINHANB1521 i * 1
+JINHANA1522 i + 1
+JINHANB1522 i - 1
+JINHANA1523 i + 1
+JINHANB1523 i / 1
+JINHANA1524 tokens.add(token.substring(i + 1))
+JINHANB1524 NOOP
+JINHANA1525 stopAtNonOption
+JINHANB1525 false
+JINHANA1526 stopAtNonOption
+JINHANB1526 true
+JINHANA1527 true
+JINHANB1527 false
+JINHANA1528 processNonOptionToken(token.substring(i), true)
+JINHANB1528 NOOP
+JINHANA1529 tokens.add(token)
+JINHANB1529 NOOP
+JINHANA1530 PatternOptionBuilder.STRING_VALUE == clazz
+JINHANB1530 false
+JINHANA1531 PatternOptionBuilder.OBJECT_VALUE == clazz
+JINHANB1531 false
+JINHANA1532 PatternOptionBuilder.NUMBER_VALUE == clazz
+JINHANB1532 false
+JINHANA1533 PatternOptionBuilder.DATE_VALUE == clazz
+JINHANB1533 false
+JINHANA1534 PatternOptionBuilder.CLASS_VALUE == clazz
+JINHANB1534 false
+JINHANA1535 PatternOptionBuilder.FILE_VALUE == clazz
+JINHANB1535 false
+JINHANA1536 PatternOptionBuilder.EXISTING_FILE_VALUE == clazz
+JINHANB1536 false
+JINHANA1537 PatternOptionBuilder.FILES_VALUE == clazz
+JINHANB1537 false
+JINHANA1538 PatternOptionBuilder.URL_VALUE == clazz
+JINHANB1538 false
+JINHANA1539 instance = cl.newInstance()
+JINHANB1539 NOOP
+JINHANA1540 -1
+JINHANB1540 0
+JINHANA1541 -1
+JINHANB1541 1
+JINHANA1542 str.indexOf('.') != -1
+JINHANB1542 str.indexOf('.') < -1
+JINHANA1543 str.indexOf('.') != -1
+JINHANB1543 str.indexOf('.') > -1
+JINHANA1544 str.indexOf('.') != -1
+JINHANB1544 true
+JINHANA1545 str == null
+JINHANB1545 false
+JINHANA1546 str.startsWith("--")
+JINHANB1546 false
+JINHANA1547 str.startsWith("--")
+JINHANB1547 true
+JINHANA1548 2
+JINHANB1548 0
+JINHANA1549 2
+JINHANB1549 -2
+JINHANA1550 str.startsWith("-")
+JINHANB1550 false
+JINHANA1551 str.startsWith("-")
+JINHANB1551 true
+JINHANA1552 1
+JINHANB1552 0
+JINHANA1553 1
+JINHANB1553 -1
+JINHANA1554 1
+JINHANB1554 0
+JINHANA1555 1
+JINHANB1555 -1
+JINHANA1556 length > 1
+JINHANB1556 length != 1
+JINHANA1557 length > 1
+JINHANB1557 length >= 1
+JINHANA1558 length > 1
+JINHANB1558 false
+JINHANA1559 length > 1 && str.startsWith("\"")
+JINHANB1559 length > 1 == str.startsWith("\"")
+JINHANA1560 length > 1 && str.startsWith("\"")
+JINHANB1560 false
+JINHANA1561 length > 1 && str.startsWith("\"")
+JINHANB1561 length > 1
+JINHANA1562 length > 1 && str.startsWith("\"")
+JINHANB1562 str.startsWith("\"")
+JINHANA1563 length > 1 && str.startsWith("\"") && str.endsWith("\"")
+JINHANB1563 (length > 1 && str.startsWith("\"")) == str.endsWith("\"")
+JINHANA1564 length > 1 && str.startsWith("\"") && str.endsWith("\"")
+JINHANB1564 false
+JINHANA1565 length > 1 && str.startsWith("\"") && str.endsWith("\"")
+JINHANB1565 length > 1 && str.startsWith("\"")
+JINHANA1566 length > 1 && str.startsWith("\"") && str.endsWith("\"")
+JINHANB1566 str.endsWith("\"")
+JINHANA1567 1
+JINHANB1567 0
+JINHANA1568 1
+JINHANB1568 -1
+JINHANA1569 1
+JINHANB1569 0
+JINHANA1570 1
+JINHANB1570 -1
+JINHANA1571 length - 1
+JINHANB1571 length % 1
+JINHANA1572 length - 1
+JINHANB1572 length * 1
+JINHANA1573 length - 1
+JINHANB1573 length + 1
+JINHANA1574 length - 1
+JINHANB1574 length / 1
+JINHANA1575 -1
+JINHANB1575 0
+JINHANA1576 -1
+JINHANB1576 1
+JINHANA1577 str.substring(1, length - 1).indexOf('\"') == -1
+JINHANB1577 str.substring(1, length - 1).indexOf('\"') <= -1
+JINHANA1578 str.substring(1, length - 1).indexOf('\"') == -1
+JINHANB1578 str.substring(1, length - 1).indexOf('\"') >= -1
+JINHANA1579 str.substring(1, length - 1).indexOf('\"') == -1
+JINHANB1579 false
+JINHANA1580 length > 1 && str.startsWith("\"") && str.endsWith("\"") && str.substring(1, length - 1).indexOf('\"') == -1
+JINHANB1580 (length > 1 && str.startsWith("\"") && str.endsWith("\"")) == (str.substring(1, length - 1).indexOf('\"') == -1)
+JINHANA1581 length > 1 && str.startsWith("\"") && str.endsWith("\"") && str.substring(1, length - 1).indexOf('\"') == -1
+JINHANB1581 false
+JINHANA1582 length > 1 && str.startsWith("\"") && str.endsWith("\"") && str.substring(1, length - 1).indexOf('\"') == -1
+JINHANB1582 length > 1 && str.startsWith("\"") && str.endsWith("\"")
+JINHANA1583 length > 1 && str.startsWith("\"") && str.endsWith("\"") && str.substring(1, length - 1).indexOf('\"') == -1
+JINHANB1583 str.substring(1, length - 1).indexOf('\"') == -1
+JINHANA1584 1
+JINHANB1584 0
+JINHANA1585 1
+JINHANB1585 -1
+JINHANA1586 1
+JINHANB1586 0
+JINHANA1587 1
+JINHANB1587 -1
+JINHANA1588 length - 1
+JINHANB1588 length % 1
+JINHANA1589 length - 1
+JINHANB1589 length * 1
+JINHANA1590 length - 1
+JINHANB1590 length + 1
+JINHANA1591 length - 1
+JINHANB1591 length / 1
+JINHANA1592 str = str.substring(1, length - 1)
+JINHANB1592 NOOP

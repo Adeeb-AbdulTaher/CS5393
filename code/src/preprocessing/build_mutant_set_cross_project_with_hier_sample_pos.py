@@ -452,10 +452,11 @@ if __name__ == "__main__":
     # if args.is_cp:
     #     print("NOTE: you must set mutants_file and test_file manually when using this option")
 
-    tokenizer_dict = Macros.MODEL_DICT[args.model]
-    # tokenizer = tokenizer_dict["tokenizer"].from_pretrained(tokenizer_dict["pretrained"])
-    codet5_tokenizer = tokenizer_dict["tokenizer"].from_pretrained("/xxx/huggingface/models--salesforce--codet5-base", local_files_only=True)  # locally load codet5
-    codebert_tokenizer = tokenizer_dict["tokenizer"].from_pretrained("/xxx/huggingface/models--microsoft--codebert-base", local_files_only=True)  # locally load code-bert
+    # Load both tokenizers - use model identifiers from Macros
+    codet5_dict = Macros.MODEL_DICT["codet5"]
+    codebert_dict = Macros.MODEL_DICT["codebert"]
+    codet5_tokenizer = codet5_dict["tokenizer"].from_pretrained(codet5_dict["pretrained"], local_files_only=True)
+    codebert_tokenizer = codebert_dict["tokenizer"].from_pretrained(codebert_dict["pretrained"], local_files_only=True)
 
     utils.set_seed(Macros.random_seed)
     main(args, codet5_tokenizer, codebert_tokenizer)

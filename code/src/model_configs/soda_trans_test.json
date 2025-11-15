@@ -14,5 +14,5 @@
     "checkpoint_threshold": 1,
     "gru_embedding_dim": 192,
     "accum_iter": 8,
-    "pretrained_model_path":"/xxx/huggingface/models--salesforce--codet5-base"
+    "pretrained_model_path":"salesforce/codet5-base"
 }

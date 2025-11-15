@@ -20,9 +20,8 @@ import pytorch_warmup as warmup
 
 def init_model(model_config, train_dataset, device):
     pretrained_model_dict = Macros.MODEL_DICT[args.pretrained_trans]
-    
-    # pretrained_model = pretrained_model_dict["model"].from_pretrained(pretrained_model_dict["pretrained"])
-    pretrained_model = pretrained_model_dict["model"].from_pretrained("/xxx/huggingface/models--microsoft--codebert-base", local_files_only=True)  # locally load codet5
+    # Use the model identifier - transformers will automatically find it in the cache
+    pretrained_model = pretrained_model_dict["model"].from_pretrained(pretrained_model_dict["pretrained"], local_files_only=True)
     model = PretrainedTrans(
         trans=pretrained_model,
         embedding_dim=model_config["embedding_dim"],

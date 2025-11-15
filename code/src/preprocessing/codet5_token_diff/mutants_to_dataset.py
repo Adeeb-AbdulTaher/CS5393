@@ -177,5 +177,14 @@ if __name__ == "__main__":
     # tokenizer = tokenizer_dict["tokenizer"].from_pretrained(tokenizer_dict["pretrained"])
     tokenizer = tokenizer_dict["tokenizer"].from_pretrained("/xxx/huggingface/models--salesforce--codet5-base", local_files_only=True)  # locally load codet5
 
+    # Use the model identifier - transformers will automatically find it in the cache
+    # If you want to use local_files_only=True, uncomment the line below and set the correct path
+    # tokenizer = tokenizer_dict["tokenizer"].from_pretrained(tokenizer_dict["pretrained"], local_files_only=True)
+    # Alternative: If models are in a custom location, use this instead:
+    # import os
+    # cache_dir = os.path.join(os.path.expanduser('~'), '.cache', 'huggingface', 'hub')
+    # model_path = os.path.join(cache_dir, f"models--{tokenizer_dict['pretrained'].replace('/', '--')}")
+    # tokenizer = tokenizer_dict["tokenizer"].from_pretrained(model_path, local_files_only=True)
+
     utils.set_seed(Macros.random_seed)
     main(args, tokenizer)

@@ -137,8 +137,8 @@ if __name__ == "__main__":
     args = parser.parse_args()
 
     tokenizer_dict = Macros.MODEL_DICT[args.model]
-    # tokenizer = tokenizer_dict["tokenizer"].from_pretrained(tokenizer_dict["pretrained"])
-    tokenizer = tokenizer_dict["tokenizer"].from_pretrained("/xxx/huggingface/models--microsoft--codebert-base", local_files_only=True)  # locally load codebert
+    # Use the model identifier - transformers will automatically find it in the cache
+    tokenizer = tokenizer_dict["tokenizer"].from_pretrained(tokenizer_dict["pretrained"], local_files_only=True)
 
     utils.set_seed(Macros.random_seed)
     main(args, tokenizer)

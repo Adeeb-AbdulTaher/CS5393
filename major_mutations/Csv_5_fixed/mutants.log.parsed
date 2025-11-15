@@ -1,0 +1,1992 @@
+JINHANA1 parameter == null
+JINHANB1 false
+JINHANA2 false
+JINHANB2 true
+JINHANA3 true
+JINHANB3 false
+JINHANA4 false
+JINHANB4 true
+JINHANA5 false
+JINHANB5 true
+JINHANA6 false
+JINHANB6 true
+JINHANA7 true
+JINHANB7 false
+JINHANA8 false
+JINHANB8 true
+JINHANA9 c == LF
+JINHANB9 c <= LF
+JINHANA10 c == LF
+JINHANB10 c >= LF
+JINHANA11 c == LF
+JINHANB11 false
+JINHANA12 c == CR
+JINHANB12 c <= CR
+JINHANA13 c == CR
+JINHANB13 c >= CR
+JINHANA14 c == CR
+JINHANB14 false
+JINHANA15 c == LF || c == CR
+JINHANB15 c == LF != (c == CR)
+JINHANA16 c == LF || c == CR
+JINHANB16 c == LF
+JINHANA17 c == LF || c == CR
+JINHANB17 c == CR
+JINHANA18 c == LF || c == CR
+JINHANB18 true
+JINHANA19 c != null
+JINHANB19 true
+JINHANA20 c != null && isLineBreak(c.charValue())
+JINHANB20 c != null == isLineBreak(c.charValue())
+JINHANA21 c != null && isLineBreak(c.charValue())
+JINHANB21 false
+JINHANA22 c != null && isLineBreak(c.charValue())
+JINHANB22 c != null
+JINHANA23 c != null && isLineBreak(c.charValue())
+JINHANB23 isLineBreak(c.charValue())
+JINHANA24 false
+JINHANB24 true
+JINHANA25 false
+JINHANB25 true
+JINHANA26 false
+JINHANB26 true
+JINHANA27 isLineBreak(delimiter)
+JINHANB27 false
+JINHANA28 isLineBreak(delimiter)
+JINHANB28 true
+JINHANA29 header == null
+JINHANB29 false
+JINHANA30 this == obj
+JINHANB30 false
+JINHANA31 true
+JINHANB31 false
+JINHANA32 obj == null
+JINHANB32 false
+JINHANA33 false
+JINHANB33 true
+JINHANA34 getClass() != obj.getClass()
+JINHANB34 true
+JINHANA35 false
+JINHANB35 true
+JINHANA36 delimiter != other.delimiter
+JINHANB36 delimiter < other.delimiter
+JINHANA37 delimiter != other.delimiter
+JINHANB37 delimiter > other.delimiter
+JINHANA38 delimiter != other.delimiter
+JINHANB38 true
+JINHANA39 false
+JINHANB39 true
+JINHANA40 quotePolicy != other.quotePolicy
+JINHANB40 true
+JINHANA41 false
+JINHANB41 true
+JINHANA42 quoteChar == null
+JINHANB42 false
+JINHANA43 other.quoteChar != null
+JINHANB43 true
+JINHANA44 false
+JINHANB44 true
+JINHANA45 quoteChar.equals(other.quoteChar)
+JINHANB45 false
+JINHANA46 quoteChar.equals(other.quoteChar)
+JINHANB46 true
+JINHANA47 false
+JINHANB47 true
+JINHANA48 commentStart == null
+JINHANB48 false
+JINHANA49 other.commentStart != null
+JINHANB49 true
+JINHANA50 false
+JINHANB50 true
+JINHANA51 commentStart.equals(other.commentStart)
+JINHANB51 false
+JINHANA52 commentStart.equals(other.commentStart)
+JINHANB52 true
+JINHANA53 false
+JINHANB53 true
+JINHANA54 escape == null
+JINHANB54 false
+JINHANA55 other.escape != null
+JINHANB55 true
+JINHANA56 false
+JINHANB56 true
+JINHANA57 escape.equals(other.escape)
+JINHANB57 false
+JINHANA58 escape.equals(other.escape)
+JINHANB58 true
+JINHANA59 false
+JINHANB59 true
+JINHANA60 Arrays.equals(header, other.header)
+JINHANB60 false
+JINHANA61 Arrays.equals(header, other.header)
+JINHANB61 true
+JINHANA62 false
+JINHANB62 true
+JINHANA63 ignoreSurroundingSpaces != other.ignoreSurroundingSpaces
+JINHANB63 ignoreSurroundingSpaces
+JINHANA64 ignoreSurroundingSpaces != other.ignoreSurroundingSpaces
+JINHANB64 other.ignoreSurroundingSpaces
+JINHANA65 ignoreSurroundingSpaces != other.ignoreSurroundingSpaces
+JINHANB65 true
+JINHANA66 false
+JINHANB66 true
+JINHANA67 ignoreEmptyLines != other.ignoreEmptyLines
+JINHANB67 ignoreEmptyLines
+JINHANA68 ignoreEmptyLines != other.ignoreEmptyLines
+JINHANB68 other.ignoreEmptyLines
+JINHANA69 ignoreEmptyLines != other.ignoreEmptyLines
+JINHANB69 true
+JINHANA70 false
+JINHANB70 true
+JINHANA71 recordSeparator == null
+JINHANB71 false
+JINHANA72 other.recordSeparator != null
+JINHANB72 true
+JINHANA73 false
+JINHANB73 true
+JINHANA74 recordSeparator.equals(other.recordSeparator)
+JINHANB74 false
+JINHANA75 recordSeparator.equals(other.recordSeparator)
+JINHANB75 true
+JINHANA76 false
+JINHANB76 true
+JINHANA77 true
+JINHANB77 false
+JINHANA78 new CSVPrinter(out, this).printRecord(values)
+JINHANB78 NOOP
+JINHANA79 header != null
+JINHANB79 true
+JINHANA80 1
+JINHANB80 0
+JINHANA81 1
+JINHANB81 -1
+JINHANA82 prime * result
+JINHANB82 prime % result
+JINHANA83 prime * result
+JINHANB83 prime + result
+JINHANA84 prime * result
+JINHANB84 prime - result
+JINHANA85 prime * result
+JINHANB85 prime / result
+JINHANA86 prime * result + delimiter
+JINHANB86 prime * result % delimiter
+JINHANA87 prime * result + delimiter
+JINHANB87 prime * result * delimiter
+JINHANA88 prime * result + delimiter
+JINHANB88 prime * result - delimiter
+JINHANA89 prime * result + delimiter
+JINHANB89 prime * result / delimiter
+JINHANA90 result = prime * result + delimiter
+JINHANB90 NOOP
+JINHANA91 prime * result
+JINHANB91 prime % result
+JINHANA92 prime * result
+JINHANB92 prime + result
+JINHANA93 prime * result
+JINHANB93 prime - result
+JINHANA94 prime * result
+JINHANB94 prime / result
+JINHANA95 quotePolicy == null
+JINHANB95 false
+JINHANA96 0
+JINHANB96 1
+JINHANA97 0
+JINHANB97 -1
+JINHANA98 prime * result + ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+JINHANB98 prime * result % ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+JINHANA99 prime * result + ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+JINHANB99 prime * result * ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+JINHANA100 prime * result + ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+JINHANB100 prime * result - ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+JINHANA101 prime * result + ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+JINHANB101 prime * result / ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+JINHANA102 result = prime * result + ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+JINHANB102 NOOP
+JINHANA103 prime * result
+JINHANB103 prime % result
+JINHANA104 prime * result
+JINHANB104 prime + result
+JINHANA105 prime * result
+JINHANB105 prime - result
+JINHANA106 prime * result
+JINHANB106 prime / result
+JINHANA107 quoteChar == null
+JINHANB107 false
+JINHANA108 0
+JINHANB108 1
+JINHANA109 0
+JINHANB109 -1
+JINHANA110 prime * result + ((quoteChar == null) ? 0 : quoteChar.hashCode())
+JINHANB110 prime * result % ((quoteChar == null) ? 0 : quoteChar.hashCode())
+JINHANA111 prime * result + ((quoteChar == null) ? 0 : quoteChar.hashCode())
+JINHANB111 prime * result * ((quoteChar == null) ? 0 : quoteChar.hashCode())
+JINHANA112 prime * result + ((quoteChar == null) ? 0 : quoteChar.hashCode())
+JINHANB112 prime * result - ((quoteChar == null) ? 0 : quoteChar.hashCode())
+JINHANA113 prime * result + ((quoteChar == null) ? 0 : quoteChar.hashCode())
+JINHANB113 prime * result / ((quoteChar == null) ? 0 : quoteChar.hashCode())
+JINHANA114 result = prime * result + ((quoteChar == null) ? 0 : quoteChar.hashCode())
+JINHANB114 NOOP
+JINHANA115 prime * result
+JINHANB115 prime % result
+JINHANA116 prime * result
+JINHANB116 prime + result
+JINHANA117 prime * result
+JINHANB117 prime - result
+JINHANA118 prime * result
+JINHANB118 prime / result
+JINHANA119 commentStart == null
+JINHANB119 false
+JINHANA120 0
+JINHANB120 1
+JINHANA121 0
+JINHANB121 -1
+JINHANA122 prime * result + ((commentStart == null) ? 0 : commentStart.hashCode())
+JINHANB122 prime * result % ((commentStart == null) ? 0 : commentStart.hashCode())
+JINHANA123 prime * result + ((commentStart == null) ? 0 : commentStart.hashCode())
+JINHANB123 prime * result * ((commentStart == null) ? 0 : commentStart.hashCode())
+JINHANA124 prime * result + ((commentStart == null) ? 0 : commentStart.hashCode())
+JINHANB124 prime * result - ((commentStart == null) ? 0 : commentStart.hashCode())
+JINHANA125 prime * result + ((commentStart == null) ? 0 : commentStart.hashCode())
+JINHANB125 prime * result / ((commentStart == null) ? 0 : commentStart.hashCode())
+JINHANA126 result = prime * result + ((commentStart == null) ? 0 : commentStart.hashCode())
+JINHANB126 NOOP
+JINHANA127 prime * result
+JINHANB127 prime % result
+JINHANA128 prime * result
+JINHANB128 prime + result
+JINHANA129 prime * result
+JINHANB129 prime - result
+JINHANA130 prime * result
+JINHANB130 prime / result
+JINHANA131 escape == null
+JINHANB131 false
+JINHANA132 0
+JINHANB132 1
+JINHANA133 0
+JINHANB133 -1
+JINHANA134 prime * result + ((escape == null) ? 0 : escape.hashCode())
+JINHANB134 prime * result % ((escape == null) ? 0 : escape.hashCode())
+JINHANA135 prime * result + ((escape == null) ? 0 : escape.hashCode())
+JINHANB135 prime * result * ((escape == null) ? 0 : escape.hashCode())
+JINHANA136 prime * result + ((escape == null) ? 0 : escape.hashCode())
+JINHANB136 prime * result - ((escape == null) ? 0 : escape.hashCode())
+JINHANA137 prime * result + ((escape == null) ? 0 : escape.hashCode())
+JINHANB137 prime * result / ((escape == null) ? 0 : escape.hashCode())
+JINHANA138 result = prime * result + ((escape == null) ? 0 : escape.hashCode())
+JINHANB138 NOOP
+JINHANA139 prime * result
+JINHANB139 prime % result
+JINHANA140 prime * result
+JINHANB140 prime + result
+JINHANA141 prime * result
+JINHANB141 prime - result
+JINHANA142 prime * result
+JINHANB142 prime / result
+JINHANA143 ignoreSurroundingSpaces
+JINHANB143 false
+JINHANA144 ignoreSurroundingSpaces
+JINHANB144 true
+JINHANA145 1231
+JINHANB145 0
+JINHANA146 1231
+JINHANB146 -1231
+JINHANA147 1237
+JINHANB147 0
+JINHANA148 1237
+JINHANB148 -1237
+JINHANA149 prime * result + (ignoreSurroundingSpaces ? 1231 : 1237)
+JINHANB149 prime * result % (ignoreSurroundingSpaces ? 1231 : 1237)
+JINHANA150 prime * result + (ignoreSurroundingSpaces ? 1231 : 1237)
+JINHANB150 prime * result * (ignoreSurroundingSpaces ? 1231 : 1237)
+JINHANA151 prime * result + (ignoreSurroundingSpaces ? 1231 : 1237)
+JINHANB151 prime * result - (ignoreSurroundingSpaces ? 1231 : 1237)
+JINHANA152 prime * result + (ignoreSurroundingSpaces ? 1231 : 1237)
+JINHANB152 prime * result / (ignoreSurroundingSpaces ? 1231 : 1237)
+JINHANA153 result = prime * result + (ignoreSurroundingSpaces ? 1231 : 1237)
+JINHANB153 NOOP
+JINHANA154 prime * result
+JINHANB154 prime % result
+JINHANA155 prime * result
+JINHANB155 prime + result
+JINHANA156 prime * result
+JINHANB156 prime - result
+JINHANA157 prime * result
+JINHANB157 prime / result
+JINHANA158 ignoreEmptyLines
+JINHANB158 false
+JINHANA159 ignoreEmptyLines
+JINHANB159 true
+JINHANA160 1231
+JINHANB160 0
+JINHANA161 1231
+JINHANB161 -1231
+JINHANA162 1237
+JINHANB162 0
+JINHANA163 1237
+JINHANB163 -1237
+JINHANA164 prime * result + (ignoreEmptyLines ? 1231 : 1237)
+JINHANB164 prime * result % (ignoreEmptyLines ? 1231 : 1237)
+JINHANA165 prime * result + (ignoreEmptyLines ? 1231 : 1237)
+JINHANB165 prime * result * (ignoreEmptyLines ? 1231 : 1237)
+JINHANA166 prime * result + (ignoreEmptyLines ? 1231 : 1237)
+JINHANB166 prime * result - (ignoreEmptyLines ? 1231 : 1237)
+JINHANA167 prime * result + (ignoreEmptyLines ? 1231 : 1237)
+JINHANB167 prime * result / (ignoreEmptyLines ? 1231 : 1237)
+JINHANA168 result = prime * result + (ignoreEmptyLines ? 1231 : 1237)
+JINHANB168 NOOP
+JINHANA169 prime * result
+JINHANB169 prime % result
+JINHANA170 prime * result
+JINHANB170 prime + result
+JINHANA171 prime * result
+JINHANB171 prime - result
+JINHANA172 prime * result
+JINHANB172 prime / result
+JINHANA173 recordSeparator == null
+JINHANB173 false
+JINHANA174 0
+JINHANB174 1
+JINHANA175 0
+JINHANB175 -1
+JINHANA176 prime * result + ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+JINHANB176 prime * result % ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+JINHANA177 prime * result + ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+JINHANB177 prime * result * ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+JINHANA178 prime * result + ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+JINHANB178 prime * result - ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+JINHANA179 prime * result + ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+JINHANB179 prime * result / ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+JINHANA180 result = prime * result + ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+JINHANB180 NOOP
+JINHANA181 prime * result
+JINHANB181 prime % result
+JINHANA182 prime * result
+JINHANB182 prime + result
+JINHANA183 prime * result
+JINHANB183 prime - result
+JINHANA184 prime * result
+JINHANB184 prime / result
+JINHANA185 prime * result + Arrays.hashCode(header)
+JINHANB185 prime * result % Arrays.hashCode(header)
+JINHANA186 prime * result + Arrays.hashCode(header)
+JINHANB186 prime * result * Arrays.hashCode(header)
+JINHANA187 prime * result + Arrays.hashCode(header)
+JINHANB187 prime * result - Arrays.hashCode(header)
+JINHANA188 prime * result + Arrays.hashCode(header)
+JINHANB188 prime * result / Arrays.hashCode(header)
+JINHANA189 result = prime * result + Arrays.hashCode(header)
+JINHANB189 NOOP
+JINHANA190 commentStart != null
+JINHANB190 true
+JINHANA191 escape != null
+JINHANB191 true
+JINHANA192 nullString != null
+JINHANB192 true
+JINHANA193 quoteChar != null
+JINHANB193 true
+JINHANA194 sb.append("Delimiter=<").append(delimiter).append('>')
+JINHANB194 NOOP
+JINHANA195 isEscaping()
+JINHANB195 false
+JINHANA196 isEscaping()
+JINHANB196 true
+JINHANA197 sb.append(' ')
+JINHANB197 NOOP
+JINHANA198 sb.append("Escape=<").append(escape).append('>')
+JINHANB198 NOOP
+JINHANA199 isQuoting()
+JINHANB199 false
+JINHANA200 isQuoting()
+JINHANB200 true
+JINHANA201 sb.append(' ')
+JINHANB201 NOOP
+JINHANA202 sb.append("QuoteChar=<").append(quoteChar).append('>')
+JINHANB202 NOOP
+JINHANA203 isCommentingEnabled()
+JINHANB203 false
+JINHANA204 isCommentingEnabled()
+JINHANB204 true
+JINHANA205 sb.append(' ')
+JINHANB205 NOOP
+JINHANA206 sb.append("CommentStart=<").append(commentStart).append('>')
+JINHANB206 NOOP
+JINHANA207 isNullHandling()
+JINHANB207 false
+JINHANA208 isNullHandling()
+JINHANB208 true
+JINHANA209 sb.append(' ')
+JINHANB209 NOOP
+JINHANA210 sb.append("NullString=<").append(nullString).append('>')
+JINHANB210 NOOP
+JINHANA211 recordSeparator != null
+JINHANB211 true
+JINHANA212 sb.append(' ')
+JINHANB212 NOOP
+JINHANA213 sb.append("RecordSeparator=<").append(recordSeparator).append('>')
+JINHANB213 NOOP
+JINHANA214 getIgnoreEmptyLines()
+JINHANB214 false
+JINHANA215 getIgnoreEmptyLines()
+JINHANB215 true
+JINHANA216 sb.append(" EmptyLines:ignored")
+JINHANB216 NOOP
+JINHANA217 getIgnoreSurroundingSpaces()
+JINHANB217 false
+JINHANA218 getIgnoreSurroundingSpaces()
+JINHANB218 true
+JINHANA219 sb.append(" SurroundingSpaces:ignored")
+JINHANB219 NOOP
+JINHANA220 sb.append(" SkipHeaderRecord:").append(skipHeaderRecord)
+JINHANB220 NOOP
+JINHANA221 header != null
+JINHANB221 true
+JINHANA222 sb.append(' ')
+JINHANB222 NOOP
+JINHANA223 sb.append("Header:").append(Arrays.toString(header))
+JINHANB223 NOOP
+JINHANA224 quoteChar != null
+JINHANB224 true
+JINHANA225 delimiter == quoteChar.charValue()
+JINHANB225 delimiter <= quoteChar.charValue()
+JINHANA226 delimiter == quoteChar.charValue()
+JINHANB226 delimiter >= quoteChar.charValue()
+JINHANA227 delimiter == quoteChar.charValue()
+JINHANB227 false
+JINHANA228 quoteChar != null && delimiter == quoteChar.charValue()
+JINHANB228 quoteChar != null == (delimiter == quoteChar.charValue())
+JINHANA229 quoteChar != null && delimiter == quoteChar.charValue()
+JINHANB229 false
+JINHANA230 quoteChar != null && delimiter == quoteChar.charValue()
+JINHANB230 quoteChar != null
+JINHANA231 quoteChar != null && delimiter == quoteChar.charValue()
+JINHANB231 delimiter == quoteChar.charValue()
+JINHANA232 escape != null
+JINHANB232 true
+JINHANA233 delimiter == escape.charValue()
+JINHANB233 delimiter <= escape.charValue()
+JINHANA234 delimiter == escape.charValue()
+JINHANB234 delimiter >= escape.charValue()
+JINHANA235 delimiter == escape.charValue()
+JINHANB235 false
+JINHANA236 escape != null && delimiter == escape.charValue()
+JINHANB236 escape != null == (delimiter == escape.charValue())
+JINHANA237 escape != null && delimiter == escape.charValue()
+JINHANB237 false
+JINHANA238 escape != null && delimiter == escape.charValue()
+JINHANB238 escape != null
+JINHANA239 escape != null && delimiter == escape.charValue()
+JINHANB239 delimiter == escape.charValue()
+JINHANA240 commentStart != null
+JINHANB240 true
+JINHANA241 delimiter == commentStart.charValue()
+JINHANB241 delimiter <= commentStart.charValue()
+JINHANA242 delimiter == commentStart.charValue()
+JINHANB242 delimiter >= commentStart.charValue()
+JINHANA243 delimiter == commentStart.charValue()
+JINHANB243 false
+JINHANA244 commentStart != null && delimiter == commentStart.charValue()
+JINHANB244 commentStart != null == (delimiter == commentStart.charValue())
+JINHANA245 commentStart != null && delimiter == commentStart.charValue()
+JINHANB245 false
+JINHANA246 commentStart != null && delimiter == commentStart.charValue()
+JINHANB246 commentStart != null
+JINHANA247 commentStart != null && delimiter == commentStart.charValue()
+JINHANB247 delimiter == commentStart.charValue()
+JINHANA248 quoteChar != null
+JINHANB248 true
+JINHANA249 quoteChar != null && quoteChar.equals(commentStart)
+JINHANB249 quoteChar != null == quoteChar.equals(commentStart)
+JINHANA250 quoteChar != null && quoteChar.equals(commentStart)
+JINHANB250 false
+JINHANA251 quoteChar != null && quoteChar.equals(commentStart)
+JINHANB251 quoteChar != null
+JINHANA252 quoteChar != null && quoteChar.equals(commentStart)
+JINHANB252 quoteChar.equals(commentStart)
+JINHANA253 escape != null
+JINHANB253 true
+JINHANA254 escape != null && escape.equals(commentStart)
+JINHANB254 escape != null == escape.equals(commentStart)
+JINHANA255 escape != null && escape.equals(commentStart)
+JINHANB255 false
+JINHANA256 escape != null && escape.equals(commentStart)
+JINHANB256 escape != null
+JINHANA257 escape != null && escape.equals(commentStart)
+JINHANB257 escape.equals(commentStart)
+JINHANA258 escape == null
+JINHANB258 false
+JINHANA259 quotePolicy == Quote.NONE
+JINHANB259 false
+JINHANA260 escape == null && quotePolicy == Quote.NONE
+JINHANB260 escape == null == (quotePolicy == Quote.NONE)
+JINHANA261 escape == null && quotePolicy == Quote.NONE
+JINHANB261 false
+JINHANA262 escape == null && quotePolicy == Quote.NONE
+JINHANB262 escape == null
+JINHANA263 escape == null && quotePolicy == Quote.NONE
+JINHANB263 quotePolicy == Quote.NONE
+JINHANA264 header != null
+JINHANB264 true
+JINHANA265 set.addAll(Arrays.asList(header))
+JINHANB265 NOOP
+JINHANA266 set.size() != header.length
+JINHANB266 set.size() < header.length
+JINHANA267 set.size() != header.length
+JINHANB267 set.size() > header.length
+JINHANA268 set.size() != header.length
+JINHANB268 true
+JINHANA269 isLineBreak(commentStart)
+JINHANB269 false
+JINHANA270 isLineBreak(commentStart)
+JINHANB270 true
+JINHANA271 isLineBreak(delimiter)
+JINHANB271 false
+JINHANA272 isLineBreak(delimiter)
+JINHANB272 true
+JINHANA273 isLineBreak(escape)
+JINHANB273 false
+JINHANA274 isLineBreak(escape)
+JINHANB274 true
+JINHANA275 isLineBreak(quoteChar)
+JINHANB275 false
+JINHANA276 isLineBreak(quoteChar)
+JINHANB276 true
+JINHANA277 0
+JINHANB277 1
+JINHANA278 0
+JINHANB278 -1
+JINHANA279 content.setLength(0)
+JINHANB279 NOOP
+JINHANA280 type = INVALID
+JINHANB280 NOOP
+JINHANA281 false
+JINHANB281 true
+JINHANA282 isReady = false
+JINHANB282 NOOP
+JINHANA283 Assertions.notNull(file, "file")
+JINHANB283 NOOP
+JINHANA284 Assertions.notNull(format, "format")
+JINHANB284 NOOP
+JINHANA285 Assertions.notNull(string, "string")
+JINHANB285 NOOP
+JINHANA286 Assertions.notNull(format, "format")
+JINHANB286 NOOP
+JINHANA287 Assertions.notNull(url, "url")
+JINHANB287 NOOP
+JINHANA288 Assertions.notNull(charset, "charset")
+JINHANB288 NOOP
+JINHANA289 Assertions.notNull(format, "format")
+JINHANB289 NOOP
+JINHANA290 charset == null
+JINHANB290 false
+JINHANA291 Assertions.notNull(reader, "reader")
+JINHANB291 NOOP
+JINHANA292 Assertions.notNull(format, "format")
+JINHANB292 NOOP
+JINHANA293 format.validate()
+JINHANB293 NOOP
+JINHANA294 nullString == null
+JINHANB294 false
+JINHANA295 this.record.add(input)
+JINHANB295 NOOP
+JINHANA296 input.equalsIgnoreCase(nullString)
+JINHANB296 false
+JINHANA297 input.equalsIgnoreCase(nullString)
+JINHANB297 true
+JINHANA298 this.record.add(input.equalsIgnoreCase(nullString) ? null : input)
+JINHANB298 NOOP
+JINHANA299 this.lexer != null
+JINHANB299 true
+JINHANA300 this.lexer.close()
+JINHANB300 NOOP
+JINHANA301 this.headerMap == null
+JINHANB301 false
+JINHANA302 records.add(rec)
+JINHANB302 NOOP
+JINHANA303 formatHeader != null
+JINHANB303 true
+JINHANA304 hdrMap = new LinkedHashMap<String, Integer>()
+JINHANB304 NOOP
+JINHANA305 0
+JINHANB305 1
+JINHANA306 0
+JINHANB306 -1
+JINHANA307 formatHeader.length == 0
+JINHANB307 formatHeader.length <= 0
+JINHANA308 formatHeader.length == 0
+JINHANB308 formatHeader.length >= 0
+JINHANA309 formatHeader.length == 0
+JINHANB309 false
+JINHANA310 nextRecord != null
+JINHANB310 true
+JINHANA311 header = nextRecord.values()
+JINHANB311 NOOP
+JINHANA312 this.format.getSkipHeaderRecord()
+JINHANB312 false
+JINHANA313 this.format.getSkipHeaderRecord()
+JINHANB313 true
+JINHANA314 this.nextRecord()
+JINHANB314 NOOP
+JINHANA315 header = formatHeader
+JINHANB315 NOOP
+JINHANA316 header != null
+JINHANB316 true
+JINHANA317 0
+JINHANB317 1
+JINHANA318 0
+JINHANB318 -1
+JINHANA319 i < header.length
+JINHANB319 i != header.length
+JINHANA320 i < header.length
+JINHANB320 i <= header.length
+JINHANA321 i < header.length
+JINHANB321 false
+JINHANA322 hdrMap.put(header[i], Integer.valueOf(i))
+JINHANB322 NOOP
+JINHANA323 CSVParser.this.isClosed()
+JINHANB323 false
+JINHANA324 CSVParser.this.isClosed()
+JINHANB324 true
+JINHANA325 false
+JINHANB325 true
+JINHANA326 this.current == null
+JINHANB326 false
+JINHANA327 this.current = this.getNextRecord()
+JINHANB327 NOOP
+JINHANA328 this.current != null
+JINHANB328 true
+JINHANA329 CSVParser.this.isClosed()
+JINHANB329 false
+JINHANA330 CSVParser.this.isClosed()
+JINHANB330 true
+JINHANA331 this.current = null
+JINHANB331 NOOP
+JINHANA332 next == null
+JINHANB332 false
+JINHANA333 next = this.getNextRecord()
+JINHANB333 NOOP
+JINHANA334 next == null
+JINHANB334 false
+JINHANA335 this.record.clear()
+JINHANB335 NOOP
+JINHANA336 this.reusableToken.reset()
+JINHANB336 NOOP
+JINHANA337 this.lexer.nextToken(this.reusableToken)
+JINHANB337 NOOP
+JINHANA338 this.addRecordValue()
+JINHANB338 NOOP
+JINHANA339 this.addRecordValue()
+JINHANB339 NOOP
+JINHANA340 this.reusableToken.isReady
+JINHANB340 false
+JINHANA341 this.reusableToken.isReady
+JINHANB341 true
+JINHANA342 this.addRecordValue()
+JINHANB342 NOOP
+JINHANA343 sb == null
+JINHANB343 false
+JINHANA344 sb = new StringBuilder()
+JINHANB344 NOOP
+JINHANA345 sb.append(Constants.LF)
+JINHANB345 NOOP
+JINHANA346 sb.append(this.reusableToken.content)
+JINHANB346 NOOP
+JINHANA347 this.reusableToken.type = TOKEN
+JINHANB347 NOOP
+JINHANA348 this.reusableToken.type == TOKEN
+JINHANB348 false
+JINHANA349 this.record.isEmpty()
+JINHANB349 false
+JINHANA350 this.record.isEmpty()
+JINHANB350 true
+JINHANA351 this.recordNumber++
+JINHANB351 NOOP
+JINHANA352 sb == null
+JINHANB352 false
+JINHANA353 result = new CSVRecord(this.record.toArray(new String[this.record.size()]), this.headerMap, comment, this.recordNumber)
+JINHANB353 NOOP
+JINHANA354 0
+JINHANB354 1
+JINHANA355 0
+JINHANB355 -1
+JINHANA356 values != null
+JINHANB356 true
+JINHANA357 mapping == null
+JINHANB357 false
+JINHANA358 index == null
+JINHANB358 false
+JINHANA359 mapping == null
+JINHANB359 false
+JINHANA360 true
+JINHANB360 false
+JINHANA361 mapping.size() == values.length
+JINHANB361 mapping.size() <= values.length
+JINHANA362 mapping.size() == values.length
+JINHANB362 mapping.size() >= values.length
+JINHANA363 mapping.size() == values.length
+JINHANB363 false
+JINHANA364 mapping != null
+JINHANB364 true
+JINHANA365 false
+JINHANB365 true
+JINHANA366 mapping.get(name).intValue() < values.length
+JINHANB366 mapping.get(name).intValue() != values.length
+JINHANA367 mapping.get(name).intValue() < values.length
+JINHANB367 mapping.get(name).intValue() <= values.length
+JINHANA368 mapping.get(name).intValue() < values.length
+JINHANB368 false
+JINHANA369 isMapped(name) && mapping.get(name).intValue() < values.length
+JINHANB369 isMapped(name) == mapping.get(name).intValue() < values.length
+JINHANA370 isMapped(name) && mapping.get(name).intValue() < values.length
+JINHANB370 false
+JINHANA371 isMapped(name) && mapping.get(name).intValue() < values.length
+JINHANB371 isMapped(name)
+JINHANA372 isMapped(name) && mapping.get(name).intValue() < values.length
+JINHANB372 mapping.get(name).intValue() < values.length
+JINHANA373 map.put(entry.getKey(), values[entry.getValue().intValue()])
+JINHANB373 NOOP
+JINHANA374 ignoreEmptyLines
+JINHANB374 false
+JINHANA375 ignoreEmptyLines
+JINHANB375 true
+JINHANA376 eol && isStartOfLine(lastChar)
+JINHANB376 eol == isStartOfLine(lastChar)
+JINHANA377 eol && isStartOfLine(lastChar)
+JINHANB377 false
+JINHANA378 eol && isStartOfLine(lastChar)
+JINHANB378 eol
+JINHANA379 eol && isStartOfLine(lastChar)
+JINHANB379 isStartOfLine(lastChar)
+JINHANA380 lastChar = c
+JINHANB380 NOOP
+JINHANA381 c = in.read()
+JINHANB381 NOOP
+JINHANA382 eol = readEndOfLine(c)
+JINHANB382 NOOP
+JINHANA383 isEndOfFile(c)
+JINHANB383 false
+JINHANA384 isEndOfFile(c)
+JINHANB384 true
+JINHANA385 token.type = EOF
+JINHANB385 NOOP
+JINHANA386 !isDelimiter(lastChar) && isEndOfFile(c)
+JINHANB386 !isDelimiter(lastChar) == isEndOfFile(c)
+JINHANA387 !isDelimiter(lastChar) && isEndOfFile(c)
+JINHANB387 false
+JINHANA388 !isDelimiter(lastChar) && isEndOfFile(c)
+JINHANB388 !isDelimiter(lastChar)
+JINHANA389 !isDelimiter(lastChar) && isEndOfFile(c)
+JINHANB389 isEndOfFile(c)
+JINHANA390 isEndOfFile(lastChar) || (!isDelimiter(lastChar) && isEndOfFile(c))
+JINHANB390 isEndOfFile(lastChar) != (!isDelimiter(lastChar) && isEndOfFile(c))
+JINHANA391 isEndOfFile(lastChar) || (!isDelimiter(lastChar) && isEndOfFile(c))
+JINHANB391 isEndOfFile(lastChar)
+JINHANA392 isEndOfFile(lastChar) || (!isDelimiter(lastChar) && isEndOfFile(c))
+JINHANB392 (!isDelimiter(lastChar) && isEndOfFile(c))
+JINHANA393 isEndOfFile(lastChar) || (!isDelimiter(lastChar) && isEndOfFile(c))
+JINHANB393 true
+JINHANA394 token.type = EOF
+JINHANB394 NOOP
+JINHANA395 isStartOfLine(lastChar) && isCommentStart(c)
+JINHANB395 isStartOfLine(lastChar) == isCommentStart(c)
+JINHANA396 isStartOfLine(lastChar) && isCommentStart(c)
+JINHANB396 false
+JINHANA397 isStartOfLine(lastChar) && isCommentStart(c)
+JINHANB397 isStartOfLine(lastChar)
+JINHANA398 isStartOfLine(lastChar) && isCommentStart(c)
+JINHANB398 isCommentStart(c)
+JINHANA399 line == null
+JINHANB399 false
+JINHANA400 token.type = EOF
+JINHANB400 NOOP
+JINHANA401 token.content.append(comment)
+JINHANB401 NOOP
+JINHANA402 token.type = COMMENT
+JINHANB402 NOOP
+JINHANA403 token.type == INVALID
+JINHANB403 false
+JINHANA404 ignoreSurroundingSpaces
+JINHANB404 false
+JINHANA405 ignoreSurroundingSpaces
+JINHANB405 true
+JINHANA406 isWhitespace(c) && !eol
+JINHANB406 isWhitespace(c) == !eol
+JINHANA407 isWhitespace(c) && !eol
+JINHANB407 false
+JINHANA408 isWhitespace(c) && !eol
+JINHANB408 isWhitespace(c)
+JINHANA409 isWhitespace(c) && !eol
+JINHANB409 !eol
+JINHANA410 c = in.read()
+JINHANB410 NOOP
+JINHANA411 eol = readEndOfLine(c)
+JINHANB411 NOOP
+JINHANA412 isDelimiter(c)
+JINHANB412 false
+JINHANA413 isDelimiter(c)
+JINHANB413 true
+JINHANA414 token.type = TOKEN
+JINHANB414 NOOP
+JINHANA415 eol
+JINHANB415 false
+JINHANA416 eol
+JINHANB416 true
+JINHANA417 token.type = EORECORD
+JINHANB417 NOOP
+JINHANA418 isQuoteChar(c)
+JINHANB418 false
+JINHANA419 isQuoteChar(c)
+JINHANB419 true
+JINHANA420 parseEncapsulatedToken(token)
+JINHANB420 NOOP
+JINHANA421 isEndOfFile(c)
+JINHANB421 false
+JINHANA422 isEndOfFile(c)
+JINHANB422 true
+JINHANA423 token.type = EOF
+JINHANB423 NOOP
+JINHANA424 true
+JINHANB424 false
+JINHANA425 token.isReady = true
+JINHANB425 NOOP
+JINHANA426 parseSimpleToken(token, c)
+JINHANB426 NOOP
+JINHANA427 readEndOfLine(ch)
+JINHANB427 false
+JINHANA428 readEndOfLine(ch)
+JINHANB428 true
+JINHANA429 token.type = EORECORD
+JINHANB429 NOOP
+JINHANA430 isEndOfFile(ch)
+JINHANB430 false
+JINHANA431 isEndOfFile(ch)
+JINHANB431 true
+JINHANA432 token.type = EOF
+JINHANB432 NOOP
+JINHANA433 true
+JINHANB433 false
+JINHANA434 token.isReady = true
+JINHANB434 NOOP
+JINHANA435 isDelimiter(ch)
+JINHANB435 false
+JINHANA436 isDelimiter(ch)
+JINHANB436 true
+JINHANA437 token.type = TOKEN
+JINHANB437 NOOP
+JINHANA438 isEscape(ch)
+JINHANB438 false
+JINHANA439 isEscape(ch)
+JINHANB439 true
+JINHANA440 unescaped == Constants.END_OF_STREAM
+JINHANB440 unescaped <= Constants.END_OF_STREAM
+JINHANA441 unescaped == Constants.END_OF_STREAM
+JINHANB441 unescaped >= Constants.END_OF_STREAM
+JINHANA442 unescaped == Constants.END_OF_STREAM
+JINHANB442 false
+JINHANA443 token.content.append((char)ch).append((char)in.getLastChar())
+JINHANB443 NOOP
+JINHANA444 token.content.append((char)unescaped)
+JINHANB444 NOOP
+JINHANA445 ch = in.read()
+JINHANB445 NOOP
+JINHANA446 token.content.append((char)ch)
+JINHANB446 NOOP
+JINHANA447 ch = in.read()
+JINHANB447 NOOP
+JINHANA448 ignoreSurroundingSpaces
+JINHANB448 false
+JINHANA449 ignoreSurroundingSpaces
+JINHANB449 true
+JINHANA450 trimTrailingSpaces(token.content)
+JINHANB450 NOOP
+JINHANA451 isEscape(c)
+JINHANB451 false
+JINHANA452 isEscape(c)
+JINHANB452 true
+JINHANA453 unescaped == Constants.END_OF_STREAM
+JINHANB453 unescaped <= Constants.END_OF_STREAM
+JINHANA454 unescaped == Constants.END_OF_STREAM
+JINHANB454 unescaped >= Constants.END_OF_STREAM
+JINHANA455 unescaped == Constants.END_OF_STREAM
+JINHANB455 false
+JINHANA456 token.content.append((char)c).append((char)in.getLastChar())
+JINHANB456 NOOP
+JINHANA457 token.content.append((char)unescaped)
+JINHANB457 NOOP
+JINHANA458 isQuoteChar(c)
+JINHANB458 false
+JINHANA459 isQuoteChar(c)
+JINHANB459 true
+JINHANA460 isQuoteChar(in.lookAhead())
+JINHANB460 false
+JINHANA461 isQuoteChar(in.lookAhead())
+JINHANB461 true
+JINHANA462 c = in.read()
+JINHANB462 NOOP
+JINHANA463 token.content.append((char)c)
+JINHANB463 NOOP
+JINHANA464 c = in.read()
+JINHANB464 NOOP
+JINHANA465 isDelimiter(c)
+JINHANB465 false
+JINHANA466 isDelimiter(c)
+JINHANB466 true
+JINHANA467 token.type = TOKEN
+JINHANB467 NOOP
+JINHANA468 isEndOfFile(c)
+JINHANB468 false
+JINHANA469 isEndOfFile(c)
+JINHANB469 true
+JINHANA470 token.type = EOF
+JINHANB470 NOOP
+JINHANA471 true
+JINHANB471 false
+JINHANA472 token.isReady = true
+JINHANB472 NOOP
+JINHANA473 readEndOfLine(c)
+JINHANB473 false
+JINHANA474 readEndOfLine(c)
+JINHANB474 true
+JINHANA475 token.type = EORECORD
+JINHANB475 NOOP
+JINHANA476 isWhitespace(c)
+JINHANB476 false
+JINHANA477 isWhitespace(c)
+JINHANB477 true
+JINHANA478 isEndOfFile(c)
+JINHANB478 false
+JINHANA479 isEndOfFile(c)
+JINHANB479 true
+JINHANA480 token.content.append((char)c)
+JINHANB480 NOOP
+JINHANA481 c == null
+JINHANB481 false
+JINHANA482 isMetaChar(ch)
+JINHANB482 false
+JINHANA483 isMetaChar(ch)
+JINHANB483 true
+JINHANA484 0
+JINHANB484 1
+JINHANA485 0
+JINHANB485 -1
+JINHANA486 length > 0
+JINHANB486 length != 0
+JINHANA487 length > 0
+JINHANB487 length >= 0
+JINHANA488 length > 0
+JINHANB488 false
+JINHANA489 1
+JINHANB489 0
+JINHANA490 1
+JINHANB490 -1
+JINHANA491 length - 1
+JINHANB491 length % 1
+JINHANA492 length - 1
+JINHANB492 length * 1
+JINHANA493 length - 1
+JINHANB493 length + 1
+JINHANA494 length - 1
+JINHANB494 length / 1
+JINHANA495 length > 0 && Character.isWhitespace(buffer.charAt(length - 1))
+JINHANB495 length > 0 == Character.isWhitespace(buffer.charAt(length - 1))
+JINHANA496 length > 0 && Character.isWhitespace(buffer.charAt(length - 1))
+JINHANB496 false
+JINHANA497 length > 0 && Character.isWhitespace(buffer.charAt(length - 1))
+JINHANB497 length > 0
+JINHANA498 length > 0 && Character.isWhitespace(buffer.charAt(length - 1))
+JINHANB498 Character.isWhitespace(buffer.charAt(length - 1))
+JINHANA499 1
+JINHANB499 0
+JINHANA500 1
+JINHANB500 -1
+JINHANA501 length - 1
+JINHANB501 length % 1
+JINHANA502 length - 1
+JINHANB502 length * 1
+JINHANA503 length - 1
+JINHANB503 length + 1
+JINHANA504 length - 1
+JINHANB504 length / 1
+JINHANA505 length = length - 1
+JINHANB505 NOOP
+JINHANA506 length != buffer.length()
+JINHANB506 length < buffer.length()
+JINHANA507 length != buffer.length()
+JINHANB507 length > buffer.length()
+JINHANA508 length != buffer.length()
+JINHANB508 true
+JINHANA509 buffer.setLength(length)
+JINHANB509 NOOP
+JINHANA510 ch == CR
+JINHANB510 ch <= CR
+JINHANA511 ch == CR
+JINHANB511 ch >= CR
+JINHANA512 ch == CR
+JINHANB512 false
+JINHANA513 in.lookAhead() == LF
+JINHANB513 in.lookAhead() <= LF
+JINHANA514 in.lookAhead() == LF
+JINHANB514 in.lookAhead() >= LF
+JINHANA515 in.lookAhead() == LF
+JINHANB515 false
+JINHANA516 ch == CR && in.lookAhead() == LF
+JINHANB516 ch == CR == (in.lookAhead() == LF)
+JINHANA517 ch == CR && in.lookAhead() == LF
+JINHANB517 false
+JINHANA518 ch == CR && in.lookAhead() == LF
+JINHANB518 ch == CR
+JINHANA519 ch == CR && in.lookAhead() == LF
+JINHANB519 in.lookAhead() == LF
+JINHANA520 ch = in.read()
+JINHANB520 NOOP
+JINHANA521 ch == LF
+JINHANB521 ch <= LF
+JINHANA522 ch == LF
+JINHANB522 ch >= LF
+JINHANA523 ch == LF
+JINHANB523 false
+JINHANA524 ch == CR
+JINHANB524 ch <= CR
+JINHANA525 ch == CR
+JINHANB525 ch >= CR
+JINHANA526 ch == CR
+JINHANB526 false
+JINHANA527 ch == LF || ch == CR
+JINHANB527 ch == LF != (ch == CR)
+JINHANA528 ch == LF || ch == CR
+JINHANB528 ch == LF
+JINHANA529 ch == LF || ch == CR
+JINHANB529 ch == CR
+JINHANA530 ch == LF || ch == CR
+JINHANB530 true
+JINHANA531 !isDelimiter(ch) && Character.isWhitespace((char)ch)
+JINHANB531 !isDelimiter(ch) == Character.isWhitespace((char)ch)
+JINHANA532 !isDelimiter(ch) && Character.isWhitespace((char)ch)
+JINHANB532 false
+JINHANA533 !isDelimiter(ch) && Character.isWhitespace((char)ch)
+JINHANB533 !isDelimiter(ch)
+JINHANA534 !isDelimiter(ch) && Character.isWhitespace((char)ch)
+JINHANB534 Character.isWhitespace((char)ch)
+JINHANA535 ch == LF
+JINHANB535 ch <= LF
+JINHANA536 ch == LF
+JINHANB536 ch >= LF
+JINHANA537 ch == LF
+JINHANB537 false
+JINHANA538 ch == CR
+JINHANB538 ch <= CR
+JINHANA539 ch == CR
+JINHANB539 ch >= CR
+JINHANA540 ch == CR
+JINHANB540 false
+JINHANA541 ch == LF || ch == CR
+JINHANB541 ch == LF != (ch == CR)
+JINHANA542 ch == LF || ch == CR
+JINHANB542 ch == LF
+JINHANA543 ch == LF || ch == CR
+JINHANB543 ch == CR
+JINHANA544 ch == LF || ch == CR
+JINHANB544 true
+JINHANA545 ch == UNDEFINED
+JINHANB545 ch <= UNDEFINED
+JINHANA546 ch == UNDEFINED
+JINHANB546 ch >= UNDEFINED
+JINHANA547 ch == UNDEFINED
+JINHANB547 false
+JINHANA548 ch == LF || ch == CR || ch == UNDEFINED
+JINHANB548 (ch == LF || ch == CR) != (ch == UNDEFINED)
+JINHANA549 ch == LF || ch == CR || ch == UNDEFINED
+JINHANB549 ch == LF || ch == CR
+JINHANA550 ch == LF || ch == CR || ch == UNDEFINED
+JINHANB550 ch == UNDEFINED
+JINHANA551 ch == LF || ch == CR || ch == UNDEFINED
+JINHANB551 true
+JINHANA552 ch == END_OF_STREAM
+JINHANB552 ch <= END_OF_STREAM
+JINHANA553 ch == END_OF_STREAM
+JINHANB553 ch >= END_OF_STREAM
+JINHANA554 ch == END_OF_STREAM
+JINHANB554 false
+JINHANA555 ch == delimiter
+JINHANB555 ch <= delimiter
+JINHANA556 ch == delimiter
+JINHANB556 ch >= delimiter
+JINHANA557 ch == delimiter
+JINHANB557 false
+JINHANA558 ch == escape
+JINHANB558 ch <= escape
+JINHANA559 ch == escape
+JINHANB559 ch >= escape
+JINHANA560 ch == escape
+JINHANB560 false
+JINHANA561 ch == quoteChar
+JINHANB561 ch <= quoteChar
+JINHANA562 ch == quoteChar
+JINHANB562 ch >= quoteChar
+JINHANA563 ch == quoteChar
+JINHANB563 false
+JINHANA564 ch == commentStart
+JINHANB564 ch <= commentStart
+JINHANA565 ch == commentStart
+JINHANB565 ch >= commentStart
+JINHANA566 ch == commentStart
+JINHANB566 false
+JINHANA567 ch == delimiter
+JINHANB567 ch <= delimiter
+JINHANA568 ch == delimiter
+JINHANB568 ch >= delimiter
+JINHANA569 ch == delimiter
+JINHANB569 false
+JINHANA570 ch == escape
+JINHANB570 ch <= escape
+JINHANA571 ch == escape
+JINHANB571 ch >= escape
+JINHANA572 ch == escape
+JINHANB572 false
+JINHANA573 ch == delimiter || ch == escape
+JINHANB573 ch == delimiter != (ch == escape)
+JINHANA574 ch == delimiter || ch == escape
+JINHANB574 ch == delimiter
+JINHANA575 ch == delimiter || ch == escape
+JINHANB575 ch == escape
+JINHANA576 ch == delimiter || ch == escape
+JINHANB576 true
+JINHANA577 ch == quoteChar
+JINHANB577 ch <= quoteChar
+JINHANA578 ch == quoteChar
+JINHANB578 ch >= quoteChar
+JINHANA579 ch == quoteChar
+JINHANB579 false
+JINHANA580 ch == delimiter || ch == escape || ch == quoteChar
+JINHANB580 (ch == delimiter || ch == escape) != (ch == quoteChar)
+JINHANA581 ch == delimiter || ch == escape || ch == quoteChar
+JINHANB581 ch == delimiter || ch == escape
+JINHANA582 ch == delimiter || ch == escape || ch == quoteChar
+JINHANB582 ch == quoteChar
+JINHANA583 ch == delimiter || ch == escape || ch == quoteChar
+JINHANB583 true
+JINHANA584 ch == commentStart
+JINHANB584 ch <= commentStart
+JINHANA585 ch == commentStart
+JINHANB585 ch >= commentStart
+JINHANA586 ch == commentStart
+JINHANB586 false
+JINHANA587 ch == delimiter || ch == escape || ch == quoteChar || ch == commentStart
+JINHANB587 (ch == delimiter || ch == escape || ch == quoteChar) != (ch == commentStart)
+JINHANA588 ch == delimiter || ch == escape || ch == quoteChar || ch == commentStart
+JINHANB588 ch == delimiter || ch == escape || ch == quoteChar
+JINHANA589 ch == delimiter || ch == escape || ch == quoteChar || ch == commentStart
+JINHANB589 ch == commentStart
+JINHANA590 ch == delimiter || ch == escape || ch == quoteChar || ch == commentStart
+JINHANB590 true
+JINHANA591 in.close()
+JINHANB591 NOOP
+JINHANA592 0
+JINHANB592 1
+JINHANA593 0
+JINHANB593 -1
+JINHANA594 current == CR
+JINHANB594 current <= CR
+JINHANA595 current == CR
+JINHANB595 current >= CR
+JINHANA596 current == CR
+JINHANB596 false
+JINHANA597 current == LF
+JINHANB597 current <= LF
+JINHANA598 current == LF
+JINHANB598 current >= LF
+JINHANA599 current == LF
+JINHANB599 false
+JINHANA600 lastChar != CR
+JINHANB600 lastChar < CR
+JINHANA601 lastChar != CR
+JINHANB601 lastChar > CR
+JINHANA602 lastChar != CR
+JINHANB602 true
+JINHANA603 current == LF && lastChar != CR
+JINHANB603 current == LF == (lastChar != CR)
+JINHANA604 current == LF && lastChar != CR
+JINHANB604 false
+JINHANA605 current == LF && lastChar != CR
+JINHANB605 current == LF
+JINHANA606 current == LF && lastChar != CR
+JINHANB606 lastChar != CR
+JINHANA607 current == CR || (current == LF && lastChar != CR)
+JINHANB607 current == CR != (current == LF && lastChar != CR)
+JINHANA608 current == CR || (current == LF && lastChar != CR)
+JINHANB608 current == CR
+JINHANA609 current == CR || (current == LF && lastChar != CR)
+JINHANB609 (current == LF && lastChar != CR)
+JINHANA610 current == CR || (current == LF && lastChar != CR)
+JINHANB610 true
+JINHANA611 eolCounter++
+JINHANB611 NOOP
+JINHANA612 lastChar = current
+JINHANB612 NOOP
+JINHANA613 0
+JINHANB613 1
+JINHANA614 0
+JINHANB614 -1
+JINHANA615 length == 0
+JINHANB615 length <= 0
+JINHANA616 length == 0
+JINHANB616 length >= 0
+JINHANA617 length == 0
+JINHANB617 false
+JINHANA618 0
+JINHANB618 1
+JINHANA619 0
+JINHANB619 -1
+JINHANA620 0
+JINHANB620 1
+JINHANA621 0
+JINHANB621 -1
+JINHANA622 len > 0
+JINHANB622 len != 0
+JINHANA623 len > 0
+JINHANB623 len >= 0
+JINHANA624 len > 0
+JINHANB624 false
+JINHANA625 offset + len
+JINHANB625 offset % len
+JINHANA626 offset + len
+JINHANB626 offset * len
+JINHANA627 offset + len
+JINHANB627 offset - len
+JINHANA628 offset + len
+JINHANB628 offset / len
+JINHANA629 i < offset + len
+JINHANB629 i != offset + len
+JINHANA630 i < offset + len
+JINHANB630 i <= offset + len
+JINHANA631 i < offset + len
+JINHANB631 false
+JINHANA632 ch == LF
+JINHANB632 ch <= LF
+JINHANA633 ch == LF
+JINHANB633 ch >= LF
+JINHANA634 ch == LF
+JINHANB634 false
+JINHANA635 0
+JINHANB635 1
+JINHANA636 0
+JINHANB636 -1
+JINHANA637 i > 0
+JINHANB637 i != 0
+JINHANA638 i > 0
+JINHANB638 i >= 0
+JINHANA639 i > 0
+JINHANB639 false
+JINHANA640 1
+JINHANB640 0
+JINHANA641 1
+JINHANB641 -1
+JINHANA642 i - 1
+JINHANB642 i % 1
+JINHANA643 i - 1
+JINHANB643 i * 1
+JINHANA644 i - 1
+JINHANB644 i + 1
+JINHANA645 i - 1
+JINHANB645 i / 1
+JINHANA646 CR != (i > 0 ? buf[i - 1] : lastChar)
+JINHANB646 CR < (i > 0 ? buf[i - 1] : lastChar)
+JINHANA647 CR != (i > 0 ? buf[i - 1] : lastChar)
+JINHANB647 CR > (i > 0 ? buf[i - 1] : lastChar)
+JINHANA648 CR != (i > 0 ? buf[i - 1] : lastChar)
+JINHANB648 true
+JINHANA649 eolCounter++
+JINHANB649 NOOP
+JINHANA650 ch == CR
+JINHANB650 ch <= CR
+JINHANA651 ch == CR
+JINHANB651 ch >= CR
+JINHANA652 ch == CR
+JINHANB652 false
+JINHANA653 eolCounter++
+JINHANB653 NOOP
+JINHANA654 offset + len
+JINHANB654 offset % len
+JINHANA655 offset + len
+JINHANB655 offset * len
+JINHANA656 offset + len
+JINHANB656 offset - len
+JINHANA657 offset + len
+JINHANB657 offset / len
+JINHANA658 1
+JINHANB658 0
+JINHANA659 1
+JINHANB659 -1
+JINHANA660 offset + len - 1
+JINHANB660 (offset + len) % 1
+JINHANA661 offset + len - 1
+JINHANB661 (offset + len) * 1
+JINHANA662 offset + len - 1
+JINHANB662 offset + len + 1
+JINHANA663 offset + len - 1
+JINHANB663 (offset + len) / 1
+JINHANA664 lastChar = buf[offset + len - 1]
+JINHANB664 NOOP
+JINHANA665 -1
+JINHANB665 0
+JINHANA666 -1
+JINHANB666 1
+JINHANA667 len == -1
+JINHANB667 len <= -1
+JINHANA668 len == -1
+JINHANB668 len >= -1
+JINHANA669 len == -1
+JINHANB669 false
+JINHANA670 lastChar = END_OF_STREAM
+JINHANB670 NOOP
+JINHANA671 line != null
+JINHANB671 true
+JINHANA672 lastChar = LF
+JINHANB672 NOOP
+JINHANA673 eolCounter++
+JINHANB673 NOOP
+JINHANA674 lastChar = END_OF_STREAM
+JINHANB674 NOOP
+JINHANA675 1
+JINHANB675 0
+JINHANA676 1
+JINHANB676 -1
+JINHANA677 super.mark(1)
+JINHANB677 NOOP
+JINHANA678 super.reset()
+JINHANB678 NOOP
+JINHANA679 lastChar == CR
+JINHANB679 lastChar <= CR
+JINHANA680 lastChar == CR
+JINHANB680 lastChar >= CR
+JINHANA681 lastChar == CR
+JINHANB681 false
+JINHANA682 lastChar == LF
+JINHANB682 lastChar <= LF
+JINHANA683 lastChar == LF
+JINHANB683 lastChar >= LF
+JINHANA684 lastChar == LF
+JINHANB684 false
+JINHANA685 lastChar == CR || lastChar == LF
+JINHANB685 lastChar == CR != (lastChar == LF)
+JINHANA686 lastChar == CR || lastChar == LF
+JINHANB686 lastChar == CR
+JINHANA687 lastChar == CR || lastChar == LF
+JINHANB687 lastChar == LF
+JINHANA688 lastChar == CR || lastChar == LF
+JINHANB688 true
+JINHANA689 lastChar == UNDEFINED
+JINHANB689 lastChar <= UNDEFINED
+JINHANA690 lastChar == UNDEFINED
+JINHANB690 lastChar >= UNDEFINED
+JINHANA691 lastChar == UNDEFINED
+JINHANB691 false
+JINHANA692 lastChar == CR || lastChar == LF || lastChar == UNDEFINED
+JINHANB692 (lastChar == CR || lastChar == LF) != (lastChar == UNDEFINED)
+JINHANA693 lastChar == CR || lastChar == LF || lastChar == UNDEFINED
+JINHANB693 lastChar == CR || lastChar == LF
+JINHANA694 lastChar == CR || lastChar == LF || lastChar == UNDEFINED
+JINHANB694 lastChar == UNDEFINED
+JINHANA695 lastChar == CR || lastChar == LF || lastChar == UNDEFINED
+JINHANB695 true
+JINHANA696 lastChar == END_OF_STREAM
+JINHANB696 lastChar <= END_OF_STREAM
+JINHANA697 lastChar == END_OF_STREAM
+JINHANB697 lastChar >= END_OF_STREAM
+JINHANA698 lastChar == END_OF_STREAM
+JINHANB698 false
+JINHANA699 lastChar == CR || lastChar == LF || lastChar == UNDEFINED || lastChar == END_OF_STREAM
+JINHANB699 (lastChar == CR || lastChar == LF || lastChar == UNDEFINED) != (lastChar == END_OF_STREAM)
+JINHANA700 lastChar == CR || lastChar == LF || lastChar == UNDEFINED || lastChar == END_OF_STREAM
+JINHANB700 lastChar == CR || lastChar == LF || lastChar == UNDEFINED
+JINHANA701 lastChar == CR || lastChar == LF || lastChar == UNDEFINED || lastChar == END_OF_STREAM
+JINHANB701 lastChar == END_OF_STREAM
+JINHANA702 lastChar == CR || lastChar == LF || lastChar == UNDEFINED || lastChar == END_OF_STREAM
+JINHANB702 true
+JINHANA703 1
+JINHANB703 0
+JINHANA704 1
+JINHANB704 -1
+JINHANA705 eolCounter + 1
+JINHANB705 eolCounter % 1
+JINHANA706 eolCounter + 1
+JINHANB706 eolCounter * 1
+JINHANA707 eolCounter + 1
+JINHANB707 eolCounter - 1
+JINHANA708 eolCounter + 1
+JINHANB708 eolCounter / 1
+JINHANA709 true
+JINHANB709 false
+JINHANA710 closed = true
+JINHANB710 NOOP
+JINHANA711 lastChar = END_OF_STREAM
+JINHANB711 NOOP
+JINHANA712 super.close()
+JINHANB712 NOOP
+JINHANA713 true
+JINHANB713 false
+JINHANA714 Assertions.notNull(out, "out")
+JINHANB714 NOOP
+JINHANA715 Assertions.notNull(format, "format")
+JINHANB715 NOOP
+JINHANA716 this.format.validate()
+JINHANB716 NOOP
+JINHANA717 ((Closeable)out).close()
+JINHANB717 NOOP
+JINHANA718 ((Flushable)out).flush()
+JINHANB718 NOOP
+JINHANA719 value == null
+JINHANB719 false
+JINHANA720 nullString == null
+JINHANB720 false
+JINHANA721 0
+JINHANB721 1
+JINHANA722 0
+JINHANB722 -1
+JINHANA723 this.print(value, strValue, 0, strValue.length())
+JINHANB723 NOOP
+JINHANA724 newRecord
+JINHANB724 false
+JINHANA725 newRecord
+JINHANB725 true
+JINHANA726 out.append(format.getDelimiter())
+JINHANB726 NOOP
+JINHANA727 format.isQuoting()
+JINHANB727 false
+JINHANA728 format.isQuoting()
+JINHANB728 true
+JINHANA729 printAndQuote(object, value, offset, len)
+JINHANB729 NOOP
+JINHANA730 format.isEscaping()
+JINHANB730 false
+JINHANA731 format.isEscaping()
+JINHANB731 true
+JINHANA732 printAndEscape(value, offset, len)
+JINHANB732 NOOP
+JINHANA733 offset + len
+JINHANB733 offset % len
+JINHANA734 offset + len
+JINHANB734 offset * len
+JINHANA735 offset + len
+JINHANB735 offset - len
+JINHANA736 offset + len
+JINHANB736 offset / len
+JINHANA737 out.append(value, offset, offset + len)
+JINHANB737 NOOP
+JINHANA738 false
+JINHANB738 true
+JINHANA739 newRecord = false
+JINHANB739 NOOP
+JINHANA740 offset + len
+JINHANB740 offset % len
+JINHANA741 offset + len
+JINHANB741 offset * len
+JINHANA742 offset + len
+JINHANB742 offset - len
+JINHANA743 offset + len
+JINHANB743 offset / len
+JINHANA744 pos < end
+JINHANB744 pos != end
+JINHANA745 pos < end
+JINHANB745 pos <= end
+JINHANA746 pos < end
+JINHANB746 false
+JINHANA747 c == CR
+JINHANB747 c <= CR
+JINHANA748 c == CR
+JINHANB748 c >= CR
+JINHANA749 c == CR
+JINHANB749 false
+JINHANA750 c == LF
+JINHANB750 c <= LF
+JINHANA751 c == LF
+JINHANB751 c >= LF
+JINHANA752 c == LF
+JINHANB752 false
+JINHANA753 c == CR || c == LF
+JINHANB753 c == CR != (c == LF)
+JINHANA754 c == CR || c == LF
+JINHANB754 c == CR
+JINHANA755 c == CR || c == LF
+JINHANB755 c == LF
+JINHANA756 c == CR || c == LF
+JINHANB756 true
+JINHANA757 c == delim
+JINHANB757 c <= delim
+JINHANA758 c == delim
+JINHANB758 c >= delim
+JINHANA759 c == delim
+JINHANB759 false
+JINHANA760 c == CR || c == LF || c == delim
+JINHANB760 (c == CR || c == LF) != (c == delim)
+JINHANA761 c == CR || c == LF || c == delim
+JINHANB761 c == CR || c == LF
+JINHANA762 c == CR || c == LF || c == delim
+JINHANB762 c == delim
+JINHANA763 c == CR || c == LF || c == delim
+JINHANB763 true
+JINHANA764 c == escape
+JINHANB764 c <= escape
+JINHANA765 c == escape
+JINHANB765 c >= escape
+JINHANA766 c == escape
+JINHANB766 false
+JINHANA767 c == CR || c == LF || c == delim || c == escape
+JINHANB767 (c == CR || c == LF || c == delim) != (c == escape)
+JINHANA768 c == CR || c == LF || c == delim || c == escape
+JINHANB768 c == CR || c == LF || c == delim
+JINHANA769 c == CR || c == LF || c == delim || c == escape
+JINHANB769 c == escape
+JINHANA770 c == CR || c == LF || c == delim || c == escape
+JINHANB770 true
+JINHANA771 pos > start
+JINHANB771 pos != start
+JINHANA772 pos > start
+JINHANB772 pos >= start
+JINHANA773 pos > start
+JINHANB773 false
+JINHANA774 out.append(value, start, pos)
+JINHANB774 NOOP
+JINHANA775 c == LF
+JINHANB775 c <= LF
+JINHANA776 c == LF
+JINHANB776 c >= LF
+JINHANA777 c == LF
+JINHANB777 false
+JINHANA778 c = 'n'
+JINHANB778 NOOP
+JINHANA779 c == CR
+JINHANB779 c <= CR
+JINHANA780 c == CR
+JINHANB780 c >= CR
+JINHANA781 c == CR
+JINHANB781 false
+JINHANA782 c = 'r'
+JINHANB782 NOOP
+JINHANA783 out.append(escape)
+JINHANB783 NOOP
+JINHANA784 out.append(c)
+JINHANB784 NOOP
+JINHANA785 1
+JINHANB785 0
+JINHANA786 1
+JINHANB786 -1
+JINHANA787 pos + 1
+JINHANB787 pos % 1
+JINHANA788 pos + 1
+JINHANB788 pos * 1
+JINHANA789 pos + 1
+JINHANB789 pos - 1
+JINHANA790 pos + 1
+JINHANB790 pos / 1
+JINHANA791 start = pos + 1
+JINHANB791 NOOP
+JINHANA792 pos++
+JINHANB792 NOOP
+JINHANA793 pos > start
+JINHANB793 pos != start
+JINHANA794 pos > start
+JINHANB794 pos >= start
+JINHANA795 pos > start
+JINHANB795 false
+JINHANA796 out.append(value, start, pos)
+JINHANB796 NOOP
+JINHANA797 false
+JINHANB797 true
+JINHANA798 offset + len
+JINHANB798 offset % len
+JINHANA799 offset + len
+JINHANB799 offset * len
+JINHANA800 offset + len
+JINHANB800 offset - len
+JINHANA801 offset + len
+JINHANB801 offset / len
+JINHANA802 quotePolicy == null
+JINHANB802 false
+JINHANA803 quotePolicy = Quote.MINIMAL
+JINHANB803 NOOP
+JINHANA804 true
+JINHANB804 false
+JINHANA805 quote = true
+JINHANB805 NOOP
+JINHANA806 quote = !(object instanceof Number)
+JINHANB806 NOOP
+JINHANA807 printAndEscape(value, offset, len)
+JINHANB807 NOOP
+JINHANA808 0
+JINHANB808 1
+JINHANA809 0
+JINHANB809 -1
+JINHANA810 len <= 0
+JINHANB810 len < 0
+JINHANA811 len <= 0
+JINHANB811 len == 0
+JINHANA812 len <= 0
+JINHANB812 true
+JINHANA813 newRecord
+JINHANB813 false
+JINHANA814 newRecord
+JINHANB814 true
+JINHANA815 true
+JINHANB815 false
+JINHANA816 quote = true
+JINHANB816 NOOP
+JINHANA817 c < '0'
+JINHANB817 c != '0'
+JINHANA818 c < '0'
+JINHANB818 c <= '0'
+JINHANA819 c < '0'
+JINHANB819 false
+JINHANA820 c > '9'
+JINHANB820 c != '9'
+JINHANA821 c > '9'
+JINHANB821 c >= '9'
+JINHANA822 c > '9'
+JINHANB822 false
+JINHANA823 c < 'A'
+JINHANB823 c != 'A'
+JINHANA824 c < 'A'
+JINHANB824 c <= 'A'
+JINHANA825 c < 'A'
+JINHANB825 false
+JINHANA826 c > '9' && c < 'A'
+JINHANB826 c > '9' == c < 'A'
+JINHANA827 c > '9' && c < 'A'
+JINHANB827 false
+JINHANA828 c > '9' && c < 'A'
+JINHANB828 c > '9'
+JINHANA829 c > '9' && c < 'A'
+JINHANB829 c < 'A'
+JINHANA830 c < '0' || (c > '9' && c < 'A')
+JINHANB830 c < '0' != (c > '9' && c < 'A')
+JINHANA831 c < '0' || (c > '9' && c < 'A')
+JINHANB831 c < '0'
+JINHANA832 c < '0' || (c > '9' && c < 'A')
+JINHANB832 (c > '9' && c < 'A')
+JINHANA833 c < '0' || (c > '9' && c < 'A')
+JINHANB833 true
+JINHANA834 c > 'Z'
+JINHANB834 c != 'Z'
+JINHANA835 c > 'Z'
+JINHANB835 c >= 'Z'
+JINHANA836 c > 'Z'
+JINHANB836 false
+JINHANA837 c < 'a'
+JINHANB837 c != 'a'
+JINHANA838 c < 'a'
+JINHANB838 c <= 'a'
+JINHANA839 c < 'a'
+JINHANB839 false
+JINHANA840 c > 'Z' && c < 'a'
+JINHANB840 c > 'Z' == c < 'a'
+JINHANA841 c > 'Z' && c < 'a'
+JINHANB841 false
+JINHANA842 c > 'Z' && c < 'a'
+JINHANB842 c > 'Z'
+JINHANA843 c > 'Z' && c < 'a'
+JINHANB843 c < 'a'
+JINHANA844 c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a')
+JINHANB844 (c < '0' || (c > '9' && c < 'A')) != (c > 'Z' && c < 'a')
+JINHANA845 c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a')
+JINHANB845 c < '0' || (c > '9' && c < 'A')
+JINHANA846 c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a')
+JINHANB846 (c > 'Z' && c < 'a')
+JINHANA847 c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a')
+JINHANB847 true
+JINHANA848 c > 'z'
+JINHANB848 c != 'z'
+JINHANA849 c > 'z'
+JINHANB849 c >= 'z'
+JINHANA850 c > 'z'
+JINHANB850 false
+JINHANA851 c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z')
+JINHANB851 (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a')) != (c > 'z')
+JINHANA852 c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z')
+JINHANB852 c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a')
+JINHANA853 c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z')
+JINHANB853 (c > 'z')
+JINHANA854 c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z')
+JINHANB854 true
+JINHANA855 newRecord && (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z'))
+JINHANB855 newRecord == (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z'))
+JINHANA856 newRecord && (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z'))
+JINHANB856 false
+JINHANA857 newRecord && (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z'))
+JINHANB857 newRecord
+JINHANA858 newRecord && (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z'))
+JINHANB858 (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z'))
+JINHANA859 true
+JINHANB859 false
+JINHANA860 quote = true
+JINHANB860 NOOP
+JINHANA861 c <= COMMENT
+JINHANB861 c < COMMENT
+JINHANA862 c <= COMMENT
+JINHANB862 c == COMMENT
+JINHANA863 c <= COMMENT
+JINHANB863 true
+JINHANA864 true
+JINHANB864 false
+JINHANA865 quote = true
+JINHANB865 NOOP
+JINHANA866 pos < end
+JINHANB866 pos != end
+JINHANA867 pos < end
+JINHANB867 pos <= end
+JINHANA868 pos < end
+JINHANB868 false
+JINHANA869 c = value.charAt(pos)
+JINHANB869 NOOP
+JINHANA870 c == LF
+JINHANB870 c <= LF
+JINHANA871 c == LF
+JINHANB871 c >= LF
+JINHANA872 c == LF
+JINHANB872 false
+JINHANA873 c == CR
+JINHANB873 c <= CR
+JINHANA874 c == CR
+JINHANB874 c >= CR
+JINHANA875 c == CR
+JINHANB875 false
+JINHANA876 c == LF || c == CR
+JINHANB876 c == LF != (c == CR)
+JINHANA877 c == LF || c == CR
+JINHANB877 c == LF
+JINHANA878 c == LF || c == CR
+JINHANB878 c == CR
+JINHANA879 c == LF || c == CR
+JINHANB879 true
+JINHANA880 c == quoteChar
+JINHANB880 c <= quoteChar
+JINHANA881 c == quoteChar
+JINHANB881 c >= quoteChar
+JINHANA882 c == quoteChar
+JINHANB882 false
+JINHANA883 c == LF || c == CR || c == quoteChar
+JINHANB883 (c == LF || c == CR) != (c == quoteChar)
+JINHANA884 c == LF || c == CR || c == quoteChar
+JINHANB884 c == LF || c == CR
+JINHANA885 c == LF || c == CR || c == quoteChar
+JINHANB885 c == quoteChar
+JINHANA886 c == LF || c == CR || c == quoteChar
+JINHANB886 true
+JINHANA887 c == delimChar
+JINHANB887 c <= delimChar
+JINHANA888 c == delimChar
+JINHANB888 c >= delimChar
+JINHANA889 c == delimChar
+JINHANB889 false
+JINHANA890 c == LF || c == CR || c == quoteChar || c == delimChar
+JINHANB890 (c == LF || c == CR || c == quoteChar) != (c == delimChar)
+JINHANA891 c == LF || c == CR || c == quoteChar || c == delimChar
+JINHANB891 c == LF || c == CR || c == quoteChar
+JINHANA892 c == LF || c == CR || c == quoteChar || c == delimChar
+JINHANB892 c == delimChar
+JINHANA893 c == LF || c == CR || c == quoteChar || c == delimChar
+JINHANB893 true
+JINHANA894 true
+JINHANB894 false
+JINHANA895 quote = true
+JINHANB895 NOOP
+JINHANA896 pos++
+JINHANB896 NOOP
+JINHANA897 quote
+JINHANB897 false
+JINHANA898 quote
+JINHANB898 true
+JINHANA899 1
+JINHANB899 0
+JINHANA900 1
+JINHANB900 -1
+JINHANA901 end - 1
+JINHANB901 end % 1
+JINHANA902 end - 1
+JINHANB902 end * 1
+JINHANA903 end - 1
+JINHANB903 end + 1
+JINHANA904 end - 1
+JINHANB904 end / 1
+JINHANA905 pos = end - 1
+JINHANB905 NOOP
+JINHANA906 c = value.charAt(pos)
+JINHANB906 NOOP
+JINHANA907 c <= SP
+JINHANB907 c < SP
+JINHANA908 c <= SP
+JINHANB908 c == SP
+JINHANA909 c <= SP
+JINHANB909 true
+JINHANA910 true
+JINHANB910 false
+JINHANA911 quote = true
+JINHANB911 NOOP
+JINHANA912 quote
+JINHANB912 false
+JINHANA913 quote
+JINHANB913 true
+JINHANA914 out.append(value, start, end)
+JINHANB914 NOOP
+JINHANA915 quote
+JINHANB915 false
+JINHANA916 quote
+JINHANB916 true
+JINHANA917 out.append(value, start, end)
+JINHANB917 NOOP
+JINHANA918 out.append(quoteChar)
+JINHANB918 NOOP
+JINHANA919 pos < end
+JINHANB919 pos != end
+JINHANA920 pos < end
+JINHANB920 pos <= end
+JINHANA921 pos < end
+JINHANB921 false
+JINHANA922 c == quoteChar
+JINHANB922 c <= quoteChar
+JINHANA923 c == quoteChar
+JINHANB923 c >= quoteChar
+JINHANA924 c == quoteChar
+JINHANB924 false
+JINHANA925 1
+JINHANB925 0
+JINHANA926 1
+JINHANB926 -1
+JINHANA927 pos + 1
+JINHANB927 pos % 1
+JINHANA928 pos + 1
+JINHANB928 pos * 1
+JINHANA929 pos + 1
+JINHANB929 pos - 1
+JINHANA930 pos + 1
+JINHANB930 pos / 1
+JINHANA931 out.append(value, start, pos + 1)
+JINHANB931 NOOP
+JINHANA932 start = pos
+JINHANB932 NOOP
+JINHANA933 pos++
+JINHANB933 NOOP
+JINHANA934 out.append(value, start, pos)
+JINHANB934 NOOP
+JINHANA935 out.append(quoteChar)
+JINHANB935 NOOP
+JINHANA936 format.isCommentingEnabled()
+JINHANB936 false
+JINHANA937 format.isCommentingEnabled()
+JINHANB937 true
+JINHANA938 newRecord
+JINHANB938 false
+JINHANA939 newRecord
+JINHANB939 true
+JINHANA940 println()
+JINHANB940 NOOP
+JINHANA941 out.append(format.getCommentStart().charValue())
+JINHANB941 NOOP
+JINHANA942 out.append(SP)
+JINHANB942 NOOP
+JINHANA943 0
+JINHANB943 1
+JINHANA944 0
+JINHANB944 -1
+JINHANA945 i < comment.length()
+JINHANB945 i != comment.length()
+JINHANA946 i < comment.length()
+JINHANB946 i <= comment.length()
+JINHANA947 i < comment.length()
+JINHANB947 false
+JINHANA948 1
+JINHANB948 0
+JINHANA949 1
+JINHANB949 -1
+JINHANA950 i + 1
+JINHANB950 i % 1
+JINHANA951 i + 1
+JINHANB951 i * 1
+JINHANA952 i + 1
+JINHANB952 i - 1
+JINHANA953 i + 1
+JINHANB953 i / 1
+JINHANA954 i + 1 < comment.length()
+JINHANB954 i + 1 != comment.length()
+JINHANA955 i + 1 < comment.length()
+JINHANB955 i + 1 <= comment.length()
+JINHANA956 i + 1 < comment.length()
+JINHANB956 false
+JINHANA957 1
+JINHANB957 0
+JINHANA958 1
+JINHANB958 -1
+JINHANA959 i + 1
+JINHANB959 i % 1
+JINHANA960 i + 1
+JINHANB960 i * 1
+JINHANA961 i + 1
+JINHANB961 i - 1
+JINHANA962 i + 1
+JINHANB962 i / 1
+JINHANA963 comment.charAt(i + 1) == LF
+JINHANB963 comment.charAt(i + 1) <= LF
+JINHANA964 comment.charAt(i + 1) == LF
+JINHANB964 comment.charAt(i + 1) >= LF
+JINHANA965 comment.charAt(i + 1) == LF
+JINHANB965 false
+JINHANA966 i + 1 < comment.length() && comment.charAt(i + 1) == LF
+JINHANB966 i + 1 < comment.length() == (comment.charAt(i + 1) == LF)
+JINHANA967 i + 1 < comment.length() && comment.charAt(i + 1) == LF
+JINHANB967 false
+JINHANA968 i + 1 < comment.length() && comment.charAt(i + 1) == LF
+JINHANB968 i + 1 < comment.length()
+JINHANA969 i + 1 < comment.length() && comment.charAt(i + 1) == LF
+JINHANB969 comment.charAt(i + 1) == LF
+JINHANA970 i++
+JINHANB970 NOOP
+JINHANA971 println()
+JINHANB971 NOOP
+JINHANA972 out.append(format.getCommentStart().charValue())
+JINHANB972 NOOP
+JINHANA973 out.append(SP)
+JINHANB973 NOOP
+JINHANA974 out.append(c)
+JINHANB974 NOOP
+JINHANA975 println()
+JINHANB975 NOOP
+JINHANA976 recordSeparator != null
+JINHANB976 true
+JINHANA977 out.append(recordSeparator)
+JINHANB977 NOOP
+JINHANA978 true
+JINHANB978 false
+JINHANA979 newRecord = true
+JINHANB979 NOOP
+JINHANA980 print(value)
+JINHANB980 NOOP
+JINHANA981 println()
+JINHANB981 NOOP
+JINHANA982 print(value)
+JINHANB982 NOOP
+JINHANA983 println()
+JINHANB983 NOOP
+JINHANA984 this.printRecord((Object[])value)
+JINHANB984 NOOP
+JINHANA985 this.printRecord((Iterable<?>)value)
+JINHANB985 NOOP
+JINHANA986 this.printRecord(value)
+JINHANB986 NOOP
+JINHANA987 this.printRecord((Object[])value)
+JINHANB987 NOOP
+JINHANA988 this.printRecord((Iterable<?>)value)
+JINHANB988 NOOP
+JINHANA989 this.printRecord(value)
+JINHANB989 NOOP
+JINHANA990 1
+JINHANB990 0
+JINHANA991 1
+JINHANB991 -1
+JINHANA992 i <= columnCount
+JINHANB992 i < columnCount
+JINHANA993 i <= columnCount
+JINHANB993 i == columnCount
+JINHANA994 i <= columnCount
+JINHANB994 true
+JINHANA995 print(resultSet.getString(i))
+JINHANB995 NOOP
+JINHANA996 println()
+JINHANB996 NOOP

@@ -1,0 +1,1043 @@
+1:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.Assertions@notNull(java.lang.Object,java.lang.String):32:parameter == null |==> false
+2:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat:175:false |==> true
+3:LVR:TRUE:FALSE:org.apache.commons.csv.CSVFormat:175:true |==> false
+4:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat:175:false |==> true
+5:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat:186:false |==> true
+6:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat:210:false |==> true
+7:LVR:TRUE:FALSE:org.apache.commons.csv.CSVFormat:216:true |==> false
+8:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat:230:false |==> true
+9:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVFormat@isLineBreak(char):243:c == LF |==> c <= LF
+10:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVFormat@isLineBreak(char):243:c == LF |==> c >= LF
+11:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVFormat@isLineBreak(char):243:c == LF |==> false
+12:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVFormat@isLineBreak(char):243:c == CR |==> c <= CR
+13:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVFormat@isLineBreak(char):243:c == CR |==> c >= CR
+14:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVFormat@isLineBreak(char):243:c == CR |==> false
+15:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.CSVFormat@isLineBreak(char):243:c == LF || c == CR |==> c == LF != (c == CR)
+16:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVFormat@isLineBreak(char):243:c == LF || c == CR |==> c == LF
+17:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVFormat@isLineBreak(char):243:c == LF || c == CR |==> c == CR
+18:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVFormat@isLineBreak(char):243:c == LF || c == CR |==> true
+19:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@isLineBreak(java.lang.Character):255:c != null |==> true
+20:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVFormat@isLineBreak(java.lang.Character):255:c != null && isLineBreak(c.charValue()) |==> c != null == isLineBreak(c.charValue())
+21:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVFormat@isLineBreak(java.lang.Character):255:c != null && isLineBreak(c.charValue()) |==> false
+22:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVFormat@isLineBreak(java.lang.Character):255:c != null && isLineBreak(c.charValue()) |==> c != null
+23:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVFormat@isLineBreak(java.lang.Character):255:c != null && isLineBreak(c.charValue()) |==> isLineBreak(c.charValue())
+24:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@newFormat(char):267:false |==> true
+25:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@newFormat(char):267:false |==> true
+26:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@newFormat(char):267:false |==> true
+27:COR:isLineBreak(delimiter):TRUE:org.apache.commons.csv.CSVFormat@<init>(char,java.lang.Character,org.apache.commons.csv.Quote,java.lang.Character,java.lang.Character,boolean,boolean,java.lang.String,java.lang.String,java.lang.String[],boolean):301:isLineBreak(delimiter) |==> false
+28:COR:isLineBreak(delimiter):FALSE:org.apache.commons.csv.CSVFormat@<init>(char,java.lang.Character,org.apache.commons.csv.Quote,java.lang.Character,java.lang.Character,boolean,boolean,java.lang.String,java.lang.String,java.lang.String[],boolean):301:isLineBreak(delimiter) |==> true
+29:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@<init>(char,java.lang.Character,org.apache.commons.csv.Quote,java.lang.Character,java.lang.Character,boolean,boolean,java.lang.String,java.lang.String,java.lang.String[],boolean):313:header == null |==> false
+30:COR:dupCheck.add(hdr):TRUE:org.apache.commons.csv.CSVFormat@<init>(char,java.lang.Character,org.apache.commons.csv.Quote,java.lang.Character,java.lang.Character,boolean,boolean,java.lang.String,java.lang.String,java.lang.String[],boolean):318:dupCheck.add(hdr) |==> false
+31:COR:dupCheck.add(hdr):FALSE:org.apache.commons.csv.CSVFormat@<init>(char,java.lang.Character,org.apache.commons.csv.Quote,java.lang.Character,java.lang.Character,boolean,boolean,java.lang.String,java.lang.String,java.lang.String[],boolean):318:dupCheck.add(hdr) |==> true
+32:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):329:this == obj |==> false
+33:LVR:TRUE:FALSE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):330:true |==> false
+34:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):332:obj == null |==> false
+35:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):333:false |==> true
+36:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):335:getClass() != obj.getClass() |==> true
+37:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):336:false |==> true
+38:ROR:!=(int,int):<(int,int):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):340:delimiter != other.delimiter |==> delimiter < other.delimiter
+39:ROR:!=(int,int):>(int,int):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):340:delimiter != other.delimiter |==> delimiter > other.delimiter
+40:ROR:!=(int,int):TRUE(int,int):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):340:delimiter != other.delimiter |==> true
+41:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):341:false |==> true
+42:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):343:quotePolicy != other.quotePolicy |==> true
+43:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):344:false |==> true
+44:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):346:quoteChar == null |==> false
+45:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):347:other.quoteChar != null |==> true
+46:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):348:false |==> true
+47:COR:quoteChar.equals(other.quoteChar):TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):350:quoteChar.equals(other.quoteChar) |==> false
+48:COR:quoteChar.equals(other.quoteChar):FALSE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):350:quoteChar.equals(other.quoteChar) |==> true
+49:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):351:false |==> true
+50:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):353:commentStart == null |==> false
+51:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):354:other.commentStart != null |==> true
+52:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):355:false |==> true
+53:COR:commentStart.equals(other.commentStart):TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):357:commentStart.equals(other.commentStart) |==> false
+54:COR:commentStart.equals(other.commentStart):FALSE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):357:commentStart.equals(other.commentStart) |==> true
+55:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):358:false |==> true
+56:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):360:escape == null |==> false
+57:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):361:other.escape != null |==> true
+58:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):362:false |==> true
+59:COR:escape.equals(other.escape):TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):364:escape.equals(other.escape) |==> false
+60:COR:escape.equals(other.escape):FALSE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):364:escape.equals(other.escape) |==> true
+61:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):365:false |==> true
+62:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):367:nullString == null |==> false
+63:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):368:other.nullString != null |==> true
+64:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):369:false |==> true
+65:COR:nullString.equals(other.nullString):TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):371:nullString.equals(other.nullString) |==> false
+66:COR:nullString.equals(other.nullString):FALSE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):371:nullString.equals(other.nullString) |==> true
+67:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):372:false |==> true
+68:COR:Arrays.equals(header, other.header):TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):374:Arrays.equals(header, other.header) |==> false
+69:COR:Arrays.equals(header, other.header):FALSE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):374:Arrays.equals(header, other.header) |==> true
+70:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):375:false |==> true
+71:ROR:!=(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):377:ignoreSurroundingSpaces != other.ignoreSurroundingSpaces |==> ignoreSurroundingSpaces
+72:ROR:!=(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):377:ignoreSurroundingSpaces != other.ignoreSurroundingSpaces |==> other.ignoreSurroundingSpaces
+73:ROR:!=(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):377:ignoreSurroundingSpaces != other.ignoreSurroundingSpaces |==> true
+74:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):378:false |==> true
+75:ROR:!=(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):380:ignoreEmptyLines != other.ignoreEmptyLines |==> ignoreEmptyLines
+76:ROR:!=(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):380:ignoreEmptyLines != other.ignoreEmptyLines |==> other.ignoreEmptyLines
+77:ROR:!=(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):380:ignoreEmptyLines != other.ignoreEmptyLines |==> true
+78:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):381:false |==> true
+79:ROR:!=(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):383:skipHeaderRecord != other.skipHeaderRecord |==> skipHeaderRecord
+80:ROR:!=(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):383:skipHeaderRecord != other.skipHeaderRecord |==> other.skipHeaderRecord
+81:ROR:!=(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):383:skipHeaderRecord != other.skipHeaderRecord |==> true
+82:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):384:false |==> true
+83:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):386:recordSeparator == null |==> false
+84:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@equals(java.lang.Object):387:other.recordSeparator != null |==> true
+85:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):388:false |==> true
+86:COR:recordSeparator.equals(other.recordSeparator):TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):390:recordSeparator.equals(other.recordSeparator) |==> false
+87:COR:recordSeparator.equals(other.recordSeparator):FALSE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):390:recordSeparator.equals(other.recordSeparator) |==> true
+88:LVR:FALSE:TRUE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):391:false |==> true
+89:LVR:TRUE:FALSE:org.apache.commons.csv.CSVFormat@equals(java.lang.Object):393:true |==> false
+90:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@format(java.lang.Object[]):406:new CSVPrinter(out, this).printRecord(values) |==> <NO-OP>
+91:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@getHeader():447:header != null |==> true
+92:LVR:POS:0:org.apache.commons.csv.CSVFormat@hashCode():527:1 |==> 0
+93:LVR:POS:NEG:org.apache.commons.csv.CSVFormat@hashCode():527:1 |==> -1
+94:AOR:*(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():529:prime * result |==> prime % result
+95:AOR:*(int,int):+(int,int):org.apache.commons.csv.CSVFormat@hashCode():529:prime * result |==> prime + result
+96:AOR:*(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():529:prime * result |==> prime - result
+97:AOR:*(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():529:prime * result |==> prime / result
+98:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():529:prime * result + delimiter |==> prime * result % delimiter
+99:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVFormat@hashCode():529:prime * result + delimiter |==> prime * result * delimiter
+100:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():529:prime * result + delimiter |==> prime * result - delimiter
+101:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():529:prime * result + delimiter |==> prime * result / delimiter
+102:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVFormat@hashCode():529:result = prime * result + delimiter |==> <NO-OP>
+103:AOR:*(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():530:prime * result |==> prime % result
+104:AOR:*(int,int):+(int,int):org.apache.commons.csv.CSVFormat@hashCode():530:prime * result |==> prime + result
+105:AOR:*(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():530:prime * result |==> prime - result
+106:AOR:*(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():530:prime * result |==> prime / result
+107:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@hashCode():530:quotePolicy == null |==> false
+108:LVR:0:POS:org.apache.commons.csv.CSVFormat@hashCode():530:0 |==> 1
+109:LVR:0:NEG:org.apache.commons.csv.CSVFormat@hashCode():530:0 |==> -1
+110:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():530:prime * result + ((quotePolicy == null) ? 0 : quotePolicy.hashCode()) |==> prime * result % ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+111:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVFormat@hashCode():530:prime * result + ((quotePolicy == null) ? 0 : quotePolicy.hashCode()) |==> prime * result * ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+112:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():530:prime * result + ((quotePolicy == null) ? 0 : quotePolicy.hashCode()) |==> prime * result - ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+113:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():530:prime * result + ((quotePolicy == null) ? 0 : quotePolicy.hashCode()) |==> prime * result / ((quotePolicy == null) ? 0 : quotePolicy.hashCode())
+114:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVFormat@hashCode():530:result = prime * result + ((quotePolicy == null) ? 0 : quotePolicy.hashCode()) |==> <NO-OP>
+115:AOR:*(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():531:prime * result |==> prime % result
+116:AOR:*(int,int):+(int,int):org.apache.commons.csv.CSVFormat@hashCode():531:prime * result |==> prime + result
+117:AOR:*(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():531:prime * result |==> prime - result
+118:AOR:*(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():531:prime * result |==> prime / result
+119:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@hashCode():531:quoteChar == null |==> false
+120:LVR:0:POS:org.apache.commons.csv.CSVFormat@hashCode():531:0 |==> 1
+121:LVR:0:NEG:org.apache.commons.csv.CSVFormat@hashCode():531:0 |==> -1
+122:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():531:prime * result + ((quoteChar == null) ? 0 : quoteChar.hashCode()) |==> prime * result % ((quoteChar == null) ? 0 : quoteChar.hashCode())
+123:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVFormat@hashCode():531:prime * result + ((quoteChar == null) ? 0 : quoteChar.hashCode()) |==> prime * result * ((quoteChar == null) ? 0 : quoteChar.hashCode())
+124:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():531:prime * result + ((quoteChar == null) ? 0 : quoteChar.hashCode()) |==> prime * result - ((quoteChar == null) ? 0 : quoteChar.hashCode())
+125:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():531:prime * result + ((quoteChar == null) ? 0 : quoteChar.hashCode()) |==> prime * result / ((quoteChar == null) ? 0 : quoteChar.hashCode())
+126:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVFormat@hashCode():531:result = prime * result + ((quoteChar == null) ? 0 : quoteChar.hashCode()) |==> <NO-OP>
+127:AOR:*(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():532:prime * result |==> prime % result
+128:AOR:*(int,int):+(int,int):org.apache.commons.csv.CSVFormat@hashCode():532:prime * result |==> prime + result
+129:AOR:*(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():532:prime * result |==> prime - result
+130:AOR:*(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():532:prime * result |==> prime / result
+131:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@hashCode():532:commentStart == null |==> false
+132:LVR:0:POS:org.apache.commons.csv.CSVFormat@hashCode():532:0 |==> 1
+133:LVR:0:NEG:org.apache.commons.csv.CSVFormat@hashCode():532:0 |==> -1
+134:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():532:prime * result + ((commentStart == null) ? 0 : commentStart.hashCode()) |==> prime * result % ((commentStart == null) ? 0 : commentStart.hashCode())
+135:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVFormat@hashCode():532:prime * result + ((commentStart == null) ? 0 : commentStart.hashCode()) |==> prime * result * ((commentStart == null) ? 0 : commentStart.hashCode())
+136:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():532:prime * result + ((commentStart == null) ? 0 : commentStart.hashCode()) |==> prime * result - ((commentStart == null) ? 0 : commentStart.hashCode())
+137:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():532:prime * result + ((commentStart == null) ? 0 : commentStart.hashCode()) |==> prime * result / ((commentStart == null) ? 0 : commentStart.hashCode())
+138:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVFormat@hashCode():532:result = prime * result + ((commentStart == null) ? 0 : commentStart.hashCode()) |==> <NO-OP>
+139:AOR:*(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():533:prime * result |==> prime % result
+140:AOR:*(int,int):+(int,int):org.apache.commons.csv.CSVFormat@hashCode():533:prime * result |==> prime + result
+141:AOR:*(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():533:prime * result |==> prime - result
+142:AOR:*(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():533:prime * result |==> prime / result
+143:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@hashCode():533:escape == null |==> false
+144:LVR:0:POS:org.apache.commons.csv.CSVFormat@hashCode():533:0 |==> 1
+145:LVR:0:NEG:org.apache.commons.csv.CSVFormat@hashCode():533:0 |==> -1
+146:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():533:prime * result + ((escape == null) ? 0 : escape.hashCode()) |==> prime * result % ((escape == null) ? 0 : escape.hashCode())
+147:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVFormat@hashCode():533:prime * result + ((escape == null) ? 0 : escape.hashCode()) |==> prime * result * ((escape == null) ? 0 : escape.hashCode())
+148:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():533:prime * result + ((escape == null) ? 0 : escape.hashCode()) |==> prime * result - ((escape == null) ? 0 : escape.hashCode())
+149:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():533:prime * result + ((escape == null) ? 0 : escape.hashCode()) |==> prime * result / ((escape == null) ? 0 : escape.hashCode())
+150:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVFormat@hashCode():533:result = prime * result + ((escape == null) ? 0 : escape.hashCode()) |==> <NO-OP>
+151:AOR:*(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():534:prime * result |==> prime % result
+152:AOR:*(int,int):+(int,int):org.apache.commons.csv.CSVFormat@hashCode():534:prime * result |==> prime + result
+153:AOR:*(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():534:prime * result |==> prime - result
+154:AOR:*(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():534:prime * result |==> prime / result
+155:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@hashCode():534:nullString == null |==> false
+156:LVR:0:POS:org.apache.commons.csv.CSVFormat@hashCode():534:0 |==> 1
+157:LVR:0:NEG:org.apache.commons.csv.CSVFormat@hashCode():534:0 |==> -1
+158:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():534:prime * result + ((nullString == null) ? 0 : nullString.hashCode()) |==> prime * result % ((nullString == null) ? 0 : nullString.hashCode())
+159:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVFormat@hashCode():534:prime * result + ((nullString == null) ? 0 : nullString.hashCode()) |==> prime * result * ((nullString == null) ? 0 : nullString.hashCode())
+160:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():534:prime * result + ((nullString == null) ? 0 : nullString.hashCode()) |==> prime * result - ((nullString == null) ? 0 : nullString.hashCode())
+161:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():534:prime * result + ((nullString == null) ? 0 : nullString.hashCode()) |==> prime * result / ((nullString == null) ? 0 : nullString.hashCode())
+162:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVFormat@hashCode():534:result = prime * result + ((nullString == null) ? 0 : nullString.hashCode()) |==> <NO-OP>
+163:AOR:*(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():535:prime * result |==> prime % result
+164:AOR:*(int,int):+(int,int):org.apache.commons.csv.CSVFormat@hashCode():535:prime * result |==> prime + result
+165:AOR:*(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():535:prime * result |==> prime - result
+166:AOR:*(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():535:prime * result |==> prime / result
+167:COR:ignoreSurroundingSpaces:TRUE:org.apache.commons.csv.CSVFormat@hashCode():535:ignoreSurroundingSpaces |==> false
+168:COR:ignoreSurroundingSpaces:FALSE:org.apache.commons.csv.CSVFormat@hashCode():535:ignoreSurroundingSpaces |==> true
+169:LVR:POS:0:org.apache.commons.csv.CSVFormat@hashCode():535:1231 |==> 0
+170:LVR:POS:NEG:org.apache.commons.csv.CSVFormat@hashCode():535:1231 |==> -1231
+171:LVR:POS:0:org.apache.commons.csv.CSVFormat@hashCode():535:1237 |==> 0
+172:LVR:POS:NEG:org.apache.commons.csv.CSVFormat@hashCode():535:1237 |==> -1237
+173:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():535:prime * result + (ignoreSurroundingSpaces ? 1231 : 1237) |==> prime * result % (ignoreSurroundingSpaces ? 1231 : 1237)
+174:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVFormat@hashCode():535:prime * result + (ignoreSurroundingSpaces ? 1231 : 1237) |==> prime * result * (ignoreSurroundingSpaces ? 1231 : 1237)
+175:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():535:prime * result + (ignoreSurroundingSpaces ? 1231 : 1237) |==> prime * result - (ignoreSurroundingSpaces ? 1231 : 1237)
+176:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():535:prime * result + (ignoreSurroundingSpaces ? 1231 : 1237) |==> prime * result / (ignoreSurroundingSpaces ? 1231 : 1237)
+177:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVFormat@hashCode():535:result = prime * result + (ignoreSurroundingSpaces ? 1231 : 1237) |==> <NO-OP>
+178:AOR:*(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():536:prime * result |==> prime % result
+179:AOR:*(int,int):+(int,int):org.apache.commons.csv.CSVFormat@hashCode():536:prime * result |==> prime + result
+180:AOR:*(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():536:prime * result |==> prime - result
+181:AOR:*(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():536:prime * result |==> prime / result
+182:COR:ignoreEmptyLines:TRUE:org.apache.commons.csv.CSVFormat@hashCode():536:ignoreEmptyLines |==> false
+183:COR:ignoreEmptyLines:FALSE:org.apache.commons.csv.CSVFormat@hashCode():536:ignoreEmptyLines |==> true
+184:LVR:POS:0:org.apache.commons.csv.CSVFormat@hashCode():536:1231 |==> 0
+185:LVR:POS:NEG:org.apache.commons.csv.CSVFormat@hashCode():536:1231 |==> -1231
+186:LVR:POS:0:org.apache.commons.csv.CSVFormat@hashCode():536:1237 |==> 0
+187:LVR:POS:NEG:org.apache.commons.csv.CSVFormat@hashCode():536:1237 |==> -1237
+188:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():536:prime * result + (ignoreEmptyLines ? 1231 : 1237) |==> prime * result % (ignoreEmptyLines ? 1231 : 1237)
+189:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVFormat@hashCode():536:prime * result + (ignoreEmptyLines ? 1231 : 1237) |==> prime * result * (ignoreEmptyLines ? 1231 : 1237)
+190:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():536:prime * result + (ignoreEmptyLines ? 1231 : 1237) |==> prime * result - (ignoreEmptyLines ? 1231 : 1237)
+191:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():536:prime * result + (ignoreEmptyLines ? 1231 : 1237) |==> prime * result / (ignoreEmptyLines ? 1231 : 1237)
+192:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVFormat@hashCode():536:result = prime * result + (ignoreEmptyLines ? 1231 : 1237) |==> <NO-OP>
+193:AOR:*(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():537:prime * result |==> prime % result
+194:AOR:*(int,int):+(int,int):org.apache.commons.csv.CSVFormat@hashCode():537:prime * result |==> prime + result
+195:AOR:*(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():537:prime * result |==> prime - result
+196:AOR:*(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():537:prime * result |==> prime / result
+197:COR:skipHeaderRecord:TRUE:org.apache.commons.csv.CSVFormat@hashCode():537:skipHeaderRecord |==> false
+198:COR:skipHeaderRecord:FALSE:org.apache.commons.csv.CSVFormat@hashCode():537:skipHeaderRecord |==> true
+199:LVR:POS:0:org.apache.commons.csv.CSVFormat@hashCode():537:1231 |==> 0
+200:LVR:POS:NEG:org.apache.commons.csv.CSVFormat@hashCode():537:1231 |==> -1231
+201:LVR:POS:0:org.apache.commons.csv.CSVFormat@hashCode():537:1237 |==> 0
+202:LVR:POS:NEG:org.apache.commons.csv.CSVFormat@hashCode():537:1237 |==> -1237
+203:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():537:prime * result + (skipHeaderRecord ? 1231 : 1237) |==> prime * result % (skipHeaderRecord ? 1231 : 1237)
+204:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVFormat@hashCode():537:prime * result + (skipHeaderRecord ? 1231 : 1237) |==> prime * result * (skipHeaderRecord ? 1231 : 1237)
+205:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():537:prime * result + (skipHeaderRecord ? 1231 : 1237) |==> prime * result - (skipHeaderRecord ? 1231 : 1237)
+206:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():537:prime * result + (skipHeaderRecord ? 1231 : 1237) |==> prime * result / (skipHeaderRecord ? 1231 : 1237)
+207:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVFormat@hashCode():537:result = prime * result + (skipHeaderRecord ? 1231 : 1237) |==> <NO-OP>
+208:AOR:*(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():538:prime * result |==> prime % result
+209:AOR:*(int,int):+(int,int):org.apache.commons.csv.CSVFormat@hashCode():538:prime * result |==> prime + result
+210:AOR:*(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():538:prime * result |==> prime - result
+211:AOR:*(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():538:prime * result |==> prime / result
+212:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@hashCode():538:recordSeparator == null |==> false
+213:LVR:0:POS:org.apache.commons.csv.CSVFormat@hashCode():538:0 |==> 1
+214:LVR:0:NEG:org.apache.commons.csv.CSVFormat@hashCode():538:0 |==> -1
+215:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():538:prime * result + ((recordSeparator == null) ? 0 : recordSeparator.hashCode()) |==> prime * result % ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+216:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVFormat@hashCode():538:prime * result + ((recordSeparator == null) ? 0 : recordSeparator.hashCode()) |==> prime * result * ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+217:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():538:prime * result + ((recordSeparator == null) ? 0 : recordSeparator.hashCode()) |==> prime * result - ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+218:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():538:prime * result + ((recordSeparator == null) ? 0 : recordSeparator.hashCode()) |==> prime * result / ((recordSeparator == null) ? 0 : recordSeparator.hashCode())
+219:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVFormat@hashCode():538:result = prime * result + ((recordSeparator == null) ? 0 : recordSeparator.hashCode()) |==> <NO-OP>
+220:AOR:*(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():539:prime * result |==> prime % result
+221:AOR:*(int,int):+(int,int):org.apache.commons.csv.CSVFormat@hashCode():539:prime * result |==> prime + result
+222:AOR:*(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():539:prime * result |==> prime - result
+223:AOR:*(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():539:prime * result |==> prime / result
+224:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVFormat@hashCode():539:prime * result + Arrays.hashCode(header) |==> prime * result % Arrays.hashCode(header)
+225:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVFormat@hashCode():539:prime * result + Arrays.hashCode(header) |==> prime * result * Arrays.hashCode(header)
+226:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVFormat@hashCode():539:prime * result + Arrays.hashCode(header) |==> prime * result - Arrays.hashCode(header)
+227:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVFormat@hashCode():539:prime * result + Arrays.hashCode(header) |==> prime * result / Arrays.hashCode(header)
+228:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVFormat@hashCode():539:result = prime * result + Arrays.hashCode(header) |==> <NO-OP>
+229:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@isCommentingEnabled():551:commentStart != null |==> true
+230:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@isEscaping():560:escape != null |==> true
+231:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@isNullHandling():569:nullString != null |==> true
+232:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@isQuoting():578:quoteChar != null |==> true
+233:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():618:sb.append("Delimiter=<").append(delimiter).append('>') |==> <NO-OP>
+234:COR:isEscaping():TRUE:org.apache.commons.csv.CSVFormat@toString():619:isEscaping() |==> false
+235:COR:isEscaping():FALSE:org.apache.commons.csv.CSVFormat@toString():619:isEscaping() |==> true
+236:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():620:sb.append(' ') |==> <NO-OP>
+237:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():621:sb.append("Escape=<").append(escape).append('>') |==> <NO-OP>
+238:COR:isQuoting():TRUE:org.apache.commons.csv.CSVFormat@toString():623:isQuoting() |==> false
+239:COR:isQuoting():FALSE:org.apache.commons.csv.CSVFormat@toString():623:isQuoting() |==> true
+240:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():624:sb.append(' ') |==> <NO-OP>
+241:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():625:sb.append("QuoteChar=<").append(quoteChar).append('>') |==> <NO-OP>
+242:COR:isCommentingEnabled():TRUE:org.apache.commons.csv.CSVFormat@toString():627:isCommentingEnabled() |==> false
+243:COR:isCommentingEnabled():FALSE:org.apache.commons.csv.CSVFormat@toString():627:isCommentingEnabled() |==> true
+244:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():628:sb.append(' ') |==> <NO-OP>
+245:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():629:sb.append("CommentStart=<").append(commentStart).append('>') |==> <NO-OP>
+246:COR:isNullHandling():TRUE:org.apache.commons.csv.CSVFormat@toString():631:isNullHandling() |==> false
+247:COR:isNullHandling():FALSE:org.apache.commons.csv.CSVFormat@toString():631:isNullHandling() |==> true
+248:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():632:sb.append(' ') |==> <NO-OP>
+249:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():633:sb.append("NullString=<").append(nullString).append('>') |==> <NO-OP>
+250:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@toString():635:recordSeparator != null |==> true
+251:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():636:sb.append(' ') |==> <NO-OP>
+252:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():637:sb.append("RecordSeparator=<").append(recordSeparator).append('>') |==> <NO-OP>
+253:COR:getIgnoreEmptyLines():TRUE:org.apache.commons.csv.CSVFormat@toString():639:getIgnoreEmptyLines() |==> false
+254:COR:getIgnoreEmptyLines():FALSE:org.apache.commons.csv.CSVFormat@toString():639:getIgnoreEmptyLines() |==> true
+255:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():640:sb.append(" EmptyLines:ignored") |==> <NO-OP>
+256:COR:getIgnoreSurroundingSpaces():TRUE:org.apache.commons.csv.CSVFormat@toString():642:getIgnoreSurroundingSpaces() |==> false
+257:COR:getIgnoreSurroundingSpaces():FALSE:org.apache.commons.csv.CSVFormat@toString():642:getIgnoreSurroundingSpaces() |==> true
+258:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():643:sb.append(" SurroundingSpaces:ignored") |==> <NO-OP>
+259:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():645:sb.append(" SkipHeaderRecord:").append(skipHeaderRecord) |==> <NO-OP>
+260:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@toString():646:header != null |==> true
+261:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():647:sb.append(' ') |==> <NO-OP>
+262:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVFormat@toString():648:sb.append("Header:").append(Arrays.toString(header)) |==> <NO-OP>
+263:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@validate():659:quoteChar != null |==> true
+264:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVFormat@validate():659:delimiter == quoteChar.charValue() |==> delimiter <= quoteChar.charValue()
+265:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVFormat@validate():659:delimiter == quoteChar.charValue() |==> delimiter >= quoteChar.charValue()
+266:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVFormat@validate():659:delimiter == quoteChar.charValue() |==> false
+267:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():659:quoteChar != null && delimiter == quoteChar.charValue() |==> quoteChar != null == (delimiter == quoteChar.charValue())
+268:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():659:quoteChar != null && delimiter == quoteChar.charValue() |==> false
+269:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():659:quoteChar != null && delimiter == quoteChar.charValue() |==> quoteChar != null
+270:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():659:quoteChar != null && delimiter == quoteChar.charValue() |==> delimiter == quoteChar.charValue()
+271:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@validate():664:escape != null |==> true
+272:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVFormat@validate():664:delimiter == escape.charValue() |==> delimiter <= escape.charValue()
+273:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVFormat@validate():664:delimiter == escape.charValue() |==> delimiter >= escape.charValue()
+274:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVFormat@validate():664:delimiter == escape.charValue() |==> false
+275:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():664:escape != null && delimiter == escape.charValue() |==> escape != null == (delimiter == escape.charValue())
+276:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():664:escape != null && delimiter == escape.charValue() |==> false
+277:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():664:escape != null && delimiter == escape.charValue() |==> escape != null
+278:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():664:escape != null && delimiter == escape.charValue() |==> delimiter == escape.charValue()
+279:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@validate():669:commentStart != null |==> true
+280:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVFormat@validate():669:delimiter == commentStart.charValue() |==> delimiter <= commentStart.charValue()
+281:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVFormat@validate():669:delimiter == commentStart.charValue() |==> delimiter >= commentStart.charValue()
+282:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVFormat@validate():669:delimiter == commentStart.charValue() |==> false
+283:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():669:commentStart != null && delimiter == commentStart.charValue() |==> commentStart != null == (delimiter == commentStart.charValue())
+284:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():669:commentStart != null && delimiter == commentStart.charValue() |==> false
+285:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():669:commentStart != null && delimiter == commentStart.charValue() |==> commentStart != null
+286:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():669:commentStart != null && delimiter == commentStart.charValue() |==> delimiter == commentStart.charValue()
+287:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@validate():674:quoteChar != null |==> true
+288:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():674:quoteChar != null && quoteChar.equals(commentStart) |==> quoteChar != null == quoteChar.equals(commentStart)
+289:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():674:quoteChar != null && quoteChar.equals(commentStart) |==> false
+290:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():674:quoteChar != null && quoteChar.equals(commentStart) |==> quoteChar != null
+291:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():674:quoteChar != null && quoteChar.equals(commentStart) |==> quoteChar.equals(commentStart)
+292:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@validate():679:escape != null |==> true
+293:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():679:escape != null && escape.equals(commentStart) |==> escape != null == escape.equals(commentStart)
+294:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():679:escape != null && escape.equals(commentStart) |==> false
+295:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():679:escape != null && escape.equals(commentStart) |==> escape != null
+296:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():679:escape != null && escape.equals(commentStart) |==> escape.equals(commentStart)
+297:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@validate():684:escape == null |==> false
+298:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVFormat@validate():684:quotePolicy == Quote.NONE |==> false
+299:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():684:escape == null && quotePolicy == Quote.NONE |==> escape == null == (quotePolicy == Quote.NONE)
+300:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():684:escape == null && quotePolicy == Quote.NONE |==> false
+301:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():684:escape == null && quotePolicy == Quote.NONE |==> escape == null
+302:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVFormat@validate():684:escape == null && quotePolicy == Quote.NONE |==> quotePolicy == Quote.NONE
+303:COR:isLineBreak(commentStart):TRUE:org.apache.commons.csv.CSVFormat@withCommentStart(java.lang.Character):717:isLineBreak(commentStart) |==> false
+304:COR:isLineBreak(commentStart):FALSE:org.apache.commons.csv.CSVFormat@withCommentStart(java.lang.Character):717:isLineBreak(commentStart) |==> true
+305:COR:isLineBreak(delimiter):TRUE:org.apache.commons.csv.CSVFormat@withDelimiter(char):734:isLineBreak(delimiter) |==> false
+306:COR:isLineBreak(delimiter):FALSE:org.apache.commons.csv.CSVFormat@withDelimiter(char):734:isLineBreak(delimiter) |==> true
+307:COR:isLineBreak(escape):TRUE:org.apache.commons.csv.CSVFormat@withEscape(java.lang.Character):764:isLineBreak(escape) |==> false
+308:COR:isLineBreak(escape):FALSE:org.apache.commons.csv.CSVFormat@withEscape(java.lang.Character):764:isLineBreak(escape) |==> true
+309:COR:isLineBreak(quoteChar):TRUE:org.apache.commons.csv.CSVFormat@withQuoteChar(java.lang.Character):862:isLineBreak(quoteChar) |==> false
+310:COR:isLineBreak(quoteChar):FALSE:org.apache.commons.csv.CSVFormat@withQuoteChar(java.lang.Character):862:isLineBreak(quoteChar) |==> true
+311:LVR:0:POS:org.apache.commons.csv.Token@reset():61:0 |==> 1
+312:LVR:0:NEG:org.apache.commons.csv.Token@reset():61:0 |==> -1
+313:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Token@reset():61:content.setLength(0) |==> <NO-OP>
+314:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Token@reset():62:type = INVALID |==> <NO-OP>
+315:LVR:FALSE:TRUE:org.apache.commons.csv.Token@reset():63:false |==> true
+316:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Token@reset():63:isReady = false |==> <NO-OP>
+317:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@parse(java.io.File,org.apache.commons.csv.CSVFormat):154:Assertions.notNull(file, "file") |==> <NO-OP>
+318:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@parse(java.io.File,org.apache.commons.csv.CSVFormat):155:Assertions.notNull(format, "format") |==> <NO-OP>
+319:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@parse(java.lang.String,org.apache.commons.csv.CSVFormat):174:Assertions.notNull(string, "string") |==> <NO-OP>
+320:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@parse(java.lang.String,org.apache.commons.csv.CSVFormat):175:Assertions.notNull(format, "format") |==> <NO-OP>
+321:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@parse(java.net.URL,java.nio.charset.Charset,org.apache.commons.csv.CSVFormat):201:Assertions.notNull(url, "url") |==> <NO-OP>
+322:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@parse(java.net.URL,java.nio.charset.Charset,org.apache.commons.csv.CSVFormat):202:Assertions.notNull(charset, "charset") |==> <NO-OP>
+323:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@parse(java.net.URL,java.nio.charset.Charset,org.apache.commons.csv.CSVFormat):203:Assertions.notNull(format, "format") |==> <NO-OP>
+324:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@<init>(java.io.Reader,org.apache.commons.csv.CSVFormat):242:Assertions.notNull(reader, "reader") |==> <NO-OP>
+325:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@<init>(java.io.Reader,org.apache.commons.csv.CSVFormat):243:Assertions.notNull(format, "format") |==> <NO-OP>
+326:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@<init>(java.io.Reader,org.apache.commons.csv.CSVFormat):245:format.validate() |==> <NO-OP>
+327:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser@addRecordValue():254:nullString == null |==> false
+328:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@addRecordValue():255:this.record.add(input) |==> <NO-OP>
+329:COR:input.equalsIgnoreCase(nullString):TRUE:org.apache.commons.csv.CSVParser@addRecordValue():257:input.equalsIgnoreCase(nullString) |==> false
+330:COR:input.equalsIgnoreCase(nullString):FALSE:org.apache.commons.csv.CSVParser@addRecordValue():257:input.equalsIgnoreCase(nullString) |==> true
+331:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@addRecordValue():257:this.record.add(input.equalsIgnoreCase(nullString) ? null : input) |==> <NO-OP>
+332:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser@close():268:this.lexer != null |==> true
+333:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@close():269:this.lexer.close() |==> <NO-OP>
+334:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser@getHeaderMap():295:this.headerMap == null |==> false
+335:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@getRecords(T):346:records.add(rec) |==> <NO-OP>
+336:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser@initializeHeader():360:formatHeader != null |==> true
+337:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVParser@initializeHeader():361:hdrMap = new LinkedHashMap<String, Integer>() |==> <NO-OP>
+338:LVR:0:POS:org.apache.commons.csv.CSVParser@initializeHeader():364:0 |==> 1
+339:LVR:0:NEG:org.apache.commons.csv.CSVParser@initializeHeader():364:0 |==> -1
+340:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVParser@initializeHeader():364:formatHeader.length == 0 |==> formatHeader.length <= 0
+341:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVParser@initializeHeader():364:formatHeader.length == 0 |==> formatHeader.length >= 0
+342:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVParser@initializeHeader():364:formatHeader.length == 0 |==> false
+343:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser@initializeHeader():367:nextRecord != null |==> true
+344:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVParser@initializeHeader():368:header = nextRecord.values() |==> <NO-OP>
+345:COR:this.format.getSkipHeaderRecord():TRUE:org.apache.commons.csv.CSVParser@initializeHeader():371:this.format.getSkipHeaderRecord() |==> false
+346:COR:this.format.getSkipHeaderRecord():FALSE:org.apache.commons.csv.CSVParser@initializeHeader():371:this.format.getSkipHeaderRecord() |==> true
+347:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@initializeHeader():372:this.nextRecord() |==> <NO-OP>
+348:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVParser@initializeHeader():374:header = formatHeader |==> <NO-OP>
+349:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser@initializeHeader():378:header != null |==> true
+350:LVR:0:POS:org.apache.commons.csv.CSVParser@initializeHeader():379:0 |==> 1
+351:LVR:0:NEG:org.apache.commons.csv.CSVParser@initializeHeader():379:0 |==> -1
+352:ROR:<(int,int):!=(int,int):org.apache.commons.csv.CSVParser@initializeHeader():379:i < header.length |==> i != header.length
+353:ROR:<(int,int):<=(int,int):org.apache.commons.csv.CSVParser@initializeHeader():379:i < header.length |==> i <= header.length
+354:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.CSVParser@initializeHeader():379:i < header.length |==> false
+355:COR:hdrMap.containsKey(header[i]):TRUE:org.apache.commons.csv.CSVParser@initializeHeader():380:hdrMap.containsKey(header[i]) |==> false
+356:COR:hdrMap.containsKey(header[i]):FALSE:org.apache.commons.csv.CSVParser@initializeHeader():380:hdrMap.containsKey(header[i]) |==> true
+357:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@initializeHeader():384:hdrMap.put(header[i], Integer.valueOf(i)) |==> <NO-OP>
+358:COR:CSVParser.this.isClosed():TRUE:org.apache.commons.csv.CSVParser$1@hasNext():417:CSVParser.this.isClosed() |==> false
+359:COR:CSVParser.this.isClosed():FALSE:org.apache.commons.csv.CSVParser$1@hasNext():417:CSVParser.this.isClosed() |==> true
+360:LVR:FALSE:TRUE:org.apache.commons.csv.CSVParser$1@hasNext():418:false |==> true
+361:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser$1@hasNext():420:this.current == null |==> false
+362:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVParser$1@hasNext():421:this.current = this.getNextRecord() |==> <NO-OP>
+363:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser$1@hasNext():424:this.current != null |==> true
+364:COR:CSVParser.this.isClosed():TRUE:org.apache.commons.csv.CSVParser$1@next():428:CSVParser.this.isClosed() |==> false
+365:COR:CSVParser.this.isClosed():FALSE:org.apache.commons.csv.CSVParser$1@next():428:CSVParser.this.isClosed() |==> true
+366:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVParser$1@next():432:this.current = null |==> <NO-OP>
+367:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser$1@next():434:next == null |==> false
+368:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVParser$1@next():436:next = this.getNextRecord() |==> <NO-OP>
+369:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser$1@next():437:next == null |==> false
+370:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():460:this.record.clear() |==> <NO-OP>
+371:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():463:this.reusableToken.reset() |==> <NO-OP>
+372:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():464:this.lexer.nextToken(this.reusableToken) |==> <NO-OP>
+373:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():467:this.addRecordValue() |==> <NO-OP>
+374:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():470:this.addRecordValue() |==> <NO-OP>
+375:COR:this.reusableToken.isReady:TRUE:org.apache.commons.csv.CSVParser@nextRecord():473:this.reusableToken.isReady |==> false
+376:COR:this.reusableToken.isReady:FALSE:org.apache.commons.csv.CSVParser@nextRecord():473:this.reusableToken.isReady |==> true
+377:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():474:this.addRecordValue() |==> <NO-OP>
+378:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser@nextRecord():480:sb == null |==> false
+379:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():481:sb = new StringBuilder() |==> <NO-OP>
+380:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():483:sb.append(Constants.LF) |==> <NO-OP>
+381:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():485:sb.append(this.reusableToken.content) |==> <NO-OP>
+382:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():486:this.reusableToken.type = TOKEN |==> <NO-OP>
+383:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser@nextRecord():491:this.reusableToken.type == TOKEN |==> false
+384:COR:this.record.isEmpty():TRUE:org.apache.commons.csv.CSVParser@nextRecord():493:this.record.isEmpty() |==> false
+385:COR:this.record.isEmpty():FALSE:org.apache.commons.csv.CSVParser@nextRecord():493:this.record.isEmpty() |==> true
+386:STD:<INC>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():494:this.recordNumber++ |==> <NO-OP>
+387:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVParser@nextRecord():495:sb == null |==> false
+388:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVParser@nextRecord():496:result = new CSVRecord(this.record.toArray(new String[this.record.size()]), this.headerMap, comment, this.recordNumber) |==> <NO-OP>
+389:LVR:0:POS:org.apache.commons.csv.CSVRecord:35:0 |==> 1
+390:LVR:0:NEG:org.apache.commons.csv.CSVRecord:35:0 |==> -1
+391:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVRecord@<init>(java.lang.String[],java.util.Map<java.lang.String,java.lang.Integer>,java.lang.String,long):54:values != null |==> true
+392:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVRecord@get(java.lang.String):95:mapping == null |==> false
+393:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVRecord@get(java.lang.String):100:index == null |==> false
+394:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVRecord@isConsistent():139:mapping == null |==> false
+395:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVRecord@isConsistent():139:mapping.size() == values.length |==> mapping.size() <= values.length
+396:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVRecord@isConsistent():139:mapping.size() == values.length |==> mapping.size() >= values.length
+397:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVRecord@isConsistent():139:mapping.size() == values.length |==> false
+398:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.CSVRecord@isConsistent():139:mapping == null || mapping.size() == values.length |==> mapping == null != (mapping.size() == values.length)
+399:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVRecord@isConsistent():139:mapping == null || mapping.size() == values.length |==> mapping == null
+400:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVRecord@isConsistent():139:mapping == null || mapping.size() == values.length |==> mapping.size() == values.length
+401:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVRecord@isConsistent():139:mapping == null || mapping.size() == values.length |==> true
+402:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVRecord@isMapped(java.lang.String):150:mapping != null |==> true
+403:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVRecord@isMapped(java.lang.String):150:mapping != null && mapping.containsKey(name) |==> mapping != null == mapping.containsKey(name)
+404:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVRecord@isMapped(java.lang.String):150:mapping != null && mapping.containsKey(name) |==> false
+405:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVRecord@isMapped(java.lang.String):150:mapping != null && mapping.containsKey(name) |==> mapping != null
+406:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVRecord@isMapped(java.lang.String):150:mapping != null && mapping.containsKey(name) |==> mapping.containsKey(name)
+407:ROR:<(int,int):!=(int,int):org.apache.commons.csv.CSVRecord@isSet(java.lang.String):161:mapping.get(name).intValue() < values.length |==> mapping.get(name).intValue() != values.length
+408:ROR:<(int,int):<=(int,int):org.apache.commons.csv.CSVRecord@isSet(java.lang.String):161:mapping.get(name).intValue() < values.length |==> mapping.get(name).intValue() <= values.length
+409:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.CSVRecord@isSet(java.lang.String):161:mapping.get(name).intValue() < values.length |==> false
+410:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVRecord@isSet(java.lang.String):161:isMapped(name) && mapping.get(name).intValue() < values.length |==> isMapped(name) == mapping.get(name).intValue() < values.length
+411:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVRecord@isSet(java.lang.String):161:isMapped(name) && mapping.get(name).intValue() < values.length |==> false
+412:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVRecord@isSet(java.lang.String):161:isMapped(name) && mapping.get(name).intValue() < values.length |==> isMapped(name)
+413:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVRecord@isSet(java.lang.String):161:isMapped(name) && mapping.get(name).intValue() < values.length |==> mapping.get(name).intValue() < values.length
+414:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVRecord@putIn(M):180:mapping == null |==> false
+415:ROR:<(int,int):!=(int,int):org.apache.commons.csv.CSVRecord@putIn(M):185:col < values.length |==> col != values.length
+416:ROR:<(int,int):<=(int,int):org.apache.commons.csv.CSVRecord@putIn(M):185:col < values.length |==> col <= values.length
+417:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.CSVRecord@putIn(M):185:col < values.length |==> false
+418:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVRecord@putIn(M):186:map.put(entry.getKey(), values[col]) |==> <NO-OP>
+419:LVR:TRUE:FALSE:org.apache.commons.csv.CSVPrinter:43:true |==> false
+420:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@<init>(java.lang.Appendable,org.apache.commons.csv.CSVFormat):62:Assertions.notNull(out, "out") |==> <NO-OP>
+421:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@<init>(java.lang.Appendable,org.apache.commons.csv.CSVFormat):63:Assertions.notNull(format, "format") |==> <NO-OP>
+422:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@<init>(java.lang.Appendable,org.apache.commons.csv.CSVFormat):67:this.format.validate() |==> <NO-OP>
+423:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVPrinter@<init>(java.lang.Appendable,org.apache.commons.csv.CSVFormat):70:format.getHeader() != null |==> true
+424:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@<init>(java.lang.Appendable,org.apache.commons.csv.CSVFormat):71:this.printRecord((Object[])format.getHeader()) |==> <NO-OP>
+425:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@close():81:((Closeable)out).close() |==> <NO-OP>
+426:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@flush():93:((Flushable)out).flush() |==> <NO-OP>
+427:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVPrinter@print(java.lang.Object):108:value == null |==> false
+428:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVPrinter@print(java.lang.Object):110:nullString == null |==> false
+429:LVR:0:POS:org.apache.commons.csv.CSVPrinter@print(java.lang.Object):114:0 |==> 1
+430:LVR:0:NEG:org.apache.commons.csv.CSVPrinter@print(java.lang.Object):114:0 |==> -1
+431:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@print(java.lang.Object):114:this.print(value, strValue, 0, strValue.length()) |==> <NO-OP>
+432:COR:newRecord:TRUE:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):119:newRecord |==> false
+433:COR:newRecord:FALSE:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):119:newRecord |==> true
+434:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):120:out.append(format.getDelimiter()) |==> <NO-OP>
+435:COR:format.isQuoting():TRUE:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):122:format.isQuoting() |==> false
+436:COR:format.isQuoting():FALSE:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):122:format.isQuoting() |==> true
+437:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):124:printAndQuote(object, value, offset, len) |==> <NO-OP>
+438:COR:format.isEscaping():TRUE:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):125:format.isEscaping() |==> false
+439:COR:format.isEscaping():FALSE:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):125:format.isEscaping() |==> true
+440:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):126:printAndEscape(value, offset, len) |==> <NO-OP>
+441:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):128:offset + len |==> offset % len
+442:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):128:offset + len |==> offset * len
+443:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):128:offset + len |==> offset - len
+444:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):128:offset + len |==> offset / len
+445:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):128:out.append(value, offset, offset + len) |==> <NO-OP>
+446:LVR:FALSE:TRUE:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):130:false |==> true
+447:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@print(java.lang.Object,java.lang.CharSequence,int,int):130:newRecord = false |==> <NO-OP>
+448:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):139:offset + len |==> offset % len
+449:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):139:offset + len |==> offset * len
+450:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):139:offset + len |==> offset - len
+451:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):139:offset + len |==> offset / len
+452:ROR:<(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):144:pos < end |==> pos != end
+453:ROR:<(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):144:pos < end |==> pos <= end
+454:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):144:pos < end |==> false
+455:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR |==> c <= CR
+456:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR |==> c >= CR
+457:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR |==> false
+458:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == LF |==> c <= LF
+459:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == LF |==> c >= LF
+460:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == LF |==> false
+461:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF |==> c == CR != (c == LF)
+462:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF |==> c == CR
+463:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF |==> c == LF
+464:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF |==> true
+465:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == delim |==> c <= delim
+466:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == delim |==> c >= delim
+467:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == delim |==> false
+468:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF || c == delim |==> (c == CR || c == LF) != (c == delim)
+469:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF || c == delim |==> c == CR || c == LF
+470:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF || c == delim |==> c == delim
+471:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF || c == delim |==> true
+472:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == escape |==> c <= escape
+473:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == escape |==> c >= escape
+474:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == escape |==> false
+475:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF || c == delim || c == escape |==> (c == CR || c == LF || c == delim) != (c == escape)
+476:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF || c == delim || c == escape |==> c == CR || c == LF || c == delim
+477:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF || c == delim || c == escape |==> c == escape
+478:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):146:c == CR || c == LF || c == delim || c == escape |==> true
+479:ROR:>(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):148:pos > start |==> pos != start
+480:ROR:>(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):148:pos > start |==> pos >= start
+481:ROR:>(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):148:pos > start |==> false
+482:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):149:out.append(value, start, pos) |==> <NO-OP>
+483:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):151:c == LF |==> c <= LF
+484:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):151:c == LF |==> c >= LF
+485:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):151:c == LF |==> false
+486:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):152:c = 'n' |==> <NO-OP>
+487:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):153:c == CR |==> c <= CR
+488:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):153:c == CR |==> c >= CR
+489:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):153:c == CR |==> false
+490:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):154:c = 'r' |==> <NO-OP>
+491:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):157:out.append(escape) |==> <NO-OP>
+492:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):158:out.append(c) |==> <NO-OP>
+493:LVR:POS:0:org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):160:1 |==> 0
+494:LVR:POS:NEG:org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):160:1 |==> -1
+495:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):160:pos + 1 |==> pos % 1
+496:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):160:pos + 1 |==> pos * 1
+497:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):160:pos + 1 |==> pos - 1
+498:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):160:pos + 1 |==> pos / 1
+499:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):160:start = pos + 1 |==> <NO-OP>
+500:STD:<INC>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):163:pos++ |==> <NO-OP>
+501:ROR:>(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):167:pos > start |==> pos != start
+502:ROR:>(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):167:pos > start |==> pos >= start
+503:ROR:>(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):167:pos > start |==> false
+504:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndEscape(java.lang.CharSequence,int,int):168:out.append(value, start, pos) |==> <NO-OP>
+505:LVR:FALSE:TRUE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):178:false |==> true
+506:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):181:offset + len |==> offset % len
+507:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):181:offset + len |==> offset * len
+508:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):181:offset + len |==> offset - len
+509:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):181:offset + len |==> offset / len
+510:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):187:quotePolicy == null |==> false
+511:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):188:quotePolicy = Quote.MINIMAL |==> <NO-OP>
+512:LVR:TRUE:FALSE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):192:true |==> false
+513:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):192:quote = true |==> <NO-OP>
+514:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):195:quote = !(object instanceof Number) |==> <NO-OP>
+515:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):199:printAndEscape(value, offset, len) |==> <NO-OP>
+516:LVR:0:POS:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):202:0 |==> 1
+517:LVR:0:NEG:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):202:0 |==> -1
+518:ROR:<=(int,int):<(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):202:len <= 0 |==> len < 0
+519:ROR:<=(int,int):==(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):202:len <= 0 |==> len == 0
+520:ROR:<=(int,int):TRUE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):202:len <= 0 |==> true
+521:COR:newRecord:TRUE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):207:newRecord |==> false
+522:COR:newRecord:FALSE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):207:newRecord |==> true
+523:LVR:TRUE:FALSE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):208:true |==> false
+524:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):208:quote = true |==> <NO-OP>
+525:ROR:<(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' |==> c != '0'
+526:ROR:<(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' |==> c <= '0'
+527:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' |==> false
+528:ROR:>(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > '9' |==> c != '9'
+529:ROR:>(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > '9' |==> c >= '9'
+530:ROR:>(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > '9' |==> false
+531:ROR:<(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < 'A' |==> c != 'A'
+532:ROR:<(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < 'A' |==> c <= 'A'
+533:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < 'A' |==> false
+534:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > '9' && c < 'A' |==> c > '9' == c < 'A'
+535:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > '9' && c < 'A' |==> false
+536:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > '9' && c < 'A' |==> c > '9'
+537:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > '9' && c < 'A' |==> c < 'A'
+538:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') |==> c < '0' != (c > '9' && c < 'A')
+539:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') |==> c < '0'
+540:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') |==> (c > '9' && c < 'A')
+541:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') |==> true
+542:ROR:>(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > 'Z' |==> c != 'Z'
+543:ROR:>(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > 'Z' |==> c >= 'Z'
+544:ROR:>(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > 'Z' |==> false
+545:ROR:<(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < 'a' |==> c != 'a'
+546:ROR:<(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < 'a' |==> c <= 'a'
+547:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < 'a' |==> false
+548:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > 'Z' && c < 'a' |==> c > 'Z' == c < 'a'
+549:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > 'Z' && c < 'a' |==> false
+550:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > 'Z' && c < 'a' |==> c > 'Z'
+551:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > 'Z' && c < 'a' |==> c < 'a'
+552:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') |==> (c < '0' || (c > '9' && c < 'A')) != (c > 'Z' && c < 'a')
+553:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') |==> c < '0' || (c > '9' && c < 'A')
+554:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') |==> (c > 'Z' && c < 'a')
+555:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') |==> true
+556:ROR:>(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > 'z' |==> c != 'z'
+557:ROR:>(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > 'z' |==> c >= 'z'
+558:ROR:>(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c > 'z' |==> false
+559:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z') |==> (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a')) != (c > 'z')
+560:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z') |==> c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a')
+561:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z') |==> (c > 'z')
+562:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z') |==> true
+563:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:newRecord && (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z')) |==> newRecord == (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z'))
+564:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:newRecord && (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z')) |==> false
+565:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:newRecord && (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z')) |==> newRecord
+566:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):214:newRecord && (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z')) |==> (c < '0' || (c > '9' && c < 'A') || (c > 'Z' && c < 'a') || (c > 'z'))
+567:LVR:TRUE:FALSE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):215:true |==> false
+568:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):215:quote = true |==> <NO-OP>
+569:ROR:<=(int,int):<(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):217:c <= COMMENT |==> c < COMMENT
+570:ROR:<=(int,int):==(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):217:c <= COMMENT |==> c == COMMENT
+571:ROR:<=(int,int):TRUE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):217:c <= COMMENT |==> true
+572:LVR:TRUE:FALSE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):221:true |==> false
+573:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):221:quote = true |==> <NO-OP>
+574:ROR:<(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):223:pos < end |==> pos != end
+575:ROR:<(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):223:pos < end |==> pos <= end
+576:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):223:pos < end |==> false
+577:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):224:c = value.charAt(pos) |==> <NO-OP>
+578:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF |==> c <= LF
+579:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF |==> c >= LF
+580:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF |==> false
+581:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == CR |==> c <= CR
+582:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == CR |==> c >= CR
+583:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == CR |==> false
+584:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR |==> c == LF != (c == CR)
+585:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR |==> c == LF
+586:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR |==> c == CR
+587:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR |==> true
+588:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == quoteChar |==> c <= quoteChar
+589:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == quoteChar |==> c >= quoteChar
+590:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == quoteChar |==> false
+591:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR || c == quoteChar |==> (c == LF || c == CR) != (c == quoteChar)
+592:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR || c == quoteChar |==> c == LF || c == CR
+593:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR || c == quoteChar |==> c == quoteChar
+594:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR || c == quoteChar |==> true
+595:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == delimChar |==> c <= delimChar
+596:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == delimChar |==> c >= delimChar
+597:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == delimChar |==> false
+598:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR || c == quoteChar || c == delimChar |==> (c == LF || c == CR || c == quoteChar) != (c == delimChar)
+599:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR || c == quoteChar || c == delimChar |==> c == LF || c == CR || c == quoteChar
+600:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR || c == quoteChar || c == delimChar |==> c == delimChar
+601:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):225:c == LF || c == CR || c == quoteChar || c == delimChar |==> true
+602:LVR:TRUE:FALSE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):226:true |==> false
+603:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):226:quote = true |==> <NO-OP>
+604:STD:<INC>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):229:pos++ |==> <NO-OP>
+605:COR:quote:TRUE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):232:quote |==> false
+606:COR:quote:FALSE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):232:quote |==> true
+607:LVR:POS:0:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):233:1 |==> 0
+608:LVR:POS:NEG:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):233:1 |==> -1
+609:AOR:-(int,int):%(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):233:end - 1 |==> end % 1
+610:AOR:-(int,int):*(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):233:end - 1 |==> end * 1
+611:AOR:-(int,int):+(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):233:end - 1 |==> end + 1
+612:AOR:-(int,int):/(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):233:end - 1 |==> end / 1
+613:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):233:pos = end - 1 |==> <NO-OP>
+614:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):234:c = value.charAt(pos) |==> <NO-OP>
+615:ROR:<=(int,int):<(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):238:c <= SP |==> c < SP
+616:ROR:<=(int,int):==(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):238:c <= SP |==> c == SP
+617:ROR:<=(int,int):TRUE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):238:c <= SP |==> true
+618:LVR:TRUE:FALSE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):239:true |==> false
+619:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):239:quote = true |==> <NO-OP>
+620:COR:quote:TRUE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):245:quote |==> false
+621:COR:quote:FALSE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):245:quote |==> true
+622:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):247:out.append(value, start, end) |==> <NO-OP>
+623:COR:quote:TRUE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):255:quote |==> false
+624:COR:quote:FALSE:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):255:quote |==> true
+625:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):257:out.append(value, start, end) |==> <NO-OP>
+626:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):262:out.append(quoteChar) |==> <NO-OP>
+627:ROR:<(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):266:pos < end |==> pos != end
+628:ROR:<(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):266:pos < end |==> pos <= end
+629:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):266:pos < end |==> false
+630:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):268:c == quoteChar |==> c <= quoteChar
+631:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):268:c == quoteChar |==> c >= quoteChar
+632:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):268:c == quoteChar |==> false
+633:LVR:POS:0:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):272:1 |==> 0
+634:LVR:POS:NEG:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):272:1 |==> -1
+635:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):272:pos + 1 |==> pos % 1
+636:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):272:pos + 1 |==> pos * 1
+637:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):272:pos + 1 |==> pos - 1
+638:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):272:pos + 1 |==> pos / 1
+639:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):272:out.append(value, start, pos + 1) |==> <NO-OP>
+640:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):275:start = pos |==> <NO-OP>
+641:STD:<INC>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):277:pos++ |==> <NO-OP>
+642:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):281:out.append(value, start, pos) |==> <NO-OP>
+643:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printAndQuote(java.lang.Object,java.lang.CharSequence,int,int):282:out.append(quoteChar) |==> <NO-OP>
+644:COR:format.isCommentingEnabled():TRUE:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):301:format.isCommentingEnabled() |==> false
+645:COR:format.isCommentingEnabled():FALSE:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):301:format.isCommentingEnabled() |==> true
+646:COR:newRecord:TRUE:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):304:newRecord |==> false
+647:COR:newRecord:FALSE:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):304:newRecord |==> true
+648:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):305:println() |==> <NO-OP>
+649:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):307:out.append(format.getCommentStart().charValue()) |==> <NO-OP>
+650:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):308:out.append(SP) |==> <NO-OP>
+651:LVR:0:POS:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):309:0 |==> 1
+652:LVR:0:NEG:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):309:0 |==> -1
+653:ROR:<(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):309:i < comment.length() |==> i != comment.length()
+654:ROR:<(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):309:i < comment.length() |==> i <= comment.length()
+655:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):309:i < comment.length() |==> false
+656:LVR:POS:0:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:1 |==> 0
+657:LVR:POS:NEG:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:1 |==> -1
+658:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 |==> i % 1
+659:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 |==> i * 1
+660:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 |==> i - 1
+661:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 |==> i / 1
+662:ROR:<(int,int):!=(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 < comment.length() |==> i + 1 != comment.length()
+663:ROR:<(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 < comment.length() |==> i + 1 <= comment.length()
+664:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 < comment.length() |==> false
+665:LVR:POS:0:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:1 |==> 0
+666:LVR:POS:NEG:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:1 |==> -1
+667:AOR:+(int,int):%(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 |==> i % 1
+668:AOR:+(int,int):*(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 |==> i * 1
+669:AOR:+(int,int):-(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 |==> i - 1
+670:AOR:+(int,int):/(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 |==> i / 1
+671:ROR:==(int,int):<=(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:comment.charAt(i + 1) == LF |==> comment.charAt(i + 1) <= LF
+672:ROR:==(int,int):>=(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:comment.charAt(i + 1) == LF |==> comment.charAt(i + 1) >= LF
+673:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:comment.charAt(i + 1) == LF |==> false
+674:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 < comment.length() && comment.charAt(i + 1) == LF |==> i + 1 < comment.length() == (comment.charAt(i + 1) == LF)
+675:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 < comment.length() && comment.charAt(i + 1) == LF |==> false
+676:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 < comment.length() && comment.charAt(i + 1) == LF |==> i + 1 < comment.length()
+677:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):313:i + 1 < comment.length() && comment.charAt(i + 1) == LF |==> comment.charAt(i + 1) == LF
+678:STD:<INC>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):314:i++ |==> <NO-OP>
+679:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):318:println() |==> <NO-OP>
+680:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):319:out.append(format.getCommentStart().charValue()) |==> <NO-OP>
+681:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):320:out.append(SP) |==> <NO-OP>
+682:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):323:out.append(c) |==> <NO-OP>
+683:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printComment(java.lang.String):327:println() |==> <NO-OP>
+684:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.CSVPrinter@println():338:recordSeparator != null |==> true
+685:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@println():339:out.append(recordSeparator) |==> <NO-OP>
+686:LVR:TRUE:FALSE:org.apache.commons.csv.CSVPrinter@println():341:true |==> false
+687:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.CSVPrinter@println():341:newRecord = true |==> <NO-OP>
+688:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecord(java.lang.Iterable<?>):355:print(value) |==> <NO-OP>
+689:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecord(java.lang.Iterable<?>):357:println() |==> <NO-OP>
+690:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecord(java.lang.Object[]):371:print(value) |==> <NO-OP>
+691:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecord(java.lang.Object[]):373:println() |==> <NO-OP>
+692:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecords(java.lang.Iterable<?>):387:this.printRecord((Object[])value) |==> <NO-OP>
+693:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecords(java.lang.Iterable<?>):389:this.printRecord((Iterable<?>)value) |==> <NO-OP>
+694:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecords(java.lang.Iterable<?>):391:this.printRecord(value) |==> <NO-OP>
+695:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecords(java.lang.Object[]):407:this.printRecord((Object[])value) |==> <NO-OP>
+696:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecords(java.lang.Object[]):409:this.printRecord((Iterable<?>)value) |==> <NO-OP>
+697:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecords(java.lang.Object[]):411:this.printRecord(value) |==> <NO-OP>
+698:LVR:POS:0:org.apache.commons.csv.CSVPrinter@printRecords(java.sql.ResultSet):428:1 |==> 0
+699:LVR:POS:NEG:org.apache.commons.csv.CSVPrinter@printRecords(java.sql.ResultSet):428:1 |==> -1
+700:ROR:<=(int,int):<(int,int):org.apache.commons.csv.CSVPrinter@printRecords(java.sql.ResultSet):428:i <= columnCount |==> i < columnCount
+701:ROR:<=(int,int):==(int,int):org.apache.commons.csv.CSVPrinter@printRecords(java.sql.ResultSet):428:i <= columnCount |==> i == columnCount
+702:ROR:<=(int,int):TRUE(int,int):org.apache.commons.csv.CSVPrinter@printRecords(java.sql.ResultSet):428:i <= columnCount |==> true
+703:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecords(java.sql.ResultSet):429:print(resultSet.getString(i)) |==> <NO-OP>
+704:STD:<CALL>:<NO-OP>:org.apache.commons.csv.CSVPrinter@printRecords(java.sql.ResultSet):431:println() |==> <NO-OP>
+705:COR:ignoreEmptyLines:TRUE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):96:ignoreEmptyLines |==> false
+706:COR:ignoreEmptyLines:FALSE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):96:ignoreEmptyLines |==> true
+707:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):97:eol && isStartOfLine(lastChar) |==> eol == isStartOfLine(lastChar)
+708:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):97:eol && isStartOfLine(lastChar) |==> false
+709:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):97:eol && isStartOfLine(lastChar) |==> eol
+710:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):97:eol && isStartOfLine(lastChar) |==> isStartOfLine(lastChar)
+711:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):99:lastChar = c |==> <NO-OP>
+712:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):100:c = reader.read() |==> <NO-OP>
+713:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):101:eol = readEndOfLine(c) |==> <NO-OP>
+714:COR:isEndOfFile(c):TRUE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):103:isEndOfFile(c) |==> false
+715:COR:isEndOfFile(c):FALSE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):103:isEndOfFile(c) |==> true
+716:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):104:token.type = EOF |==> <NO-OP>
+717:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):112:!isDelimiter(lastChar) && isEndOfFile(c) |==> !isDelimiter(lastChar) == isEndOfFile(c)
+718:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):112:!isDelimiter(lastChar) && isEndOfFile(c) |==> false
+719:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):112:!isDelimiter(lastChar) && isEndOfFile(c) |==> !isDelimiter(lastChar)
+720:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):112:!isDelimiter(lastChar) && isEndOfFile(c) |==> isEndOfFile(c)
+721:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):112:isEndOfFile(lastChar) || (!isDelimiter(lastChar) && isEndOfFile(c)) |==> isEndOfFile(lastChar) != (!isDelimiter(lastChar) && isEndOfFile(c))
+722:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):112:isEndOfFile(lastChar) || (!isDelimiter(lastChar) && isEndOfFile(c)) |==> isEndOfFile(lastChar)
+723:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):112:isEndOfFile(lastChar) || (!isDelimiter(lastChar) && isEndOfFile(c)) |==> (!isDelimiter(lastChar) && isEndOfFile(c))
+724:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):112:isEndOfFile(lastChar) || (!isDelimiter(lastChar) && isEndOfFile(c)) |==> true
+725:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):113:token.type = EOF |==> <NO-OP>
+726:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):118:isStartOfLine(lastChar) && isCommentStart(c) |==> isStartOfLine(lastChar) == isCommentStart(c)
+727:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):118:isStartOfLine(lastChar) && isCommentStart(c) |==> false
+728:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):118:isStartOfLine(lastChar) && isCommentStart(c) |==> isStartOfLine(lastChar)
+729:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):118:isStartOfLine(lastChar) && isCommentStart(c) |==> isCommentStart(c)
+730:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):120:line == null |==> false
+731:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):121:token.type = EOF |==> <NO-OP>
+732:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):126:token.content.append(comment) |==> <NO-OP>
+733:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):127:token.type = COMMENT |==> <NO-OP>
+734:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):132:token.type == INVALID |==> false
+735:COR:ignoreSurroundingSpaces:TRUE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):134:ignoreSurroundingSpaces |==> false
+736:COR:ignoreSurroundingSpaces:FALSE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):134:ignoreSurroundingSpaces |==> true
+737:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):135:isWhitespace(c) && !eol |==> isWhitespace(c) == !eol
+738:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):135:isWhitespace(c) && !eol |==> false
+739:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):135:isWhitespace(c) && !eol |==> isWhitespace(c)
+740:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):135:isWhitespace(c) && !eol |==> !eol
+741:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):136:c = reader.read() |==> <NO-OP>
+742:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):137:eol = readEndOfLine(c) |==> <NO-OP>
+743:COR:isDelimiter(c):TRUE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):142:isDelimiter(c) |==> false
+744:COR:isDelimiter(c):FALSE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):142:isDelimiter(c) |==> true
+745:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):144:token.type = TOKEN |==> <NO-OP>
+746:COR:eol:TRUE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):145:eol |==> false
+747:COR:eol:FALSE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):145:eol |==> true
+748:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):148:token.type = EORECORD |==> <NO-OP>
+749:COR:isQuoteChar(c):TRUE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):149:isQuoteChar(c) |==> false
+750:COR:isQuoteChar(c):FALSE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):149:isQuoteChar(c) |==> true
+751:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):151:parseEncapsulatedToken(token) |==> <NO-OP>
+752:COR:isEndOfFile(c):TRUE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):152:isEndOfFile(c) |==> false
+753:COR:isEndOfFile(c):FALSE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):152:isEndOfFile(c) |==> true
+754:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):155:token.type = EOF |==> <NO-OP>
+755:LVR:TRUE:FALSE:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):156:true |==> false
+756:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):156:token.isReady = true |==> <NO-OP>
+757:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@nextToken(org.apache.commons.csv.Token):160:parseSimpleToken(token, c) |==> <NO-OP>
+758:COR:readEndOfLine(ch):TRUE:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):188:readEndOfLine(ch) |==> false
+759:COR:readEndOfLine(ch):FALSE:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):188:readEndOfLine(ch) |==> true
+760:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):189:token.type = EORECORD |==> <NO-OP>
+761:COR:isEndOfFile(ch):TRUE:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):191:isEndOfFile(ch) |==> false
+762:COR:isEndOfFile(ch):FALSE:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):191:isEndOfFile(ch) |==> true
+763:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):192:token.type = EOF |==> <NO-OP>
+764:LVR:TRUE:FALSE:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):193:true |==> false
+765:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):193:token.isReady = true |==> <NO-OP>
+766:COR:isDelimiter(ch):TRUE:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):195:isDelimiter(ch) |==> false
+767:COR:isDelimiter(ch):FALSE:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):195:isDelimiter(ch) |==> true
+768:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):196:token.type = TOKEN |==> <NO-OP>
+769:COR:isEscape(ch):TRUE:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):198:isEscape(ch) |==> false
+770:COR:isEscape(ch):FALSE:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):198:isEscape(ch) |==> true
+771:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):200:unescaped == Constants.END_OF_STREAM |==> unescaped <= Constants.END_OF_STREAM
+772:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):200:unescaped == Constants.END_OF_STREAM |==> unescaped >= Constants.END_OF_STREAM
+773:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):200:unescaped == Constants.END_OF_STREAM |==> false
+774:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):201:token.content.append((char)ch).append((char)reader.getLastChar()) |==> <NO-OP>
+775:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):203:token.content.append((char)unescaped) |==> <NO-OP>
+776:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):205:ch = reader.read() |==> <NO-OP>
+777:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):207:token.content.append((char)ch) |==> <NO-OP>
+778:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):208:ch = reader.read() |==> <NO-OP>
+779:COR:ignoreSurroundingSpaces:TRUE:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):212:ignoreSurroundingSpaces |==> false
+780:COR:ignoreSurroundingSpaces:FALSE:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):212:ignoreSurroundingSpaces |==> true
+781:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@parseSimpleToken(org.apache.commons.csv.Token,int):213:trimTrailingSpaces(token.content) |==> <NO-OP>
+782:COR:isEscape(c):TRUE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):246:isEscape(c) |==> false
+783:COR:isEscape(c):FALSE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):246:isEscape(c) |==> true
+784:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):248:unescaped == Constants.END_OF_STREAM |==> unescaped <= Constants.END_OF_STREAM
+785:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):248:unescaped == Constants.END_OF_STREAM |==> unescaped >= Constants.END_OF_STREAM
+786:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):248:unescaped == Constants.END_OF_STREAM |==> false
+787:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):249:token.content.append((char)c).append((char)reader.getLastChar()) |==> <NO-OP>
+788:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):251:token.content.append((char)unescaped) |==> <NO-OP>
+789:COR:isQuoteChar(c):TRUE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):253:isQuoteChar(c) |==> false
+790:COR:isQuoteChar(c):FALSE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):253:isQuoteChar(c) |==> true
+791:COR:isQuoteChar(reader.lookAhead()):TRUE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):254:isQuoteChar(reader.lookAhead()) |==> false
+792:COR:isQuoteChar(reader.lookAhead()):FALSE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):254:isQuoteChar(reader.lookAhead()) |==> true
+793:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):256:c = reader.read() |==> <NO-OP>
+794:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):257:token.content.append((char)c) |==> <NO-OP>
+795:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):261:c = reader.read() |==> <NO-OP>
+796:COR:isDelimiter(c):TRUE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):262:isDelimiter(c) |==> false
+797:COR:isDelimiter(c):FALSE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):262:isDelimiter(c) |==> true
+798:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):263:token.type = TOKEN |==> <NO-OP>
+799:COR:isEndOfFile(c):TRUE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):265:isEndOfFile(c) |==> false
+800:COR:isEndOfFile(c):FALSE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):265:isEndOfFile(c) |==> true
+801:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):266:token.type = EOF |==> <NO-OP>
+802:LVR:TRUE:FALSE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):267:true |==> false
+803:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):267:token.isReady = true |==> <NO-OP>
+804:COR:readEndOfLine(c):TRUE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):269:readEndOfLine(c) |==> false
+805:COR:readEndOfLine(c):FALSE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):269:readEndOfLine(c) |==> true
+806:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):270:token.type = EORECORD |==> <NO-OP>
+807:COR:isWhitespace(c):TRUE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):272:isWhitespace(c) |==> false
+808:COR:isWhitespace(c):FALSE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):272:isWhitespace(c) |==> true
+809:COR:isEndOfFile(c):TRUE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):279:isEndOfFile(c) |==> false
+810:COR:isEndOfFile(c):FALSE:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):279:isEndOfFile(c) |==> true
+811:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@parseEncapsulatedToken(org.apache.commons.csv.Token):285:token.content.append((char)c) |==> <NO-OP>
+812:ROR:==(java.lang.Object,java.lang.Object):FALSE(java.lang.Object,java.lang.Object):org.apache.commons.csv.Lexer@mapNullToDisabled(java.lang.Character):291:c == null |==> false
+813:COR:isMetaChar(ch):TRUE:org.apache.commons.csv.Lexer@readEscape():339:isMetaChar(ch) |==> false
+814:COR:isMetaChar(ch):FALSE:org.apache.commons.csv.Lexer@readEscape():339:isMetaChar(ch) |==> true
+815:LVR:0:POS:org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:0 |==> 1
+816:LVR:0:NEG:org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:0 |==> -1
+817:ROR:>(int,int):!=(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:length > 0 |==> length != 0
+818:ROR:>(int,int):>=(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:length > 0 |==> length >= 0
+819:ROR:>(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:length > 0 |==> false
+820:LVR:POS:0:org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:1 |==> 0
+821:LVR:POS:NEG:org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:1 |==> -1
+822:AOR:-(int,int):%(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:length - 1 |==> length % 1
+823:AOR:-(int,int):*(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:length - 1 |==> length * 1
+824:AOR:-(int,int):+(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:length - 1 |==> length + 1
+825:AOR:-(int,int):/(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:length - 1 |==> length / 1
+826:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:length > 0 && Character.isWhitespace(buffer.charAt(length - 1)) |==> length > 0 == Character.isWhitespace(buffer.charAt(length - 1))
+827:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:length > 0 && Character.isWhitespace(buffer.charAt(length - 1)) |==> false
+828:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:length > 0 && Character.isWhitespace(buffer.charAt(length - 1)) |==> length > 0
+829:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):349:length > 0 && Character.isWhitespace(buffer.charAt(length - 1)) |==> Character.isWhitespace(buffer.charAt(length - 1))
+830:LVR:POS:0:org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):350:1 |==> 0
+831:LVR:POS:NEG:org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):350:1 |==> -1
+832:AOR:-(int,int):%(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):350:length - 1 |==> length % 1
+833:AOR:-(int,int):*(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):350:length - 1 |==> length * 1
+834:AOR:-(int,int):+(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):350:length - 1 |==> length + 1
+835:AOR:-(int,int):/(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):350:length - 1 |==> length / 1
+836:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):350:length = length - 1 |==> <NO-OP>
+837:ROR:!=(int,int):<(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):352:length != buffer.length() |==> length < buffer.length()
+838:ROR:!=(int,int):>(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):352:length != buffer.length() |==> length > buffer.length()
+839:ROR:!=(int,int):TRUE(int,int):org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):352:length != buffer.length() |==> true
+840:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@trimTrailingSpaces(java.lang.StringBuilder):353:buffer.setLength(length) |==> <NO-OP>
+841:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):364:ch == CR |==> ch <= CR
+842:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):364:ch == CR |==> ch >= CR
+843:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):364:ch == CR |==> false
+844:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):364:reader.lookAhead() == LF |==> reader.lookAhead() <= LF
+845:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):364:reader.lookAhead() == LF |==> reader.lookAhead() >= LF
+846:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):364:reader.lookAhead() == LF |==> false
+847:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.Lexer@readEndOfLine(int):364:ch == CR && reader.lookAhead() == LF |==> ch == CR == (reader.lookAhead() == LF)
+848:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.Lexer@readEndOfLine(int):364:ch == CR && reader.lookAhead() == LF |==> false
+849:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@readEndOfLine(int):364:ch == CR && reader.lookAhead() == LF |==> ch == CR
+850:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@readEndOfLine(int):364:ch == CR && reader.lookAhead() == LF |==> reader.lookAhead() == LF
+851:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.Lexer@readEndOfLine(int):366:ch = reader.read() |==> <NO-OP>
+852:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):368:ch == LF |==> ch <= LF
+853:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):368:ch == LF |==> ch >= LF
+854:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):368:ch == LF |==> false
+855:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):368:ch == CR |==> ch <= CR
+856:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):368:ch == CR |==> ch >= CR
+857:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@readEndOfLine(int):368:ch == CR |==> false
+858:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.Lexer@readEndOfLine(int):368:ch == LF || ch == CR |==> ch == LF != (ch == CR)
+859:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@readEndOfLine(int):368:ch == LF || ch == CR |==> ch == LF
+860:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@readEndOfLine(int):368:ch == LF || ch == CR |==> ch == CR
+861:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.Lexer@readEndOfLine(int):368:ch == LF || ch == CR |==> true
+862:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.Lexer@isWhitespace(int):379:!isDelimiter(ch) && Character.isWhitespace((char)ch) |==> !isDelimiter(ch) == Character.isWhitespace((char)ch)
+863:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.Lexer@isWhitespace(int):379:!isDelimiter(ch) && Character.isWhitespace((char)ch) |==> false
+864:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@isWhitespace(int):379:!isDelimiter(ch) && Character.isWhitespace((char)ch) |==> !isDelimiter(ch)
+865:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@isWhitespace(int):379:!isDelimiter(ch) && Character.isWhitespace((char)ch) |==> Character.isWhitespace((char)ch)
+866:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == LF |==> ch <= LF
+867:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == LF |==> ch >= LF
+868:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == LF |==> false
+869:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == CR |==> ch <= CR
+870:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == CR |==> ch >= CR
+871:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == CR |==> false
+872:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == LF || ch == CR |==> ch == LF != (ch == CR)
+873:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == LF || ch == CR |==> ch == LF
+874:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == LF || ch == CR |==> ch == CR
+875:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == LF || ch == CR |==> true
+876:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == UNDEFINED |==> ch <= UNDEFINED
+877:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == UNDEFINED |==> ch >= UNDEFINED
+878:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == UNDEFINED |==> false
+879:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == LF || ch == CR || ch == UNDEFINED |==> (ch == LF || ch == CR) != (ch == UNDEFINED)
+880:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == LF || ch == CR || ch == UNDEFINED |==> ch == LF || ch == CR
+881:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == LF || ch == CR || ch == UNDEFINED |==> ch == UNDEFINED
+882:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.Lexer@isStartOfLine(int):389:ch == LF || ch == CR || ch == UNDEFINED |==> true
+883:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isEndOfFile(int):396:ch == END_OF_STREAM |==> ch <= END_OF_STREAM
+884:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isEndOfFile(int):396:ch == END_OF_STREAM |==> ch >= END_OF_STREAM
+885:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isEndOfFile(int):396:ch == END_OF_STREAM |==> false
+886:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isDelimiter(int):400:ch == delimiter |==> ch <= delimiter
+887:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isDelimiter(int):400:ch == delimiter |==> ch >= delimiter
+888:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isDelimiter(int):400:ch == delimiter |==> false
+889:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isEscape(int):404:ch == escape |==> ch <= escape
+890:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isEscape(int):404:ch == escape |==> ch >= escape
+891:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isEscape(int):404:ch == escape |==> false
+892:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isQuoteChar(int):408:ch == quoteChar |==> ch <= quoteChar
+893:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isQuoteChar(int):408:ch == quoteChar |==> ch >= quoteChar
+894:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isQuoteChar(int):408:ch == quoteChar |==> false
+895:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isCommentStart(int):412:ch == commentStart |==> ch <= commentStart
+896:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isCommentStart(int):412:ch == commentStart |==> ch >= commentStart
+897:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isCommentStart(int):412:ch == commentStart |==> false
+898:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):416:ch == delimiter |==> ch <= delimiter
+899:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):416:ch == delimiter |==> ch >= delimiter
+900:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):416:ch == delimiter |==> false
+901:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):417:ch == escape |==> ch <= escape
+902:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):417:ch == escape |==> ch >= escape
+903:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):417:ch == escape |==> false
+904:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):416:ch == delimiter || ch == escape |==> ch == delimiter != (ch == escape)
+905:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):416:ch == delimiter || ch == escape |==> ch == delimiter
+906:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):417:ch == delimiter || ch == escape |==> ch == escape
+907:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):416:ch == delimiter || ch == escape |==> true
+908:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):418:ch == quoteChar |==> ch <= quoteChar
+909:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):418:ch == quoteChar |==> ch >= quoteChar
+910:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):418:ch == quoteChar |==> false
+911:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):416:ch == delimiter || ch == escape || ch == quoteChar |==> (ch == delimiter || ch == escape) != (ch == quoteChar)
+912:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):416:ch == delimiter || ch == escape || ch == quoteChar |==> ch == delimiter || ch == escape
+913:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):418:ch == delimiter || ch == escape || ch == quoteChar |==> ch == quoteChar
+914:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):417:ch == delimiter || ch == escape || ch == quoteChar |==> true
+915:ROR:==(int,int):<=(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):419:ch == commentStart |==> ch <= commentStart
+916:ROR:==(int,int):>=(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):419:ch == commentStart |==> ch >= commentStart
+917:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.Lexer@isMetaChar(int):419:ch == commentStart |==> false
+918:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):416:ch == delimiter || ch == escape || ch == quoteChar || ch == commentStart |==> (ch == delimiter || ch == escape || ch == quoteChar) != (ch == commentStart)
+919:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):416:ch == delimiter || ch == escape || ch == quoteChar || ch == commentStart |==> ch == delimiter || ch == escape || ch == quoteChar
+920:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):419:ch == delimiter || ch == escape || ch == quoteChar || ch == commentStart |==> ch == commentStart
+921:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.Lexer@isMetaChar(int):418:ch == delimiter || ch == escape || ch == quoteChar || ch == commentStart |==> true
+922:STD:<CALL>:<NO-OP>:org.apache.commons.csv.Lexer@close():429:reader.close() |==> <NO-OP>
+923:LVR:0:POS:org.apache.commons.csv.ExtendedBufferedReader:43:0 |==> 1
+924:LVR:0:NEG:org.apache.commons.csv.ExtendedBufferedReader:43:0 |==> -1
+925:ROR:==(int,int):<=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == CR |==> current <= CR
+926:ROR:==(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == CR |==> current >= CR
+927:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == CR |==> false
+928:ROR:==(int,int):<=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == LF |==> current <= LF
+929:ROR:==(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == LF |==> current >= LF
+930:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == LF |==> false
+931:ROR:!=(int,int):<(int,int):org.apache.commons.csv.ExtendedBufferedReader@read():57:lastChar != CR |==> lastChar < CR
+932:ROR:!=(int,int):>(int,int):org.apache.commons.csv.ExtendedBufferedReader@read():57:lastChar != CR |==> lastChar > CR
+933:ROR:!=(int,int):TRUE(int,int):org.apache.commons.csv.ExtendedBufferedReader@read():57:lastChar != CR |==> true
+934:COR:&&(boolean,boolean):==(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == LF && lastChar != CR |==> current == LF == (lastChar != CR)
+935:COR:&&(boolean,boolean):FALSE(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == LF && lastChar != CR |==> false
+936:COR:&&(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == LF && lastChar != CR |==> current == LF
+937:COR:&&(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == LF && lastChar != CR |==> lastChar != CR
+938:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == CR || (current == LF && lastChar != CR) |==> current == CR != (current == LF && lastChar != CR)
+939:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == CR || (current == LF && lastChar != CR) |==> current == CR
+940:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == CR || (current == LF && lastChar != CR) |==> (current == LF && lastChar != CR)
+941:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@read():57:current == CR || (current == LF && lastChar != CR) |==> true
+942:STD:<INC>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@read():58:eolCounter++ |==> <NO-OP>
+943:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@read():60:lastChar = current |==> <NO-OP>
+944:LVR:0:POS:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):78:0 |==> 1
+945:LVR:0:NEG:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):78:0 |==> -1
+946:ROR:==(int,int):<=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):78:length == 0 |==> length <= 0
+947:ROR:==(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):78:length == 0 |==> length >= 0
+948:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):78:length == 0 |==> false
+949:LVR:0:POS:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):79:0 |==> 1
+950:LVR:0:NEG:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):79:0 |==> -1
+951:LVR:0:POS:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):84:0 |==> 1
+952:LVR:0:NEG:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):84:0 |==> -1
+953:ROR:>(int,int):!=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):84:len > 0 |==> len != 0
+954:ROR:>(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):84:len > 0 |==> len >= 0
+955:ROR:>(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):84:len > 0 |==> false
+956:AOR:+(int,int):%(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):86:offset + len |==> offset % len
+957:AOR:+(int,int):*(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):86:offset + len |==> offset * len
+958:AOR:+(int,int):-(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):86:offset + len |==> offset - len
+959:AOR:+(int,int):/(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):86:offset + len |==> offset / len
+960:ROR:<(int,int):!=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):86:i < offset + len |==> i != offset + len
+961:ROR:<(int,int):<=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):86:i < offset + len |==> i <= offset + len
+962:ROR:<(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):86:i < offset + len |==> false
+963:ROR:==(int,int):<=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):88:ch == LF |==> ch <= LF
+964:ROR:==(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):88:ch == LF |==> ch >= LF
+965:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):88:ch == LF |==> false
+966:LVR:0:POS:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:0 |==> 1
+967:LVR:0:NEG:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:0 |==> -1
+968:ROR:>(int,int):!=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:i > 0 |==> i != 0
+969:ROR:>(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:i > 0 |==> i >= 0
+970:ROR:>(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:i > 0 |==> false
+971:LVR:POS:0:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:1 |==> 0
+972:LVR:POS:NEG:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:1 |==> -1
+973:AOR:-(int,int):%(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:i - 1 |==> i % 1
+974:AOR:-(int,int):*(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:i - 1 |==> i * 1
+975:AOR:-(int,int):+(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:i - 1 |==> i + 1
+976:AOR:-(int,int):/(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:i - 1 |==> i / 1
+977:ROR:!=(int,int):<(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:CR != (i > 0 ? buf[i - 1] : lastChar) |==> CR < (i > 0 ? buf[i - 1] : lastChar)
+978:ROR:!=(int,int):>(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:CR != (i > 0 ? buf[i - 1] : lastChar) |==> CR > (i > 0 ? buf[i - 1] : lastChar)
+979:ROR:!=(int,int):TRUE(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):89:CR != (i > 0 ? buf[i - 1] : lastChar) |==> true
+980:STD:<INC>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):90:eolCounter++ |==> <NO-OP>
+981:ROR:==(int,int):<=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):92:ch == CR |==> ch <= CR
+982:ROR:==(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):92:ch == CR |==> ch >= CR
+983:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):92:ch == CR |==> false
+984:STD:<INC>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):93:eolCounter++ |==> <NO-OP>
+985:AOR:+(int,int):%(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):97:offset + len |==> offset % len
+986:AOR:+(int,int):*(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):97:offset + len |==> offset * len
+987:AOR:+(int,int):-(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):97:offset + len |==> offset - len
+988:AOR:+(int,int):/(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):97:offset + len |==> offset / len
+989:LVR:POS:0:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):97:1 |==> 0
+990:LVR:POS:NEG:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):97:1 |==> -1
+991:AOR:-(int,int):%(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):97:offset + len - 1 |==> (offset + len) % 1
+992:AOR:-(int,int):*(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):97:offset + len - 1 |==> (offset + len) * 1
+993:AOR:-(int,int):+(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):97:offset + len - 1 |==> offset + len + 1
+994:AOR:-(int,int):/(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):97:offset + len - 1 |==> (offset + len) / 1
+995:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):97:lastChar = buf[offset + len - 1] |==> <NO-OP>
+996:LVR:NEG:0:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):99:-1 |==> 0
+997:LVR:NEG:POS:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):99:-1 |==> 1
+998:ROR:==(int,int):<=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):99:len == -1 |==> len <= -1
+999:ROR:==(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):99:len == -1 |==> len >= -1
+1000:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):99:len == -1 |==> false
+1001:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@read(char[],int,int):100:lastChar = END_OF_STREAM |==> <NO-OP>
+1002:ROR:!=(java.lang.Object,java.lang.Object):TRUE(java.lang.Object,java.lang.Object):org.apache.commons.csv.ExtendedBufferedReader@readLine():120:line != null |==> true
+1003:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@readLine():121:lastChar = LF |==> <NO-OP>
+1004:STD:<INC>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@readLine():122:eolCounter++ |==> <NO-OP>
+1005:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@readLine():124:lastChar = END_OF_STREAM |==> <NO-OP>
+1006:LVR:POS:0:org.apache.commons.csv.ExtendedBufferedReader@lookAhead():140:1 |==> 0
+1007:LVR:POS:NEG:org.apache.commons.csv.ExtendedBufferedReader@lookAhead():140:1 |==> -1
+1008:STD:<CALL>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@lookAhead():140:super.mark(1) |==> <NO-OP>
+1009:STD:<CALL>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@lookAhead():142:super.reset() |==> <NO-OP>
+1010:ROR:==(int,int):<=(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR |==> lastChar <= CR
+1011:ROR:==(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR |==> lastChar >= CR
+1012:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR |==> false
+1013:ROR:==(int,int):<=(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == LF |==> lastChar <= LF
+1014:ROR:==(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == LF |==> lastChar >= LF
+1015:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == LF |==> false
+1016:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF |==> lastChar == CR != (lastChar == LF)
+1017:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF |==> lastChar == CR
+1018:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF |==> lastChar == LF
+1019:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF |==> true
+1020:ROR:==(int,int):<=(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == UNDEFINED |==> lastChar <= UNDEFINED
+1021:ROR:==(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == UNDEFINED |==> lastChar >= UNDEFINED
+1022:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == UNDEFINED |==> false
+1023:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF || lastChar == UNDEFINED |==> (lastChar == CR || lastChar == LF) != (lastChar == UNDEFINED)
+1024:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF || lastChar == UNDEFINED |==> lastChar == CR || lastChar == LF
+1025:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF || lastChar == UNDEFINED |==> lastChar == UNDEFINED
+1026:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF || lastChar == UNDEFINED |==> true
+1027:ROR:==(int,int):<=(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == END_OF_STREAM |==> lastChar <= END_OF_STREAM
+1028:ROR:==(int,int):>=(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == END_OF_STREAM |==> lastChar >= END_OF_STREAM
+1029:ROR:==(int,int):FALSE(int,int):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == END_OF_STREAM |==> false
+1030:COR:||(boolean,boolean):!=(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF || lastChar == UNDEFINED || lastChar == END_OF_STREAM |==> (lastChar == CR || lastChar == LF || lastChar == UNDEFINED) != (lastChar == END_OF_STREAM)
+1031:COR:||(boolean,boolean):LHS(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF || lastChar == UNDEFINED || lastChar == END_OF_STREAM |==> lastChar == CR || lastChar == LF || lastChar == UNDEFINED
+1032:COR:||(boolean,boolean):RHS(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF || lastChar == UNDEFINED || lastChar == END_OF_STREAM |==> lastChar == END_OF_STREAM
+1033:COR:||(boolean,boolean):TRUE(boolean,boolean):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():154:lastChar == CR || lastChar == LF || lastChar == UNDEFINED || lastChar == END_OF_STREAM |==> true
+1034:LVR:POS:0:org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():157:1 |==> 0
+1035:LVR:POS:NEG:org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():157:1 |==> -1
+1036:AOR:+(long,long):%(long,long):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():157:eolCounter + 1 |==> eolCounter % 1
+1037:AOR:+(long,long):*(long,long):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():157:eolCounter + 1 |==> eolCounter * 1
+1038:AOR:+(long,long):-(long,long):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():157:eolCounter + 1 |==> eolCounter - 1
+1039:AOR:+(long,long):/(long,long):org.apache.commons.csv.ExtendedBufferedReader@getCurrentLineNumber():157:eolCounter + 1 |==> eolCounter / 1
+1040:LVR:TRUE:FALSE:org.apache.commons.csv.ExtendedBufferedReader@close():173:true |==> false
+1041:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@close():173:closed = true |==> <NO-OP>
+1042:STD:<ASSIGN>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@close():174:lastChar = END_OF_STREAM |==> <NO-OP>
+1043:STD:<CALL>:<NO-OP>:org.apache.commons.csv.ExtendedBufferedReader@close():175:super.close() |==> <NO-OP>

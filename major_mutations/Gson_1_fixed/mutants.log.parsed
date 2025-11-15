@@ -1,0 +1,4590 @@
+JINHANA1 clazz.isAnonymousClass() || clazz.isLocalClass()
+JINHANB1 clazz.isAnonymousClass() != clazz.isLocalClass()
+JINHANA2 clazz.isAnonymousClass() || clazz.isLocalClass()
+JINHANB2 clazz.isAnonymousClass()
+JINHANA3 clazz.isAnonymousClass() || clazz.isLocalClass()
+JINHANB3 clazz.isLocalClass()
+JINHANA4 clazz.isAnonymousClass() || clazz.isLocalClass()
+JINHANB4 true
+JINHANA5 !Enum.class.isAssignableFrom(clazz) && (clazz.isAnonymousClass() || clazz.isLocalClass())
+JINHANB5 !Enum.class.isAssignableFrom(clazz) == (clazz.isAnonymousClass() || clazz.isLocalClass())
+JINHANA6 !Enum.class.isAssignableFrom(clazz) && (clazz.isAnonymousClass() || clazz.isLocalClass())
+JINHANB6 false
+JINHANA7 !Enum.class.isAssignableFrom(clazz) && (clazz.isAnonymousClass() || clazz.isLocalClass())
+JINHANB7 !Enum.class.isAssignableFrom(clazz)
+JINHANA8 !Enum.class.isAssignableFrom(clazz) && (clazz.isAnonymousClass() || clazz.isLocalClass())
+JINHANB8 (clazz.isAnonymousClass() || clazz.isLocalClass())
+JINHANA9 Preconditions.checkNotNull(declaringClazz)
+JINHANB9 NOOP
+JINHANA10 genericType == null
+JINHANB10 false
+JINHANA11 genericType = field.getGenericType()
+JINHANB11 NOOP
+JINHANA12 annotations == null
+JINHANB12 false
+JINHANA13 annotations = ANNOTATION_CACHE.getElement(key)
+JINHANB13 NOOP
+JINHANA14 annotations == null
+JINHANB14 false
+JINHANA15 annotations = Collections.unmodifiableCollection(Arrays.asList(field.getAnnotations()))
+JINHANB15 NOOP
+JINHANA16 ANNOTATION_CACHE.addElement(key, annotations)
+JINHANB16 NOOP
+JINHANA17 modifiers & modifier
+JINHANB17 modifiers ^ modifier
+JINHANA18 modifiers & modifier
+JINHANB18 modifiers | modifier
+JINHANA19 0
+JINHANB19 1
+JINHANA20 0
+JINHANB20 -1
+JINHANA21 (modifiers & modifier) != 0
+JINHANB21 (modifiers & modifier) < 0
+JINHANA22 (modifiers & modifier) != 0
+JINHANB22 (modifiers & modifier) > 0
+JINHANA23 (modifiers & modifier) != 0
+JINHANB23 true
+JINHANA24 field.set(instance, value)
+JINHANB24 NOOP
+JINHANA25 a.annotationType() == annotation
+JINHANB25 false
+JINHANA26 17
+JINHANB26 0
+JINHANA27 17
+JINHANB27 -17
+JINHANA28 first != null
+JINHANB28 true
+JINHANA29 0
+JINHANB29 1
+JINHANA30 0
+JINHANB30 -1
+JINHANA31 17 * ((first != null) ? first.hashCode() : 0)
+JINHANB31 17 % ((first != null) ? first.hashCode() : 0)
+JINHANA32 17 * ((first != null) ? first.hashCode() : 0)
+JINHANB32 17 + ((first != null) ? first.hashCode() : 0)
+JINHANA33 17 * ((first != null) ? first.hashCode() : 0)
+JINHANB33 17 - ((first != null) ? first.hashCode() : 0)
+JINHANA34 17 * ((first != null) ? first.hashCode() : 0)
+JINHANB34 17 / ((first != null) ? first.hashCode() : 0)
+JINHANA35 17
+JINHANB35 0
+JINHANA36 17
+JINHANB36 -17
+JINHANA37 second != null
+JINHANB37 true
+JINHANA38 0
+JINHANB38 1
+JINHANA39 0
+JINHANB39 -1
+JINHANA40 17 * ((second != null) ? second.hashCode() : 0)
+JINHANB40 17 % ((second != null) ? second.hashCode() : 0)
+JINHANA41 17 * ((second != null) ? second.hashCode() : 0)
+JINHANB41 17 + ((second != null) ? second.hashCode() : 0)
+JINHANA42 17 * ((second != null) ? second.hashCode() : 0)
+JINHANB42 17 - ((second != null) ? second.hashCode() : 0)
+JINHANA43 17 * ((second != null) ? second.hashCode() : 0)
+JINHANB43 17 / ((second != null) ? second.hashCode() : 0)
+JINHANA44 17 * ((first != null) ? first.hashCode() : 0) + 17 * ((second != null) ? second.hashCode() : 0)
+JINHANB44 17 * ((first != null) ? first.hashCode() : 0) % (17 * ((second != null) ? second.hashCode() : 0))
+JINHANA45 17 * ((first != null) ? first.hashCode() : 0) + 17 * ((second != null) ? second.hashCode() : 0)
+JINHANB45 17 * ((first != null) ? first.hashCode() : 0) * (17 * ((second != null) ? second.hashCode() : 0))
+JINHANA46 17 * ((first != null) ? first.hashCode() : 0) + 17 * ((second != null) ? second.hashCode() : 0)
+JINHANB46 17 * ((first != null) ? first.hashCode() : 0) - 17 * ((second != null) ? second.hashCode() : 0)
+JINHANA47 17 * ((first != null) ? first.hashCode() : 0) + 17 * ((second != null) ? second.hashCode() : 0)
+JINHANB47 17 * ((first != null) ? first.hashCode() : 0) / (17 * ((second != null) ? second.hashCode() : 0))
+JINHANA48 false
+JINHANB48 true
+JINHANA49 equal(this.first, that.first) && equal(this.second, that.second)
+JINHANB49 equal(this.first, that.first) == equal(this.second, that.second)
+JINHANA50 equal(this.first, that.first) && equal(this.second, that.second)
+JINHANB50 false
+JINHANA51 equal(this.first, that.first) && equal(this.second, that.second)
+JINHANB51 equal(this.first, that.first)
+JINHANA52 equal(this.first, that.first) && equal(this.second, that.second)
+JINHANB52 equal(this.second, that.second)
+JINHANA53 a == b
+JINHANB53 false
+JINHANA54 a != null
+JINHANB54 true
+JINHANA55 a != null && a.equals(b)
+JINHANB55 a != null == a.equals(b)
+JINHANA56 a != null && a.equals(b)
+JINHANB56 false
+JINHANA57 a != null && a.equals(b)
+JINHANB57 a != null
+JINHANA58 a != null && a.equals(b)
+JINHANB58 a.equals(b)
+JINHANA59 a == b || (a != null && a.equals(b))
+JINHANB59 a == b != (a != null && a.equals(b))
+JINHANA60 a == b || (a != null && a.equals(b))
+JINHANB60 a == b
+JINHANA61 a == b || (a != null && a.equals(b))
+JINHANB61 (a != null && a.equals(b))
+JINHANA62 a == b || (a != null && a.equals(b))
+JINHANB62 true
+JINHANA63 Preconditions.checkNotNull(separatorString)
+JINHANB63 NOOP
+JINHANA64 Preconditions.checkArgument(!"".equals(separatorString))
+JINHANB64 NOOP
+JINHANA65 0
+JINHANB65 1
+JINHANA66 0
+JINHANB66 -1
+JINHANA67 i < target.length()
+JINHANB67 i != target.length()
+JINHANA68 i < target.length()
+JINHANB68 i <= target.length()
+JINHANA69 i < target.length()
+JINHANB69 false
+JINHANA70 0
+JINHANB70 1
+JINHANA71 0
+JINHANB71 -1
+JINHANA72 translation.length() != 0
+JINHANB72 translation.length() < 0
+JINHANA73 translation.length() != 0
+JINHANB73 translation.length() > 0
+JINHANA74 translation.length() != 0
+JINHANB74 true
+JINHANA75 Character.isUpperCase(character) && translation.length() != 0
+JINHANB75 Character.isUpperCase(character) == (translation.length() != 0)
+JINHANA76 Character.isUpperCase(character) && translation.length() != 0
+JINHANB76 false
+JINHANA77 Character.isUpperCase(character) && translation.length() != 0
+JINHANB77 Character.isUpperCase(character)
+JINHANA78 Character.isUpperCase(character) && translation.length() != 0
+JINHANB78 translation.length() != 0
+JINHANA79 translation.append(separatorString)
+JINHANB79 NOOP
+JINHANA80 translation.append(character)
+JINHANB80 NOOP
+JINHANA81 Preconditions.checkNotNull(f)
+JINHANB81 NOOP
+JINHANA82 offendingField != null
+JINHANB82 true
+JINHANA83 msg.append("\n  ").append("Offending field: ").append(offendingField.getName() + "\n")
+JINHANB83 NOOP
+JINHANA84 offendingNode != null
+JINHANB84 true
+JINHANA85 msg.append("\n  ").append("Offending object: ").append(offendingNode)
+JINHANB85 NOOP
+JINHANA86 fieldNamingPolicies == null
+JINHANB86 false
+JINHANA87 target = policy.translateName(target, fieldType, annotations)
+JINHANB87 NOOP
+JINHANA88 map.registerForTypeHierarchy(Enum.class, ENUM_TYPE_ADAPTER)
+JINHANB88 NOOP
+JINHANA89 map.register(URL.class, URL_TYPE_ADAPTER)
+JINHANB89 NOOP
+JINHANA90 map.register(URI.class, URI_TYPE_ADAPTER)
+JINHANB90 NOOP
+JINHANA91 map.register(UUID.class, UUUID_TYPE_ADAPTER)
+JINHANB91 NOOP
+JINHANA92 map.register(Locale.class, LOCALE_TYPE_ADAPTER)
+JINHANB92 NOOP
+JINHANA93 map.registerForTypeHierarchy(Collection.class, COLLECTION_TYPE_ADAPTER)
+JINHANB93 NOOP
+JINHANA94 map.registerForTypeHierarchy(Map.class, MAP_TYPE_ADAPTER)
+JINHANB94 NOOP
+JINHANA95 map.register(Date.class, DATE_TYPE_ADAPTER)
+JINHANB95 NOOP
+JINHANA96 map.register(java.sql.Date.class, JAVA_SQL_DATE_TYPE_ADAPTER)
+JINHANB96 NOOP
+JINHANA97 map.register(Timestamp.class, DATE_TYPE_ADAPTER)
+JINHANB97 NOOP
+JINHANA98 map.register(Time.class, TIME_TYPE_ADAPTER)
+JINHANB98 NOOP
+JINHANA99 map.register(Calendar.class, GREGORIAN_CALENDAR_TYPE_ADAPTER)
+JINHANB99 NOOP
+JINHANA100 map.register(GregorianCalendar.class, GREGORIAN_CALENDAR_TYPE_ADAPTER)
+JINHANB100 NOOP
+JINHANA101 map.register(BigDecimal.class, BIG_DECIMAL_TYPE_ADAPTER)
+JINHANB101 NOOP
+JINHANA102 map.register(BigInteger.class, BIG_INTEGER_TYPE_ADAPTER)
+JINHANB102 NOOP
+JINHANA103 map.register(Boolean.class, BOOLEAN_TYPE_ADAPTER)
+JINHANB103 NOOP
+JINHANA104 map.register(boolean.class, BOOLEAN_TYPE_ADAPTER)
+JINHANB104 NOOP
+JINHANA105 map.register(Byte.class, BYTE_TYPE_ADAPTER)
+JINHANB105 NOOP
+JINHANA106 map.register(byte.class, BYTE_TYPE_ADAPTER)
+JINHANB106 NOOP
+JINHANA107 map.register(Character.class, CHARACTER_TYPE_ADAPTER)
+JINHANB107 NOOP
+JINHANA108 map.register(char.class, CHARACTER_TYPE_ADAPTER)
+JINHANB108 NOOP
+JINHANA109 map.register(Integer.class, INTEGER_TYPE_ADAPTER)
+JINHANB109 NOOP
+JINHANA110 map.register(int.class, INTEGER_TYPE_ADAPTER)
+JINHANB110 NOOP
+JINHANA111 map.register(Number.class, NUMBER_TYPE_ADAPTER)
+JINHANB111 NOOP
+JINHANA112 map.register(Short.class, SHORT_TYPE_ADAPTER)
+JINHANB112 NOOP
+JINHANA113 map.register(short.class, SHORT_TYPE_ADAPTER)
+JINHANB113 NOOP
+JINHANA114 map.register(String.class, STRING_TYPE_ADAPTER)
+JINHANB114 NOOP
+JINHANA115 map.makeUnmodifiable()
+JINHANB115 NOOP
+JINHANA116 map.registerForTypeHierarchy(Enum.class, wrapDeserializer(ENUM_TYPE_ADAPTER))
+JINHANB116 NOOP
+JINHANA117 map.register(URL.class, wrapDeserializer(URL_TYPE_ADAPTER))
+JINHANB117 NOOP
+JINHANA118 map.register(URI.class, wrapDeserializer(URI_TYPE_ADAPTER))
+JINHANB118 NOOP
+JINHANA119 map.register(UUID.class, wrapDeserializer(UUUID_TYPE_ADAPTER))
+JINHANB119 NOOP
+JINHANA120 map.register(Locale.class, wrapDeserializer(LOCALE_TYPE_ADAPTER))
+JINHANB120 NOOP
+JINHANA121 map.registerForTypeHierarchy(Collection.class, wrapDeserializer(COLLECTION_TYPE_ADAPTER))
+JINHANB121 NOOP
+JINHANA122 map.registerForTypeHierarchy(Map.class, wrapDeserializer(MAP_TYPE_ADAPTER))
+JINHANB122 NOOP
+JINHANA123 map.register(Date.class, wrapDeserializer(DATE_TYPE_ADAPTER))
+JINHANB123 NOOP
+JINHANA124 map.register(java.sql.Date.class, wrapDeserializer(JAVA_SQL_DATE_TYPE_ADAPTER))
+JINHANB124 NOOP
+JINHANA125 map.register(Timestamp.class, wrapDeserializer(TIMESTAMP_DESERIALIZER))
+JINHANB125 NOOP
+JINHANA126 map.register(Time.class, wrapDeserializer(TIME_TYPE_ADAPTER))
+JINHANB126 NOOP
+JINHANA127 map.register(Calendar.class, GREGORIAN_CALENDAR_TYPE_ADAPTER)
+JINHANB127 NOOP
+JINHANA128 map.register(GregorianCalendar.class, GREGORIAN_CALENDAR_TYPE_ADAPTER)
+JINHANB128 NOOP
+JINHANA129 map.register(BigDecimal.class, wrapDeserializer(BIG_DECIMAL_TYPE_ADAPTER))
+JINHANB129 NOOP
+JINHANA130 map.register(BigInteger.class, wrapDeserializer(BIG_INTEGER_TYPE_ADAPTER))
+JINHANB130 NOOP
+JINHANA131 map.register(Boolean.class, wrapDeserializer(BOOLEAN_TYPE_ADAPTER))
+JINHANB131 NOOP
+JINHANA132 map.register(boolean.class, wrapDeserializer(BOOLEAN_TYPE_ADAPTER))
+JINHANB132 NOOP
+JINHANA133 map.register(Byte.class, wrapDeserializer(BYTE_TYPE_ADAPTER))
+JINHANB133 NOOP
+JINHANA134 map.register(byte.class, wrapDeserializer(BYTE_TYPE_ADAPTER))
+JINHANB134 NOOP
+JINHANA135 map.register(Character.class, wrapDeserializer(CHARACTER_TYPE_ADAPTER))
+JINHANB135 NOOP
+JINHANA136 map.register(char.class, wrapDeserializer(CHARACTER_TYPE_ADAPTER))
+JINHANB136 NOOP
+JINHANA137 map.register(Double.class, wrapDeserializer(DOUBLE_TYPE_ADAPTER))
+JINHANB137 NOOP
+JINHANA138 map.register(double.class, wrapDeserializer(DOUBLE_TYPE_ADAPTER))
+JINHANB138 NOOP
+JINHANA139 map.register(Float.class, wrapDeserializer(FLOAT_TYPE_ADAPTER))
+JINHANB139 NOOP
+JINHANA140 map.register(float.class, wrapDeserializer(FLOAT_TYPE_ADAPTER))
+JINHANB140 NOOP
+JINHANA141 map.register(Integer.class, wrapDeserializer(INTEGER_TYPE_ADAPTER))
+JINHANB141 NOOP
+JINHANA142 map.register(int.class, wrapDeserializer(INTEGER_TYPE_ADAPTER))
+JINHANB142 NOOP
+JINHANA143 map.register(Long.class, wrapDeserializer(LONG_DESERIALIZER))
+JINHANB143 NOOP
+JINHANA144 map.register(long.class, wrapDeserializer(LONG_DESERIALIZER))
+JINHANB144 NOOP
+JINHANA145 map.register(Number.class, wrapDeserializer(NUMBER_TYPE_ADAPTER))
+JINHANB145 NOOP
+JINHANA146 map.register(Short.class, wrapDeserializer(SHORT_TYPE_ADAPTER))
+JINHANB146 NOOP
+JINHANA147 map.register(short.class, wrapDeserializer(SHORT_TYPE_ADAPTER))
+JINHANB147 NOOP
+JINHANA148 map.register(String.class, wrapDeserializer(STRING_TYPE_ADAPTER))
+JINHANB148 NOOP
+JINHANA149 map.makeUnmodifiable()
+JINHANB149 NOOP
+JINHANA150 map.registerForTypeHierarchy(Map.class, MAP_TYPE_ADAPTER)
+JINHANB150 NOOP
+JINHANA151 map.registerForTypeHierarchy(Collection.class, COLLECTION_TYPE_ADAPTER)
+JINHANB151 NOOP
+JINHANA152 map.registerForTypeHierarchy(Set.class, HASH_SET_CREATOR)
+JINHANB152 NOOP
+JINHANA153 map.registerForTypeHierarchy(SortedSet.class, TREE_SET_CREATOR)
+JINHANB153 NOOP
+JINHANA154 map.register(Properties.class, PROPERTIES_CREATOR)
+JINHANB154 NOOP
+JINHANA155 map.makeUnmodifiable()
+JINHANB155 NOOP
+JINHANA156 false
+JINHANB156 true
+JINHANA157 serializers.registerIfAbsent(Double.class, doubleSerializer)
+JINHANB157 NOOP
+JINHANA158 serializers.registerIfAbsent(double.class, doubleSerializer)
+JINHANB158 NOOP
+JINHANA159 serializers.registerIfAbsent(Float.class, floatSerializer)
+JINHANB159 NOOP
+JINHANA160 serializers.registerIfAbsent(float.class, floatSerializer)
+JINHANB160 NOOP
+JINHANA161 serializers.registerIfAbsent(Long.class, longSerializer)
+JINHANB161 NOOP
+JINHANA162 serializers.registerIfAbsent(long.class, longSerializer)
+JINHANB162 NOOP
+JINHANA163 serializers.registerIfAbsent(DEFAULT_SERIALIZERS)
+JINHANB163 NOOP
+JINHANA164 sb.append(DefaultDateTypeAdapter.class.getSimpleName())
+JINHANB164 NOOP
+JINHANA165 sb.append('(').append(format.getClass().getSimpleName()).append(')')
+JINHANB165 NOOP
+JINHANA166 obj.addProperty(YEAR, src.get(Calendar.YEAR))
+JINHANB166 NOOP
+JINHANA167 obj.addProperty(MONTH, src.get(Calendar.MONTH))
+JINHANB167 NOOP
+JINHANA168 obj.addProperty(DAY_OF_MONTH, src.get(Calendar.DAY_OF_MONTH))
+JINHANB168 NOOP
+JINHANA169 obj.addProperty(HOUR_OF_DAY, src.get(Calendar.HOUR_OF_DAY))
+JINHANB169 NOOP
+JINHANA170 obj.addProperty(MINUTE, src.get(Calendar.MINUTE))
+JINHANB170 NOOP
+JINHANA171 obj.addProperty(SECOND, src.get(Calendar.SECOND))
+JINHANB171 NOOP
+JINHANA172 tokenizer.hasMoreElements()
+JINHANB172 false
+JINHANA173 tokenizer.hasMoreElements()
+JINHANB173 true
+JINHANA174 language = tokenizer.nextToken()
+JINHANB174 NOOP
+JINHANA175 tokenizer.hasMoreElements()
+JINHANB175 false
+JINHANA176 tokenizer.hasMoreElements()
+JINHANB176 true
+JINHANA177 country = tokenizer.nextToken()
+JINHANB177 NOOP
+JINHANA178 tokenizer.hasMoreElements()
+JINHANB178 false
+JINHANA179 tokenizer.hasMoreElements()
+JINHANB179 true
+JINHANA180 variant = tokenizer.nextToken()
+JINHANB180 NOOP
+JINHANA181 country == null
+JINHANB181 false
+JINHANA182 variant == null
+JINHANB182 false
+JINHANA183 country == null && variant == null
+JINHANB183 country == null == (variant == null)
+JINHANA184 country == null && variant == null
+JINHANB184 false
+JINHANA185 country == null && variant == null
+JINHANB185 country == null
+JINHANA186 country == null && variant == null
+JINHANB186 variant == null
+JINHANA187 variant == null
+JINHANB187 false
+JINHANA188 src == null
+JINHANB188 false
+JINHANA189 childGenericType = new TypeInfoCollection(typeOfSrc).getElementType()
+JINHANB189 NOOP
+JINHANA190 child == null
+JINHANB190 false
+JINHANA191 array.add(JsonNull.createJsonNull())
+JINHANB191 NOOP
+JINHANA192 childGenericType == null
+JINHANB192 false
+JINHANA193 childGenericType == Object.class
+JINHANB193 false
+JINHANA194 childGenericType == null || childGenericType == Object.class
+JINHANB194 childGenericType == null != (childGenericType == Object.class)
+JINHANA195 childGenericType == null || childGenericType == Object.class
+JINHANB195 childGenericType == null
+JINHANA196 childGenericType == null || childGenericType == Object.class
+JINHANB196 childGenericType == Object.class
+JINHANA197 childGenericType == null || childGenericType == Object.class
+JINHANB197 true
+JINHANA198 array.add(element)
+JINHANB198 NOOP
+JINHANA199 json.isJsonNull()
+JINHANB199 false
+JINHANA200 json.isJsonNull()
+JINHANB200 true
+JINHANA201 childElement == null
+JINHANB201 false
+JINHANA202 childElement == null || childElement.isJsonNull()
+JINHANB202 childElement == null != childElement.isJsonNull()
+JINHANA203 childElement == null || childElement.isJsonNull()
+JINHANB203 childElement == null
+JINHANA204 childElement == null || childElement.isJsonNull()
+JINHANB204 childElement.isJsonNull()
+JINHANA205 childElement == null || childElement.isJsonNull()
+JINHANB205 true
+JINHANA206 collection.add(null)
+JINHANB206 NOOP
+JINHANA207 collection.add(value)
+JINHANB207 NOOP
+JINHANA208 childGenericType = new TypeInfoMap(typeOfSrc).getValueType()
+JINHANB208 NOOP
+JINHANA209 value == null
+JINHANB209 false
+JINHANA210 childGenericType == null
+JINHANB210 false
+JINHANA211 map.add(String.valueOf(entry.getKey()), valueElement)
+JINHANB211 NOOP
+JINHANA212 map.put(key, value)
+JINHANB212 NOOP
+JINHANA213 serializeSpecialFloatingPointValues
+JINHANB213 false
+JINHANA214 serializeSpecialFloatingPointValues
+JINHANB214 true
+JINHANA215 Float.isNaN(src) || Float.isInfinite(src)
+JINHANB215 Float.isNaN(src) != Float.isInfinite(src)
+JINHANA216 Float.isNaN(src) || Float.isInfinite(src)
+JINHANB216 Float.isNaN(src)
+JINHANA217 Float.isNaN(src) || Float.isInfinite(src)
+JINHANB217 Float.isInfinite(src)
+JINHANA218 Float.isNaN(src) || Float.isInfinite(src)
+JINHANB218 true
+JINHANA219 serializeSpecialFloatingPointValues
+JINHANB219 false
+JINHANA220 serializeSpecialFloatingPointValues
+JINHANB220 true
+JINHANA221 Double.isNaN(src) || Double.isInfinite(src)
+JINHANB221 Double.isNaN(src) != Double.isInfinite(src)
+JINHANA222 Double.isNaN(src) || Double.isInfinite(src)
+JINHANB222 Double.isNaN(src)
+JINHANA223 Double.isNaN(src) || Double.isInfinite(src)
+JINHANB223 Double.isInfinite(src)
+JINHANA224 Double.isNaN(src) || Double.isInfinite(src)
+JINHANB224 true
+JINHANA225 true
+JINHANB225 false
+JINHANA226 registerForTypeHierarchy(pair)
+JINHANB226 NOOP
+JINHANA227 modifiable
+JINHANB227 false
+JINHANA228 modifiable
+JINHANB228 true
+JINHANA229 0
+JINHANB229 1
+JINHANA230 0
+JINHANB230 -1
+JINHANA231 index >= 0
+JINHANB231 index == 0
+JINHANA232 index >= 0
+JINHANB232 index > 0
+JINHANA233 index >= 0
+JINHANB233 true
+JINHANA234 logger.log(Level.WARNING, "Overriding the existing type handler for {0}", pair.first)
+JINHANB234 NOOP
+JINHANA235 typeHierarchyList.remove(index)
+JINHANB235 NOOP
+JINHANA236 index = getIndexOfAnOverriddenHandler(pair.first)
+JINHANB236 NOOP
+JINHANA237 0
+JINHANB237 1
+JINHANA238 0
+JINHANB238 -1
+JINHANA239 index >= 0
+JINHANB239 index == 0
+JINHANA240 index >= 0
+JINHANB240 index > 0
+JINHANA241 index >= 0
+JINHANB241 true
+JINHANA242 0
+JINHANB242 1
+JINHANA243 0
+JINHANB243 -1
+JINHANA244 typeHierarchyList.add(0, pair)
+JINHANB244 NOOP
+JINHANA245 1
+JINHANB245 0
+JINHANA246 1
+JINHANB246 -1
+JINHANA247 typeHierarchyList.size() - 1
+JINHANB247 typeHierarchyList.size() % 1
+JINHANA248 typeHierarchyList.size() - 1
+JINHANB248 typeHierarchyList.size() * 1
+JINHANA249 typeHierarchyList.size() - 1
+JINHANB249 typeHierarchyList.size() + 1
+JINHANA250 typeHierarchyList.size() - 1
+JINHANB250 typeHierarchyList.size() / 1
+JINHANA251 0
+JINHANB251 1
+JINHANA252 0
+JINHANB252 -1
+JINHANA253 i >= 0
+JINHANB253 i == 0
+JINHANA254 i >= 0
+JINHANB254 i > 0
+JINHANA255 i >= 0
+JINHANB255 true
+JINHANA256 type.isAssignableFrom(entry.first)
+JINHANB256 false
+JINHANA257 type.isAssignableFrom(entry.first)
+JINHANB257 true
+JINHANA258 -1
+JINHANB258 0
+JINHANA259 -1
+JINHANB259 1
+JINHANA260 modifiable
+JINHANB260 false
+JINHANA261 modifiable
+JINHANB261 true
+JINHANA262 hasSpecificHandlerFor(typeOfT)
+JINHANB262 false
+JINHANA263 hasSpecificHandlerFor(typeOfT)
+JINHANB263 true
+JINHANA264 logger.log(Level.WARNING, "Overriding the existing type handler for {0}", typeOfT)
+JINHANB264 NOOP
+JINHANA265 map.put(typeOfT, value)
+JINHANB265 NOOP
+JINHANA266 modifiable
+JINHANB266 false
+JINHANA267 modifiable
+JINHANB267 true
+JINHANA268 map.containsKey(entry.getKey())
+JINHANB268 false
+JINHANA269 map.containsKey(entry.getKey())
+JINHANB269 true
+JINHANA270 register(entry.getKey(), entry.getValue())
+JINHANB270 NOOP
+JINHANA271 1
+JINHANB271 0
+JINHANA272 1
+JINHANB272 -1
+JINHANA273 other.typeHierarchyList.size() - 1
+JINHANB273 other.typeHierarchyList.size() % 1
+JINHANA274 other.typeHierarchyList.size() - 1
+JINHANB274 other.typeHierarchyList.size() * 1
+JINHANA275 other.typeHierarchyList.size() - 1
+JINHANB275 other.typeHierarchyList.size() + 1
+JINHANA276 other.typeHierarchyList.size() - 1
+JINHANB276 other.typeHierarchyList.size() / 1
+JINHANA277 0
+JINHANB277 1
+JINHANA278 0
+JINHANB278 -1
+JINHANA279 i >= 0
+JINHANB279 i == 0
+JINHANA280 i >= 0
+JINHANB280 i > 0
+JINHANA281 i >= 0
+JINHANB281 true
+JINHANA282 0
+JINHANB282 1
+JINHANA283 0
+JINHANB283 -1
+JINHANA284 index < 0
+JINHANB284 index != 0
+JINHANA285 index < 0
+JINHANB285 index <= 0
+JINHANA286 index < 0
+JINHANB286 false
+JINHANA287 registerForTypeHierarchy(entry)
+JINHANB287 NOOP
+JINHANA288 modifiable
+JINHANB288 false
+JINHANA289 modifiable
+JINHANB289 true
+JINHANA290 map.containsKey(typeOfT)
+JINHANB290 false
+JINHANA291 map.containsKey(typeOfT)
+JINHANB291 true
+JINHANA292 register(typeOfT, value)
+JINHANB292 NOOP
+JINHANA293 false
+JINHANB293 true
+JINHANA294 modifiable = false
+JINHANB294 NOOP
+JINHANA295 handler == null
+JINHANB295 false
+JINHANA296 rawClass != type
+JINHANB296 true
+JINHANA297 handler = getHandlerFor(rawClass)
+JINHANB297 NOOP
+JINHANA298 handler == null
+JINHANB298 false
+JINHANA299 handler = getHandlerForTypeHierarchy(rawClass)
+JINHANB299 NOOP
+JINHANA300 entry.first.isAssignableFrom(type)
+JINHANB300 false
+JINHANA301 entry.first.isAssignableFrom(type)
+JINHANB301 true
+JINHANA302 1
+JINHANB302 0
+JINHANA303 1
+JINHANB303 -1
+JINHANA304 typeHierarchyList.size() - 1
+JINHANB304 typeHierarchyList.size() % 1
+JINHANA305 typeHierarchyList.size() - 1
+JINHANB305 typeHierarchyList.size() * 1
+JINHANA306 typeHierarchyList.size() - 1
+JINHANB306 typeHierarchyList.size() + 1
+JINHANA307 typeHierarchyList.size() - 1
+JINHANB307 typeHierarchyList.size() / 1
+JINHANA308 0
+JINHANB308 1
+JINHANA309 0
+JINHANB309 -1
+JINHANA310 i >= 0
+JINHANB310 i == 0
+JINHANA311 i >= 0
+JINHANB311 i > 0
+JINHANA312 i >= 0
+JINHANB312 true
+JINHANA313 type.equals(typeHierarchyList.get(i).first)
+JINHANB313 false
+JINHANA314 type.equals(typeHierarchyList.get(i).first)
+JINHANB314 true
+JINHANA315 -1
+JINHANB315 0
+JINHANA316 -1
+JINHANB316 1
+JINHANA317 copy.register(entry.getKey(), entry.getValue())
+JINHANB317 NOOP
+JINHANA318 copy.registerForTypeHierarchy(entry)
+JINHANB318 NOOP
+JINHANA319 true
+JINHANB319 false
+JINHANA320 first
+JINHANB320 false
+JINHANA321 first
+JINHANB321 true
+JINHANA322 false
+JINHANB322 true
+JINHANA323 first = false
+JINHANB323 NOOP
+JINHANA324 sb.append(',')
+JINHANB324 NOOP
+JINHANA325 sb.append(typeToString(entry.first)).append(':')
+JINHANB325 NOOP
+JINHANA326 sb.append(entry.second)
+JINHANB326 NOOP
+JINHANA327 sb.append("},map:{")
+JINHANB327 NOOP
+JINHANA328 true
+JINHANB328 false
+JINHANA329 first = true
+JINHANB329 NOOP
+JINHANA330 first
+JINHANB330 false
+JINHANA331 first
+JINHANB331 true
+JINHANA332 false
+JINHANB332 true
+JINHANA333 first = false
+JINHANB333 NOOP
+JINHANA334 sb.append(',')
+JINHANB334 NOOP
+JINHANA335 sb.append(typeToString(entry.getKey())).append(':')
+JINHANB335 NOOP
+JINHANA336 sb.append(entry.getValue())
+JINHANB336 NOOP
+JINHANA337 sb.append("}")
+JINHANB337 NOOP
+JINHANA338 false
+JINHANB338 true
+JINHANA339 isJsonObject()
+JINHANB339 false
+JINHANA340 isJsonObject()
+JINHANB340 true
+JINHANA341 isJsonArray()
+JINHANB341 false
+JINHANA342 isJsonArray()
+JINHANB342 true
+JINHANA343 isJsonPrimitive()
+JINHANB343 false
+JINHANA344 isJsonPrimitive()
+JINHANB344 true
+JINHANA345 isJsonNull()
+JINHANB345 false
+JINHANA346 isJsonNull()
+JINHANB346 true
+JINHANA347 toString(sb, BASIC_ESCAPER)
+JINHANB347 NOOP
+JINHANA348 mandatoryEscapeSet.add('\"')
+JINHANB348 NOOP
+JINHANA349 mandatoryEscapeSet.add('\\')
+JINHANB349 NOOP
+JINHANA350 htmlEscapeSet.add('<')
+JINHANB350 NOOP
+JINHANA351 htmlEscapeSet.add('>')
+JINHANB351 NOOP
+JINHANA352 htmlEscapeSet.add('&')
+JINHANB352 NOOP
+JINHANA353 htmlEscapeSet.add('=')
+JINHANB353 NOOP
+JINHANA354 htmlEscapeSet.add('\'')
+JINHANB354 NOOP
+JINHANA355 20
+JINHANB355 0
+JINHANA356 20
+JINHANB356 -20
+JINHANA357 plainText.length() + 20
+JINHANB357 plainText.length() % 20
+JINHANA358 plainText.length() + 20
+JINHANB358 plainText.length() * 20
+JINHANA359 plainText.length() + 20
+JINHANB359 plainText.length() - 20
+JINHANA360 plainText.length() + 20
+JINHANB360 plainText.length() / 20
+JINHANA361 escapeJsonString(plainText, escapedString)
+JINHANB361 NOOP
+JINHANA362 0
+JINHANB362 1
+JINHANA363 0
+JINHANB363 -1
+JINHANA364 0
+JINHANB364 1
+JINHANA365 0
+JINHANB365 -1
+JINHANA366 i < len
+JINHANB366 i != len
+JINHANA367 i < len
+JINHANB367 i <= len
+JINHANA368 i < len
+JINHANB368 false
+JINHANA369 !isControlCharacter(codePoint) && !mustEscapeCharInJsString(codePoint)
+JINHANB369 !isControlCharacter(codePoint) == !mustEscapeCharInJsString(codePoint)
+JINHANA370 !isControlCharacter(codePoint) && !mustEscapeCharInJsString(codePoint)
+JINHANB370 false
+JINHANA371 !isControlCharacter(codePoint) && !mustEscapeCharInJsString(codePoint)
+JINHANB371 !isControlCharacter(codePoint)
+JINHANA372 !isControlCharacter(codePoint) && !mustEscapeCharInJsString(codePoint)
+JINHANB372 !mustEscapeCharInJsString(codePoint)
+JINHANA373 out.append(plainText, pos, i)
+JINHANB373 NOOP
+JINHANA374 i + charCount
+JINHANB374 i % charCount
+JINHANA375 i + charCount
+JINHANB375 i * charCount
+JINHANA376 i + charCount
+JINHANB376 i - charCount
+JINHANA377 i + charCount
+JINHANB377 i / charCount
+JINHANA378 pos = i + charCount
+JINHANB378 NOOP
+JINHANA379 out.append("\\b")
+JINHANB379 NOOP
+JINHANA380 out.append("\\t")
+JINHANB380 NOOP
+JINHANA381 out.append("\\n")
+JINHANB381 NOOP
+JINHANA382 out.append("\\f")
+JINHANB382 NOOP
+JINHANA383 out.append("\\r")
+JINHANB383 NOOP
+JINHANA384 out.append("\\\\")
+JINHANB384 NOOP
+JINHANA385 out.append("\\/")
+JINHANB385 NOOP
+JINHANA386 out.append("\\\"")
+JINHANB386 NOOP
+JINHANA387 appendHexJavaScriptRepresentation(codePoint, out)
+JINHANB387 NOOP
+JINHANA388 out.append(plainText, pos, len)
+JINHANB388 NOOP
+JINHANA389 Character.isSupplementaryCodePoint(codepoint)
+JINHANB389 false
+JINHANA390 Character.isSupplementaryCodePoint(codepoint)
+JINHANB390 true
+JINHANA391 escapeHtmlCharacters && HTML_ESCAPE_CHARS.contains(c)
+JINHANB391 escapeHtmlCharacters == HTML_ESCAPE_CHARS.contains(c)
+JINHANA392 escapeHtmlCharacters && HTML_ESCAPE_CHARS.contains(c)
+JINHANB392 false
+JINHANA393 escapeHtmlCharacters && HTML_ESCAPE_CHARS.contains(c)
+JINHANB393 escapeHtmlCharacters
+JINHANA394 escapeHtmlCharacters && HTML_ESCAPE_CHARS.contains(c)
+JINHANB394 HTML_ESCAPE_CHARS.contains(c)
+JINHANA395 JS_ESCAPE_CHARS.contains(c) || (escapeHtmlCharacters && HTML_ESCAPE_CHARS.contains(c))
+JINHANB395 JS_ESCAPE_CHARS.contains(c) != (escapeHtmlCharacters && HTML_ESCAPE_CHARS.contains(c))
+JINHANA396 JS_ESCAPE_CHARS.contains(c) || (escapeHtmlCharacters && HTML_ESCAPE_CHARS.contains(c))
+JINHANB396 JS_ESCAPE_CHARS.contains(c)
+JINHANA397 JS_ESCAPE_CHARS.contains(c) || (escapeHtmlCharacters && HTML_ESCAPE_CHARS.contains(c))
+JINHANB397 (escapeHtmlCharacters && HTML_ESCAPE_CHARS.contains(c))
+JINHANA398 JS_ESCAPE_CHARS.contains(c) || (escapeHtmlCharacters && HTML_ESCAPE_CHARS.contains(c))
+JINHANB398 true
+JINHANA399 false
+JINHANB399 true
+JINHANA400 32
+JINHANB400 0
+JINHANA401 32
+JINHANB401 -32
+JINHANA402 codePoint < 32
+JINHANB402 codePoint != 32
+JINHANA403 codePoint < 32
+JINHANB403 codePoint <= 32
+JINHANA404 codePoint < 32
+JINHANB404 false
+JINHANA405 8232
+JINHANB405 0
+JINHANA406 8232
+JINHANB406 -8232
+JINHANA407 codePoint == 8232
+JINHANB407 codePoint <= 8232
+JINHANA408 codePoint == 8232
+JINHANB408 codePoint >= 8232
+JINHANA409 codePoint == 8232
+JINHANB409 false
+JINHANA410 codePoint < 32 || codePoint == 8232
+JINHANB410 codePoint < 32 != (codePoint == 8232)
+JINHANA411 codePoint < 32 || codePoint == 8232
+JINHANB411 codePoint < 32
+JINHANA412 codePoint < 32 || codePoint == 8232
+JINHANB412 codePoint == 8232
+JINHANA413 codePoint < 32 || codePoint == 8232
+JINHANB413 true
+JINHANA414 8233
+JINHANB414 0
+JINHANA415 8233
+JINHANB415 -8233
+JINHANA416 codePoint == 8233
+JINHANB416 codePoint <= 8233
+JINHANA417 codePoint == 8233
+JINHANB417 codePoint >= 8233
+JINHANA418 codePoint == 8233
+JINHANB418 false
+JINHANA419 codePoint < 32 || codePoint == 8232 || codePoint == 8233
+JINHANB419 (codePoint < 32 || codePoint == 8232) != (codePoint == 8233)
+JINHANA420 codePoint < 32 || codePoint == 8232 || codePoint == 8233
+JINHANB420 codePoint < 32 || codePoint == 8232
+JINHANA421 codePoint < 32 || codePoint == 8232 || codePoint == 8233
+JINHANB421 codePoint == 8233
+JINHANA422 codePoint < 32 || codePoint == 8232 || codePoint == 8233
+JINHANB422 true
+JINHANA423 127
+JINHANB423 0
+JINHANA424 127
+JINHANB424 -127
+JINHANA425 codePoint >= 127
+JINHANB425 codePoint == 127
+JINHANA426 codePoint >= 127
+JINHANB426 codePoint > 127
+JINHANA427 codePoint >= 127
+JINHANB427 true
+JINHANA428 159
+JINHANB428 0
+JINHANA429 159
+JINHANB429 -159
+JINHANA430 codePoint <= 159
+JINHANB430 codePoint < 159
+JINHANA431 codePoint <= 159
+JINHANB431 codePoint == 159
+JINHANA432 codePoint <= 159
+JINHANB432 true
+JINHANA433 codePoint >= 127 && codePoint <= 159
+JINHANB433 codePoint >= 127 == codePoint <= 159
+JINHANA434 codePoint >= 127 && codePoint <= 159
+JINHANB434 false
+JINHANA435 codePoint >= 127 && codePoint <= 159
+JINHANB435 codePoint >= 127
+JINHANA436 codePoint >= 127 && codePoint <= 159
+JINHANB436 codePoint <= 159
+JINHANA437 codePoint < 32 || codePoint == 8232 || codePoint == 8233 || (codePoint >= 127 && codePoint <= 159)
+JINHANB437 (codePoint < 32 || codePoint == 8232 || codePoint == 8233) != (codePoint >= 127 && codePoint <= 159)
+JINHANA438 codePoint < 32 || codePoint == 8232 || codePoint == 8233 || (codePoint >= 127 && codePoint <= 159)
+JINHANB438 codePoint < 32 || codePoint == 8232 || codePoint == 8233
+JINHANA439 codePoint < 32 || codePoint == 8232 || codePoint == 8233 || (codePoint >= 127 && codePoint <= 159)
+JINHANB439 (codePoint >= 127 && codePoint <= 159)
+JINHANA440 codePoint < 32 || codePoint == 8232 || codePoint == 8233 || (codePoint >= 127 && codePoint <= 159)
+JINHANB440 true
+JINHANA441 Character.isSupplementaryCodePoint(codePoint)
+JINHANB441 false
+JINHANA442 Character.isSupplementaryCodePoint(codePoint)
+JINHANB442 true
+JINHANA443 0
+JINHANB443 1
+JINHANA444 0
+JINHANB444 -1
+JINHANA445 appendHexJavaScriptRepresentation(surrogates[0], out)
+JINHANB445 NOOP
+JINHANA446 1
+JINHANB446 0
+JINHANA447 1
+JINHANB447 -1
+JINHANA448 appendHexJavaScriptRepresentation(surrogates[1], out)
+JINHANB448 NOOP
+JINHANA449 12
+JINHANB449 0
+JINHANA450 12
+JINHANB450 -12
+JINHANA451 codePoint >>> 12
+JINHANB451 codePoint << 12
+JINHANA452 codePoint >>> 12
+JINHANB452 codePoint >> 12
+JINHANA453 15
+JINHANB453 0
+JINHANA454 15
+JINHANB454 -15
+JINHANA455 (codePoint >>> 12) & 15
+JINHANB455 (codePoint >>> 12) ^ 15
+JINHANA456 (codePoint >>> 12) & 15
+JINHANB456 (codePoint >>> 12) | 15
+JINHANA457 8
+JINHANB457 0
+JINHANA458 8
+JINHANB458 -8
+JINHANA459 codePoint >>> 8
+JINHANB459 codePoint << 8
+JINHANA460 codePoint >>> 8
+JINHANB460 codePoint >> 8
+JINHANA461 15
+JINHANB461 0
+JINHANA462 15
+JINHANB462 -15
+JINHANA463 (codePoint >>> 8) & 15
+JINHANB463 (codePoint >>> 8) ^ 15
+JINHANA464 (codePoint >>> 8) & 15
+JINHANB464 (codePoint >>> 8) | 15
+JINHANA465 4
+JINHANB465 0
+JINHANA466 4
+JINHANB466 -4
+JINHANA467 codePoint >>> 4
+JINHANB467 codePoint << 4
+JINHANA468 codePoint >>> 4
+JINHANB468 codePoint >> 4
+JINHANA469 15
+JINHANB469 0
+JINHANA470 15
+JINHANB470 -15
+JINHANA471 (codePoint >>> 4) & 15
+JINHANB471 (codePoint >>> 4) ^ 15
+JINHANA472 (codePoint >>> 4) & 15
+JINHANB472 (codePoint >>> 4) | 15
+JINHANA473 15
+JINHANB473 0
+JINHANA474 15
+JINHANB474 -15
+JINHANA475 codePoint & 15
+JINHANB475 codePoint ^ 15
+JINHANA476 codePoint & 15
+JINHANB476 codePoint | 15
+JINHANA477 out.append("\\u").append(HEX_CHARS[(codePoint >>> 12) & 15]).append(HEX_CHARS[(codePoint >>> 8) & 15]).append(HEX_CHARS[(codePoint >>> 4) & 15]).append(HEX_CHARS[codePoint & 15])
+JINHANB477 NOOP
+JINHANA478 property != null
+JINHANB478 true
+JINHANA479 Preconditions.checkArgument(property != null)
+JINHANB479 NOOP
+JINHANA480 value == null
+JINHANB480 false
+JINHANA481 value = JsonNull.createJsonNull()
+JINHANB481 NOOP
+JINHANA482 members.put(property, value)
+JINHANB482 NOOP
+JINHANA483 add(property, createJsonElement(value))
+JINHANB483 NOOP
+JINHANA484 add(property, createJsonElement(value))
+JINHANB484 NOOP
+JINHANA485 add(property, createJsonElement(value))
+JINHANB485 NOOP
+JINHANA486 add(property, createJsonElement(value))
+JINHANB486 NOOP
+JINHANA487 value == null
+JINHANB487 false
+JINHANA488 members.containsKey(memberName)
+JINHANB488 false
+JINHANA489 members.containsKey(memberName)
+JINHANB489 true
+JINHANA490 member == null
+JINHANB490 false
+JINHANA491 sb.append('{')
+JINHANB491 NOOP
+JINHANA492 true
+JINHANB492 false
+JINHANA493 first
+JINHANB493 false
+JINHANA494 first
+JINHANB494 true
+JINHANA495 false
+JINHANB495 true
+JINHANA496 first = false
+JINHANB496 NOOP
+JINHANA497 sb.append(',')
+JINHANB497 NOOP
+JINHANA498 sb.append('\"')
+JINHANB498 NOOP
+JINHANA499 sb.append(escaper.escapeJsonString(entry.getKey()))
+JINHANB499 NOOP
+JINHANA500 sb.append("\":")
+JINHANB500 NOOP
+JINHANA501 entry.getValue().toString(sb, escaper)
+JINHANB501 NOOP
+JINHANA502 sb.append('}')
+JINHANB502 NOOP
+JINHANA503 element == null
+JINHANB503 false
+JINHANA504 element = JsonNull.createJsonNull()
+JINHANB504 NOOP
+JINHANA505 elements.add(element)
+JINHANB505 NOOP
+JINHANA506 elements.addAll(array.elements)
+JINHANB506 NOOP
+JINHANA507 Collections.reverse(elements)
+JINHANB507 NOOP
+JINHANA508 1
+JINHANB508 0
+JINHANA509 1
+JINHANB509 -1
+JINHANA510 elements.size() == 1
+JINHANB510 elements.size() <= 1
+JINHANA511 elements.size() == 1
+JINHANB511 elements.size() >= 1
+JINHANA512 elements.size() == 1
+JINHANB512 false
+JINHANA513 0
+JINHANB513 1
+JINHANA514 0
+JINHANB514 -1
+JINHANA515 1
+JINHANB515 0
+JINHANA516 1
+JINHANB516 -1
+JINHANA517 elements.size() == 1
+JINHANB517 elements.size() <= 1
+JINHANA518 elements.size() == 1
+JINHANB518 elements.size() >= 1
+JINHANA519 elements.size() == 1
+JINHANB519 false
+JINHANA520 0
+JINHANB520 1
+JINHANA521 0
+JINHANB521 -1
+JINHANA522 1
+JINHANB522 0
+JINHANA523 1
+JINHANB523 -1
+JINHANA524 elements.size() == 1
+JINHANB524 elements.size() <= 1
+JINHANA525 elements.size() == 1
+JINHANB525 elements.size() >= 1
+JINHANA526 elements.size() == 1
+JINHANB526 false
+JINHANA527 0
+JINHANB527 1
+JINHANA528 0
+JINHANB528 -1
+JINHANA529 1
+JINHANB529 0
+JINHANA530 1
+JINHANB530 -1
+JINHANA531 elements.size() == 1
+JINHANB531 elements.size() <= 1
+JINHANA532 elements.size() == 1
+JINHANB532 elements.size() >= 1
+JINHANA533 elements.size() == 1
+JINHANB533 false
+JINHANA534 0
+JINHANB534 1
+JINHANA535 0
+JINHANB535 -1
+JINHANA536 1
+JINHANB536 0
+JINHANA537 1
+JINHANB537 -1
+JINHANA538 elements.size() == 1
+JINHANB538 elements.size() <= 1
+JINHANA539 elements.size() == 1
+JINHANB539 elements.size() >= 1
+JINHANA540 elements.size() == 1
+JINHANB540 false
+JINHANA541 0
+JINHANB541 1
+JINHANA542 0
+JINHANB542 -1
+JINHANA543 1
+JINHANB543 0
+JINHANA544 1
+JINHANB544 -1
+JINHANA545 elements.size() == 1
+JINHANB545 elements.size() <= 1
+JINHANA546 elements.size() == 1
+JINHANB546 elements.size() >= 1
+JINHANA547 elements.size() == 1
+JINHANB547 false
+JINHANA548 0
+JINHANB548 1
+JINHANA549 0
+JINHANB549 -1
+JINHANA550 1
+JINHANB550 0
+JINHANA551 1
+JINHANB551 -1
+JINHANA552 elements.size() == 1
+JINHANB552 elements.size() <= 1
+JINHANA553 elements.size() == 1
+JINHANB553 elements.size() >= 1
+JINHANA554 elements.size() == 1
+JINHANB554 false
+JINHANA555 0
+JINHANB555 1
+JINHANA556 0
+JINHANB556 -1
+JINHANA557 1
+JINHANB557 0
+JINHANA558 1
+JINHANB558 -1
+JINHANA559 elements.size() == 1
+JINHANB559 elements.size() <= 1
+JINHANA560 elements.size() == 1
+JINHANB560 elements.size() >= 1
+JINHANA561 elements.size() == 1
+JINHANB561 false
+JINHANA562 0
+JINHANB562 1
+JINHANA563 0
+JINHANB563 -1
+JINHANA564 1
+JINHANB564 0
+JINHANA565 1
+JINHANB565 -1
+JINHANA566 elements.size() == 1
+JINHANB566 elements.size() <= 1
+JINHANA567 elements.size() == 1
+JINHANB567 elements.size() >= 1
+JINHANA568 elements.size() == 1
+JINHANB568 false
+JINHANA569 0
+JINHANB569 1
+JINHANA570 0
+JINHANB570 -1
+JINHANA571 1
+JINHANB571 0
+JINHANA572 1
+JINHANB572 -1
+JINHANA573 elements.size() == 1
+JINHANB573 elements.size() <= 1
+JINHANA574 elements.size() == 1
+JINHANB574 elements.size() >= 1
+JINHANA575 elements.size() == 1
+JINHANB575 false
+JINHANA576 0
+JINHANB576 1
+JINHANA577 0
+JINHANB577 -1
+JINHANA578 1
+JINHANB578 0
+JINHANA579 1
+JINHANB579 -1
+JINHANA580 elements.size() == 1
+JINHANB580 elements.size() <= 1
+JINHANA581 elements.size() == 1
+JINHANB581 elements.size() >= 1
+JINHANA582 elements.size() == 1
+JINHANB582 false
+JINHANA583 0
+JINHANB583 1
+JINHANA584 0
+JINHANB584 -1
+JINHANA585 1
+JINHANB585 0
+JINHANA586 1
+JINHANB586 -1
+JINHANA587 elements.size() == 1
+JINHANB587 elements.size() <= 1
+JINHANA588 elements.size() == 1
+JINHANB588 elements.size() >= 1
+JINHANA589 elements.size() == 1
+JINHANB589 false
+JINHANA590 0
+JINHANB590 1
+JINHANA591 0
+JINHANB591 -1
+JINHANA592 1
+JINHANB592 0
+JINHANA593 1
+JINHANB593 -1
+JINHANA594 elements.size() == 1
+JINHANB594 elements.size() <= 1
+JINHANA595 elements.size() == 1
+JINHANB595 elements.size() >= 1
+JINHANA596 elements.size() == 1
+JINHANB596 false
+JINHANA597 0
+JINHANB597 1
+JINHANA598 0
+JINHANB598 -1
+JINHANA599 sb.append('[')
+JINHANB599 NOOP
+JINHANA600 true
+JINHANB600 false
+JINHANA601 first
+JINHANB601 false
+JINHANA602 first
+JINHANB602 true
+JINHANA603 false
+JINHANB603 true
+JINHANA604 first = false
+JINHANB604 NOOP
+JINHANA605 sb.append(',')
+JINHANB605 NOOP
+JINHANA606 element.toString(sb, escaper)
+JINHANB606 NOOP
+JINHANA607 sb.append(']')
+JINHANB607 NOOP
+JINHANA608 setValue(bool)
+JINHANB608 NOOP
+JINHANA609 setValue(number)
+JINHANB609 NOOP
+JINHANA610 setValue(string)
+JINHANB610 NOOP
+JINHANA611 setValue(c)
+JINHANB611 NOOP
+JINHANA612 setValue(primitive)
+JINHANB612 NOOP
+JINHANA613 this.value = String.valueOf(c)
+JINHANB613 NOOP
+JINHANA614 primitive instanceof Number || isPrimitiveOrString(primitive)
+JINHANB614 primitive instanceof Number != isPrimitiveOrString(primitive)
+JINHANA615 primitive instanceof Number || isPrimitiveOrString(primitive)
+JINHANB615 primitive instanceof Number
+JINHANA616 primitive instanceof Number || isPrimitiveOrString(primitive)
+JINHANB616 isPrimitiveOrString(primitive)
+JINHANA617 primitive instanceof Number || isPrimitiveOrString(primitive)
+JINHANB617 true
+JINHANA618 Preconditions.checkArgument(primitive instanceof Number || isPrimitiveOrString(primitive))
+JINHANB618 NOOP
+JINHANA619 this.value = primitive
+JINHANB619 NOOP
+JINHANA620 isBoolean()
+JINHANB620 false
+JINHANA621 isBoolean()
+JINHANB621 true
+JINHANA622 longValue >= Integer.MIN_VALUE
+JINHANB622 longValue == Integer.MIN_VALUE
+JINHANA623 longValue >= Integer.MIN_VALUE
+JINHANB623 longValue > Integer.MIN_VALUE
+JINHANA624 longValue >= Integer.MIN_VALUE
+JINHANB624 true
+JINHANA625 longValue <= Integer.MAX_VALUE
+JINHANB625 longValue < Integer.MAX_VALUE
+JINHANA626 longValue <= Integer.MAX_VALUE
+JINHANB626 longValue == Integer.MAX_VALUE
+JINHANA627 longValue <= Integer.MAX_VALUE
+JINHANB627 true
+JINHANA628 longValue >= Integer.MIN_VALUE && longValue <= Integer.MAX_VALUE
+JINHANB628 longValue >= Integer.MIN_VALUE == longValue <= Integer.MAX_VALUE
+JINHANA629 longValue >= Integer.MIN_VALUE && longValue <= Integer.MAX_VALUE
+JINHANB629 false
+JINHANA630 longValue >= Integer.MIN_VALUE && longValue <= Integer.MAX_VALUE
+JINHANB630 longValue >= Integer.MIN_VALUE
+JINHANA631 longValue >= Integer.MIN_VALUE && longValue <= Integer.MAX_VALUE
+JINHANB631 longValue <= Integer.MAX_VALUE
+JINHANA632 isNumber()
+JINHANB632 false
+JINHANA633 isNumber()
+JINHANB633 true
+JINHANA634 isBoolean()
+JINHANB634 false
+JINHANA635 isBoolean()
+JINHANB635 true
+JINHANA636 isNumber()
+JINHANB636 false
+JINHANA637 isNumber()
+JINHANB637 true
+JINHANA638 isNumber()
+JINHANB638 false
+JINHANA639 isNumber()
+JINHANB639 true
+JINHANA640 isNumber()
+JINHANB640 false
+JINHANA641 isNumber()
+JINHANB641 true
+JINHANA642 isNumber()
+JINHANB642 false
+JINHANA643 isNumber()
+JINHANB643 true
+JINHANA644 isNumber()
+JINHANB644 false
+JINHANA645 isNumber()
+JINHANB645 true
+JINHANA646 isNumber()
+JINHANB646 false
+JINHANA647 isNumber()
+JINHANB647 true
+JINHANA648 0
+JINHANB648 1
+JINHANA649 0
+JINHANB649 -1
+JINHANA650 0
+JINHANB650 1
+JINHANA651 0
+JINHANB651 -1
+JINHANA652 big.compareTo(INTEGER_MAX) < 0
+JINHANB652 big.compareTo(INTEGER_MAX) != 0
+JINHANA653 big.compareTo(INTEGER_MAX) < 0
+JINHANB653 big.compareTo(INTEGER_MAX) <= 0
+JINHANA654 big.compareTo(INTEGER_MAX) < 0
+JINHANB654 false
+JINHANA655 0
+JINHANB655 1
+JINHANA656 0
+JINHANB656 -1
+JINHANA657 big.compareTo(LONG_MAX) < 0
+JINHANB657 big.compareTo(LONG_MAX) != 0
+JINHANA658 big.compareTo(LONG_MAX) < 0
+JINHANB658 big.compareTo(LONG_MAX) <= 0
+JINHANA659 big.compareTo(LONG_MAX) < 0
+JINHANB659 false
+JINHANA660 isString()
+JINHANB660 false
+JINHANA661 isString()
+JINHANB661 true
+JINHANA662 sb.append('\"')
+JINHANB662 NOOP
+JINHANA663 sb.append(escaper.escapeJsonString(value.toString()))
+JINHANB663 NOOP
+JINHANA664 sb.append('\"')
+JINHANB664 NOOP
+JINHANA665 sb.append(value.toString())
+JINHANB665 NOOP
+JINHANA666 true
+JINHANB666 false
+JINHANA667 standardPrimitive.isAssignableFrom(classOfPrimitive)
+JINHANB667 false
+JINHANA668 standardPrimitive.isAssignableFrom(classOfPrimitive)
+JINHANB668 true
+JINHANA669 true
+JINHANB669 false
+JINHANA670 false
+JINHANB670 true
+JINHANA671 value == null
+JINHANB671 false
+JINHANA672 31
+JINHANB672 0
+JINHANA673 31
+JINHANB673 -31
+JINHANA674 isIntegral(this)
+JINHANB674 false
+JINHANA675 isIntegral(this)
+JINHANB675 true
+JINHANA676 32
+JINHANB676 0
+JINHANA677 32
+JINHANB677 -32
+JINHANA678 value >>> 32
+JINHANB678 value << 32
+JINHANA679 value >>> 32
+JINHANB679 value >> 32
+JINHANA680 value ^ (value >>> 32)
+JINHANB680 value & (value >>> 32)
+JINHANA681 value ^ (value >>> 32)
+JINHANB681 value | (value >>> 32)
+JINHANA682 isFloatingPoint(this)
+JINHANB682 false
+JINHANA683 isFloatingPoint(this)
+JINHANB683 true
+JINHANA684 32
+JINHANB684 0
+JINHANA685 32
+JINHANB685 -32
+JINHANA686 value >>> 32
+JINHANB686 value << 32
+JINHANA687 value >>> 32
+JINHANB687 value >> 32
+JINHANA688 value ^ (value >>> 32)
+JINHANB688 value & (value >>> 32)
+JINHANA689 value ^ (value >>> 32)
+JINHANB689 value | (value >>> 32)
+JINHANA690 this == obj
+JINHANB690 false
+JINHANA691 true
+JINHANB691 false
+JINHANA692 obj == null
+JINHANB692 false
+JINHANA693 getClass() != obj.getClass()
+JINHANB693 true
+JINHANA694 obj == null || getClass() != obj.getClass()
+JINHANB694 obj == null != (getClass() != obj.getClass())
+JINHANA695 obj == null || getClass() != obj.getClass()
+JINHANB695 obj == null
+JINHANA696 obj == null || getClass() != obj.getClass()
+JINHANB696 getClass() != obj.getClass()
+JINHANA697 obj == null || getClass() != obj.getClass()
+JINHANB697 true
+JINHANA698 false
+JINHANB698 true
+JINHANA699 value == null
+JINHANB699 false
+JINHANA700 other.value == null
+JINHANB700 false
+JINHANA701 isIntegral(this) && isIntegral(other)
+JINHANB701 isIntegral(this) == isIntegral(other)
+JINHANA702 isIntegral(this) && isIntegral(other)
+JINHANB702 false
+JINHANA703 isIntegral(this) && isIntegral(other)
+JINHANB703 isIntegral(this)
+JINHANA704 isIntegral(this) && isIntegral(other)
+JINHANB704 isIntegral(other)
+JINHANA705 getAsNumber().longValue() == other.getAsNumber().longValue()
+JINHANB705 getAsNumber().longValue() <= other.getAsNumber().longValue()
+JINHANA706 getAsNumber().longValue() == other.getAsNumber().longValue()
+JINHANB706 getAsNumber().longValue() >= other.getAsNumber().longValue()
+JINHANA707 getAsNumber().longValue() == other.getAsNumber().longValue()
+JINHANB707 false
+JINHANA708 isFloatingPoint(this) && isFloatingPoint(other)
+JINHANB708 isFloatingPoint(this) == isFloatingPoint(other)
+JINHANA709 isFloatingPoint(this) && isFloatingPoint(other)
+JINHANB709 false
+JINHANA710 isFloatingPoint(this) && isFloatingPoint(other)
+JINHANB710 isFloatingPoint(this)
+JINHANA711 isFloatingPoint(this) && isFloatingPoint(other)
+JINHANB711 isFloatingPoint(other)
+JINHANA712 getAsNumber().doubleValue() == other.getAsNumber().doubleValue()
+JINHANB712 getAsNumber().doubleValue() <= other.getAsNumber().doubleValue()
+JINHANA713 getAsNumber().doubleValue() == other.getAsNumber().doubleValue()
+JINHANB713 getAsNumber().doubleValue() >= other.getAsNumber().doubleValue()
+JINHANA714 getAsNumber().doubleValue() == other.getAsNumber().doubleValue()
+JINHANB714 false
+JINHANA715 number instanceof BigInteger || number instanceof Long
+JINHANB715 number instanceof BigInteger != number instanceof Long
+JINHANA716 number instanceof BigInteger || number instanceof Long
+JINHANB716 number instanceof BigInteger
+JINHANA717 number instanceof BigInteger || number instanceof Long
+JINHANB717 number instanceof Long
+JINHANA718 number instanceof BigInteger || number instanceof Long
+JINHANB718 true
+JINHANA719 number instanceof BigInteger || number instanceof Long || number instanceof Integer
+JINHANB719 (number instanceof BigInteger || number instanceof Long) != number instanceof Integer
+JINHANA720 number instanceof BigInteger || number instanceof Long || number instanceof Integer
+JINHANB720 number instanceof BigInteger || number instanceof Long
+JINHANA721 number instanceof BigInteger || number instanceof Long || number instanceof Integer
+JINHANB721 number instanceof Integer
+JINHANA722 number instanceof BigInteger || number instanceof Long || number instanceof Integer
+JINHANB722 true
+JINHANA723 number instanceof BigInteger || number instanceof Long || number instanceof Integer || number instanceof Short
+JINHANB723 (number instanceof BigInteger || number instanceof Long || number instanceof Integer) != number instanceof Short
+JINHANA724 number instanceof BigInteger || number instanceof Long || number instanceof Integer || number instanceof Short
+JINHANB724 number instanceof BigInteger || number instanceof Long || number instanceof Integer
+JINHANA725 number instanceof BigInteger || number instanceof Long || number instanceof Integer || number instanceof Short
+JINHANB725 number instanceof Short
+JINHANA726 number instanceof BigInteger || number instanceof Long || number instanceof Integer || number instanceof Short
+JINHANB726 true
+JINHANA727 number instanceof BigInteger || number instanceof Long || number instanceof Integer || number instanceof Short || number instanceof Byte
+JINHANB727 (number instanceof BigInteger || number instanceof Long || number instanceof Integer || number instanceof Short) != number instanceof Byte
+JINHANA728 number instanceof BigInteger || number instanceof Long || number instanceof Integer || number instanceof Short || number instanceof Byte
+JINHANB728 number instanceof BigInteger || number instanceof Long || number instanceof Integer || number instanceof Short
+JINHANA729 number instanceof BigInteger || number instanceof Long || number instanceof Integer || number instanceof Short || number instanceof Byte
+JINHANB729 number instanceof Byte
+JINHANA730 number instanceof BigInteger || number instanceof Long || number instanceof Integer || number instanceof Short || number instanceof Byte
+JINHANB730 true
+JINHANA731 false
+JINHANB731 true
+JINHANA732 number instanceof BigDecimal || number instanceof Double
+JINHANB732 number instanceof BigDecimal != number instanceof Double
+JINHANA733 number instanceof BigDecimal || number instanceof Double
+JINHANB733 number instanceof BigDecimal
+JINHANA734 number instanceof BigDecimal || number instanceof Double
+JINHANB734 number instanceof Double
+JINHANA735 number instanceof BigDecimal || number instanceof Double
+JINHANB735 true
+JINHANA736 number instanceof BigDecimal || number instanceof Double || number instanceof Float
+JINHANB736 (number instanceof BigDecimal || number instanceof Double) != number instanceof Float
+JINHANA737 number instanceof BigDecimal || number instanceof Double || number instanceof Float
+JINHANB737 number instanceof BigDecimal || number instanceof Double
+JINHANA738 number instanceof BigDecimal || number instanceof Double || number instanceof Float
+JINHANB738 number instanceof Float
+JINHANA739 number instanceof BigDecimal || number instanceof Double || number instanceof Float
+JINHANB739 true
+JINHANA740 false
+JINHANB740 true
+JINHANA741 sb.append("null")
+JINHANB741 NOOP
+JINHANA742 Preconditions.checkNotNull(delegate)
+JINHANB742 NOOP
+JINHANA743 delegate.endArray(array)
+JINHANB743 NOOP
+JINHANA744 delegate.endObject(object)
+JINHANB744 NOOP
+JINHANA745 delegate.startArray(array)
+JINHANB745 NOOP
+JINHANA746 delegate.startObject(object)
+JINHANB746 NOOP
+JINHANA747 delegate.visitArrayMember(parent, member, isFirst)
+JINHANB747 NOOP
+JINHANA748 delegate.visitArrayMember(parent, member, isFirst)
+JINHANB748 NOOP
+JINHANA749 delegate.visitArrayMember(parent, member, isFirst)
+JINHANB749 NOOP
+JINHANA750 delegate.visitObjectMember(parent, memberName, member, isFirst)
+JINHANB750 NOOP
+JINHANA751 delegate.visitObjectMember(parent, memberName, member, isFirst)
+JINHANB751 NOOP
+JINHANA752 delegate.visitObjectMember(parent, memberName, member, isFirst)
+JINHANB752 NOOP
+JINHANA753 delegate.visitNullObjectMember(parent, memberName, isFirst)
+JINHANB753 NOOP
+JINHANA754 delegate.visitPrimitive(primitive)
+JINHANB754 NOOP
+JINHANA755 delegate.visitNull()
+JINHANB755 NOOP
+JINHANA756 delegate.visitNullArrayMember(parent, isFirst)
+JINHANB756 NOOP
+JINHANA757 Preconditions.checkNotNull(strategies)
+JINHANB757 NOOP
+JINHANA758 strategy.shouldSkipField(f)
+JINHANB758 false
+JINHANA759 strategy.shouldSkipField(f)
+JINHANB759 true
+JINHANA760 true
+JINHANB760 false
+JINHANA761 false
+JINHANB761 true
+JINHANA762 strategy.shouldSkipClass(clazz)
+JINHANB762 false
+JINHANA763 strategy.shouldSkipClass(clazz)
+JINHANB763 true
+JINHANA764 true
+JINHANB764 false
+JINHANA765 false
+JINHANB765 true
+JINHANA766 false
+JINHANB766 true
+JINHANA767 annotation == null
+JINHANB767 false
+JINHANA768 true
+JINHANB768 false
+JINHANA769 false
+JINHANB769 true
+JINHANA770 annotation == null
+JINHANB770 false
+JINHANA771 true
+JINHANB771 false
+JINHANA772 Preconditions.checkNotNull(adaptee)
+JINHANB772 NOOP
+JINHANA773 false
+JINHANB773 true
+JINHANA774 genericComponentType == null
+JINHANB774 false
+JINHANA775 thatComponentType == null
+JINHANB775 false
+JINHANA776 genericComponentType == null
+JINHANB776 false
+JINHANA777 0
+JINHANB777 1
+JINHANA778 0
+JINHANB778 -1
+JINHANA779 true
+JINHANB779 false
+JINHANA780 false
+JINHANB780 true
+JINHANA781 true
+JINHANB781 false
+JINHANA782 false
+JINHANB782 true
+JINHANA783 strategies.add(DEFAULT_ANON_LOCAL_CLASS_EXCLUSION_STRATEGY)
+JINHANB783 NOOP
+JINHANA784 strategies.add(DEFAULT_SYNTHETIC_FIELD_EXCLUSION_STRATEGY)
+JINHANB784 NOOP
+JINHANA785 strategies.add(DEFAULT_MODIFIER_BASED_EXCLUSION_STRATEGY)
+JINHANB785 NOOP
+JINHANA786 version != VersionConstants.IGNORE_VERSIONS
+JINHANB786 version < VersionConstants.IGNORE_VERSIONS
+JINHANA787 version != VersionConstants.IGNORE_VERSIONS
+JINHANB787 version > VersionConstants.IGNORE_VERSIONS
+JINHANA788 version != VersionConstants.IGNORE_VERSIONS
+JINHANB788 true
+JINHANA789 strategies.add(new VersionExclusionStrategy(version))
+JINHANB789 NOOP
+JINHANA790 src == null
+JINHANB790 false
+JINHANA791 src == null
+JINHANB791 false
+JINHANA792 true
+JINHANB792 false
+JINHANA793 src == null
+JINHANB793 false
+JINHANA794 serializeNulls
+JINHANB794 false
+JINHANA795 serializeNulls
+JINHANB795 true
+JINHANA796 toJson(toJsonTree(src, typeOfSrc), writer)
+JINHANB796 NOOP
+JINHANA797 src != null
+JINHANB797 true
+JINHANA798 toJson(src, src.getClass(), writer)
+JINHANB798 NOOP
+JINHANA799 serializeNulls
+JINHANB799 false
+JINHANA800 serializeNulls
+JINHANB800 true
+JINHANA801 writeOutNullString(writer)
+JINHANB801 NOOP
+JINHANA802 toJson(jsonElement, writer)
+JINHANB802 NOOP
+JINHANA803 toJson(toJsonTree(src, typeOfSrc), writer)
+JINHANB803 NOOP
+JINHANA804 toJson(jsonElement, writer)
+JINHANB804 NOOP
+JINHANA805 generateNonExecutableJson
+JINHANB805 false
+JINHANA806 generateNonExecutableJson
+JINHANB806 true
+JINHANA807 writer.append(JSON_NON_EXECUTABLE_PREFIX)
+JINHANB807 NOOP
+JINHANA808 prettyPrinting
+JINHANB808 false
+JINHANA809 prettyPrinting
+JINHANB809 true
+JINHANA810 jsonWriter.setIndent("  ")
+JINHANB810 NOOP
+JINHANA811 toJson(jsonElement, jsonWriter)
+JINHANB811 NOOP
+JINHANA812 true
+JINHANB812 false
+JINHANA813 writer.setLenient(true)
+JINHANB813 NOOP
+JINHANA814 writer.setHtmlSafe(htmlSafe)
+JINHANB814 NOOP
+JINHANA815 Streams.write(jsonElement, serializeNulls, writer)
+JINHANB815 NOOP
+JINHANA816 writer.setLenient(oldLenient)
+JINHANB816 NOOP
+JINHANA817 writer.setHtmlSafe(oldHtmlSafe)
+JINHANB817 NOOP
+JINHANA818 json == null
+JINHANB818 false
+JINHANA819 true
+JINHANB819 false
+JINHANA820 reader.setLenient(true)
+JINHANB820 NOOP
+JINHANA821 reader.setLenient(oldLenient)
+JINHANB821 NOOP
+JINHANA822 json == null
+JINHANB822 false
+JINHANA823 writer.append(NULL_STRING)
+JINHANB823 NOOP
+JINHANA824 false
+JINHANB824 true
+JINHANA825 skipSyntheticFields && f.isSynthetic()
+JINHANB825 skipSyntheticFields == f.isSynthetic()
+JINHANA826 skipSyntheticFields && f.isSynthetic()
+JINHANB826 false
+JINHANA827 skipSyntheticFields && f.isSynthetic()
+JINHANB827 skipSyntheticFields
+JINHANA828 skipSyntheticFields && f.isSynthetic()
+JINHANB828 f.isSynthetic()
+JINHANA829 modifiers != null
+JINHANB829 true
+JINHANA830 this.modifiers.add(modifier)
+JINHANB830 NOOP
+JINHANA831 f.hasModifier(modifier)
+JINHANB831 false
+JINHANA832 f.hasModifier(modifier)
+JINHANB832 true
+JINHANA833 true
+JINHANB833 false
+JINHANA834 false
+JINHANB834 true
+JINHANA835 false
+JINHANB835 true
+JINHANA836 creator != null
+JINHANB836 true
+JINHANA837 constructor == null
+JINHANB837 false
+JINHANA838 true
+JINHANB838 false
+JINHANA839 AccessibleObject.setAccessible(declaredConstructors, true)
+JINHANB839 NOOP
+JINHANA840 0
+JINHANB840 1
+JINHANA841 0
+JINHANB841 -1
+JINHANA842 constructor.getParameterTypes().length == 0
+JINHANB842 constructor.getParameterTypes().length <= 0
+JINHANA843 constructor.getParameterTypes().length == 0
+JINHANB843 constructor.getParameterTypes().length >= 0
+JINHANA844 constructor.getParameterTypes().length == 0
+JINHANB844 false
+JINHANA845 instanceCreatorMap.hasSpecificHandlerFor(typeOfT)
+JINHANB845 false
+JINHANA846 instanceCreatorMap.hasSpecificHandlerFor(typeOfT)
+JINHANB846 true
+JINHANA847 log.log(Level.WARNING, "Overriding the existing InstanceCreator for {0}", typeOfT)
+JINHANB847 NOOP
+JINHANA848 instanceCreatorMap.register(typeOfT, creator)
+JINHANB848 NOOP
+JINHANA849 Preconditions.checkNotNull(fieldNamingPolicy)
+JINHANB849 NOOP
+JINHANA850 strategy == null
+JINHANB850 false
+JINHANA851 stack.add(JsonScope.EMPTY_DOCUMENT)
+JINHANB851 NOOP
+JINHANA852 out == null
+JINHANB852 false
+JINHANA853 0
+JINHANB853 1
+JINHANA854 0
+JINHANB854 -1
+JINHANA855 indent.length() == 0
+JINHANB855 indent.length() <= 0
+JINHANA856 indent.length() == 0
+JINHANB856 indent.length() >= 0
+JINHANA857 indent.length() == 0
+JINHANB857 false
+JINHANA858 this.indent = null
+JINHANB858 NOOP
+JINHANA859 this.separator = ":"
+JINHANB859 NOOP
+JINHANA860 this.indent = indent
+JINHANB860 NOOP
+JINHANA861 this.separator = ": "
+JINHANB861 NOOP
+JINHANA862 this.lenient = lenient
+JINHANB862 NOOP
+JINHANA863 this.htmlSafe = htmlSafe
+JINHANB863 NOOP
+JINHANA864 true
+JINHANB864 false
+JINHANA865 beforeValue(true)
+JINHANB865 NOOP
+JINHANA866 stack.add(empty)
+JINHANB866 NOOP
+JINHANA867 out.write(openBracket)
+JINHANB867 NOOP
+JINHANA868 context != nonempty
+JINHANB868 true
+JINHANA869 context != empty
+JINHANB869 true
+JINHANA870 context != nonempty && context != empty
+JINHANB870 context != nonempty == (context != empty)
+JINHANA871 context != nonempty && context != empty
+JINHANB871 false
+JINHANA872 context != nonempty && context != empty
+JINHANB872 context != nonempty
+JINHANA873 context != nonempty && context != empty
+JINHANB873 context != empty
+JINHANA874 1
+JINHANB874 0
+JINHANA875 1
+JINHANB875 -1
+JINHANA876 stack.size() - 1
+JINHANB876 stack.size() % 1
+JINHANA877 stack.size() - 1
+JINHANB877 stack.size() * 1
+JINHANA878 stack.size() - 1
+JINHANB878 stack.size() + 1
+JINHANA879 stack.size() - 1
+JINHANB879 stack.size() / 1
+JINHANA880 stack.remove(stack.size() - 1)
+JINHANB880 NOOP
+JINHANA881 context == nonempty
+JINHANB881 false
+JINHANA882 newline()
+JINHANB882 NOOP
+JINHANA883 out.write(closeBracket)
+JINHANB883 NOOP
+JINHANA884 1
+JINHANB884 0
+JINHANA885 1
+JINHANB885 -1
+JINHANA886 stack.size() - 1
+JINHANB886 stack.size() % 1
+JINHANA887 stack.size() - 1
+JINHANB887 stack.size() * 1
+JINHANA888 stack.size() - 1
+JINHANB888 stack.size() + 1
+JINHANA889 stack.size() - 1
+JINHANB889 stack.size() / 1
+JINHANA890 1
+JINHANB890 0
+JINHANA891 1
+JINHANB891 -1
+JINHANA892 stack.size() - 1
+JINHANB892 stack.size() % 1
+JINHANA893 stack.size() - 1
+JINHANB893 stack.size() * 1
+JINHANA894 stack.size() - 1
+JINHANB894 stack.size() + 1
+JINHANA895 stack.size() - 1
+JINHANB895 stack.size() / 1
+JINHANA896 stack.set(stack.size() - 1, topOfStack)
+JINHANB896 NOOP
+JINHANA897 name == null
+JINHANB897 false
+JINHANA898 beforeName()
+JINHANB898 NOOP
+JINHANA899 string(name)
+JINHANB899 NOOP
+JINHANA900 value == null
+JINHANB900 false
+JINHANA901 false
+JINHANB901 true
+JINHANA902 beforeValue(false)
+JINHANB902 NOOP
+JINHANA903 string(value)
+JINHANB903 NOOP
+JINHANA904 false
+JINHANB904 true
+JINHANA905 beforeValue(false)
+JINHANB905 NOOP
+JINHANA906 out.write("null")
+JINHANB906 NOOP
+JINHANA907 false
+JINHANB907 true
+JINHANA908 beforeValue(false)
+JINHANB908 NOOP
+JINHANA909 value
+JINHANB909 false
+JINHANA910 value
+JINHANB910 true
+JINHANA911 out.write(value ? "true" : "false")
+JINHANB911 NOOP
+JINHANA912 Double.isNaN(value) || Double.isInfinite(value)
+JINHANB912 Double.isNaN(value) != Double.isInfinite(value)
+JINHANA913 Double.isNaN(value) || Double.isInfinite(value)
+JINHANB913 Double.isNaN(value)
+JINHANA914 Double.isNaN(value) || Double.isInfinite(value)
+JINHANB914 Double.isInfinite(value)
+JINHANA915 Double.isNaN(value) || Double.isInfinite(value)
+JINHANB915 true
+JINHANA916 false
+JINHANB916 true
+JINHANA917 beforeValue(false)
+JINHANB917 NOOP
+JINHANA918 out.append(Double.toString(value))
+JINHANB918 NOOP
+JINHANA919 false
+JINHANB919 true
+JINHANA920 beforeValue(false)
+JINHANB920 NOOP
+JINHANA921 out.write(Long.toString(value))
+JINHANB921 NOOP
+JINHANA922 value == null
+JINHANB922 false
+JINHANA923 string.equals("-Infinity") || string.equals("Infinity")
+JINHANB923 string.equals("-Infinity") != string.equals("Infinity")
+JINHANA924 string.equals("-Infinity") || string.equals("Infinity")
+JINHANB924 string.equals("-Infinity")
+JINHANA925 string.equals("-Infinity") || string.equals("Infinity")
+JINHANB925 string.equals("Infinity")
+JINHANA926 string.equals("-Infinity") || string.equals("Infinity")
+JINHANB926 true
+JINHANA927 string.equals("-Infinity") || string.equals("Infinity") || string.equals("NaN")
+JINHANB927 (string.equals("-Infinity") || string.equals("Infinity")) != string.equals("NaN")
+JINHANA928 string.equals("-Infinity") || string.equals("Infinity") || string.equals("NaN")
+JINHANB928 string.equals("-Infinity") || string.equals("Infinity")
+JINHANA929 string.equals("-Infinity") || string.equals("Infinity") || string.equals("NaN")
+JINHANB929 string.equals("NaN")
+JINHANA930 string.equals("-Infinity") || string.equals("Infinity") || string.equals("NaN")
+JINHANB930 true
+JINHANA931 !lenient && (string.equals("-Infinity") || string.equals("Infinity") || string.equals("NaN"))
+JINHANB931 !lenient == (string.equals("-Infinity") || string.equals("Infinity") || string.equals("NaN"))
+JINHANA932 !lenient && (string.equals("-Infinity") || string.equals("Infinity") || string.equals("NaN"))
+JINHANB932 false
+JINHANA933 !lenient && (string.equals("-Infinity") || string.equals("Infinity") || string.equals("NaN"))
+JINHANB933 !lenient
+JINHANA934 !lenient && (string.equals("-Infinity") || string.equals("Infinity") || string.equals("NaN"))
+JINHANB934 (string.equals("-Infinity") || string.equals("Infinity") || string.equals("NaN"))
+JINHANA935 false
+JINHANB935 true
+JINHANA936 beforeValue(false)
+JINHANB936 NOOP
+JINHANA937 out.append(string)
+JINHANB937 NOOP
+JINHANA938 out.flush()
+JINHANB938 NOOP
+JINHANA939 out.close()
+JINHANB939 NOOP
+JINHANA940 peek() != JsonScope.NONEMPTY_DOCUMENT
+JINHANB940 true
+JINHANA941 out.write("\"")
+JINHANB941 NOOP
+JINHANA942 0
+JINHANB942 1
+JINHANA943 0
+JINHANB943 -1
+JINHANA944 i < length
+JINHANB944 i != length
+JINHANA945 i < length
+JINHANB945 i <= length
+JINHANA946 i < length
+JINHANB946 false
+JINHANA947 out.write('\\')
+JINHANB947 NOOP
+JINHANA948 out.write(c)
+JINHANB948 NOOP
+JINHANA949 out.write("\\t")
+JINHANB949 NOOP
+JINHANA950 out.write("\\b")
+JINHANB950 NOOP
+JINHANA951 out.write("\\n")
+JINHANB951 NOOP
+JINHANA952 out.write("\\r")
+JINHANB952 NOOP
+JINHANA953 out.write("\\f")
+JINHANB953 NOOP
+JINHANA954 htmlSafe
+JINHANB954 false
+JINHANA955 htmlSafe
+JINHANB955 true
+JINHANA956 out.write(String.format("\\u%04x", (int)c))
+JINHANB956 NOOP
+JINHANA957 out.write(c)
+JINHANB957 NOOP
+JINHANA958 31
+JINHANB958 0
+JINHANA959 31
+JINHANB959 -31
+JINHANA960 c <= 31
+JINHANB960 c < 31
+JINHANA961 c <= 31
+JINHANB961 c == 31
+JINHANA962 c <= 31
+JINHANB962 true
+JINHANA963 out.write(String.format("\\u%04x", (int)c))
+JINHANB963 NOOP
+JINHANA964 out.write(c)
+JINHANB964 NOOP
+JINHANA965 out.write("\"")
+JINHANB965 NOOP
+JINHANA966 indent == null
+JINHANB966 false
+JINHANA967 out.write("\n")
+JINHANB967 NOOP
+JINHANA968 1
+JINHANB968 0
+JINHANA969 1
+JINHANB969 -1
+JINHANA970 i < stack.size()
+JINHANB970 i != stack.size()
+JINHANA971 i < stack.size()
+JINHANB971 i <= stack.size()
+JINHANA972 i < stack.size()
+JINHANB972 false
+JINHANA973 out.write(indent)
+JINHANB973 NOOP
+JINHANA974 context == JsonScope.NONEMPTY_OBJECT
+JINHANB974 false
+JINHANA975 out.write(',')
+JINHANB975 NOOP
+JINHANA976 context != JsonScope.EMPTY_OBJECT
+JINHANB976 true
+JINHANA977 newline()
+JINHANB977 NOOP
+JINHANA978 replaceTop(JsonScope.DANGLING_NAME)
+JINHANB978 NOOP
+JINHANA979 !lenient && !root
+JINHANB979 !lenient == !root
+JINHANA980 !lenient && !root
+JINHANB980 false
+JINHANA981 !lenient && !root
+JINHANB981 !lenient
+JINHANA982 !lenient && !root
+JINHANB982 !root
+JINHANA983 replaceTop(JsonScope.NONEMPTY_DOCUMENT)
+JINHANB983 NOOP
+JINHANA984 replaceTop(JsonScope.NONEMPTY_ARRAY)
+JINHANB984 NOOP
+JINHANA985 newline()
+JINHANB985 NOOP
+JINHANA986 out.append(',')
+JINHANB986 NOOP
+JINHANA987 newline()
+JINHANB987 NOOP
+JINHANA988 out.append(separator)
+JINHANB988 NOOP
+JINHANA989 replaceTop(JsonScope.NONEMPTY_OBJECT)
+JINHANB989 NOOP
+JINHANA990 false
+JINHANB990 true
+JINHANA991 1024
+JINHANB991 0
+JINHANA992 1024
+JINHANB992 -1024
+JINHANA993 0
+JINHANB993 1
+JINHANA994 0
+JINHANB994 -1
+JINHANA995 0
+JINHANB995 1
+JINHANA996 0
+JINHANB996 -1
+JINHANA997 push(JsonScope.EMPTY_DOCUMENT)
+JINHANB997 NOOP
+JINHANA998 false
+JINHANB998 true
+JINHANA999 in == null
+JINHANB999 false
+JINHANA1000 this.lenient = lenient
+JINHANB1000 NOOP
+JINHANA1001 expect(JsonToken.BEGIN_ARRAY)
+JINHANB1001 NOOP
+JINHANA1002 expect(JsonToken.END_ARRAY)
+JINHANB1002 NOOP
+JINHANA1003 expect(JsonToken.BEGIN_OBJECT)
+JINHANB1003 NOOP
+JINHANA1004 expect(JsonToken.END_OBJECT)
+JINHANB1004 NOOP
+JINHANA1005 quickPeek()
+JINHANB1005 NOOP
+JINHANA1006 token != expected
+JINHANB1006 true
+JINHANA1007 advance()
+JINHANB1007 NOOP
+JINHANA1008 quickPeek()
+JINHANB1008 NOOP
+JINHANA1009 token != JsonToken.END_OBJECT
+JINHANB1009 true
+JINHANA1010 token != JsonToken.END_ARRAY
+JINHANB1010 true
+JINHANA1011 token != JsonToken.END_OBJECT && token != JsonToken.END_ARRAY
+JINHANB1011 token != JsonToken.END_OBJECT == (token != JsonToken.END_ARRAY)
+JINHANA1012 token != JsonToken.END_OBJECT && token != JsonToken.END_ARRAY
+JINHANB1012 false
+JINHANA1013 token != JsonToken.END_OBJECT && token != JsonToken.END_ARRAY
+JINHANB1013 token != JsonToken.END_OBJECT
+JINHANA1014 token != JsonToken.END_OBJECT && token != JsonToken.END_ARRAY
+JINHANB1014 token != JsonToken.END_ARRAY
+JINHANA1015 quickPeek()
+JINHANB1015 NOOP
+JINHANA1016 token == null
+JINHANB1016 false
+JINHANA1017 decodeLiteral()
+JINHANB1017 NOOP
+JINHANA1018 hasToken
+JINHANB1018 false
+JINHANA1019 hasToken
+JINHANB1019 true
+JINHANA1020 lenient
+JINHANB1020 false
+JINHANA1021 lenient
+JINHANB1021 true
+JINHANA1022 consumeNonExecutePrefix()
+JINHANB1022 NOOP
+JINHANA1023 replaceTop(JsonScope.NONEMPTY_DOCUMENT)
+JINHANB1023 NOOP
+JINHANA1024 firstToken != JsonToken.BEGIN_ARRAY
+JINHANB1024 true
+JINHANA1025 !lenient && firstToken != JsonToken.BEGIN_ARRAY
+JINHANB1025 !lenient == (firstToken != JsonToken.BEGIN_ARRAY)
+JINHANA1026 !lenient && firstToken != JsonToken.BEGIN_ARRAY
+JINHANB1026 false
+JINHANA1027 !lenient && firstToken != JsonToken.BEGIN_ARRAY
+JINHANB1027 !lenient
+JINHANA1028 !lenient && firstToken != JsonToken.BEGIN_ARRAY
+JINHANB1028 firstToken != JsonToken.BEGIN_ARRAY
+JINHANA1029 firstToken != JsonToken.BEGIN_OBJECT
+JINHANB1029 true
+JINHANA1030 !lenient && firstToken != JsonToken.BEGIN_ARRAY && firstToken != JsonToken.BEGIN_OBJECT
+JINHANB1030 (!lenient && firstToken != JsonToken.BEGIN_ARRAY) == (firstToken != JsonToken.BEGIN_OBJECT)
+JINHANA1031 !lenient && firstToken != JsonToken.BEGIN_ARRAY && firstToken != JsonToken.BEGIN_OBJECT
+JINHANB1031 false
+JINHANA1032 !lenient && firstToken != JsonToken.BEGIN_ARRAY && firstToken != JsonToken.BEGIN_OBJECT
+JINHANB1032 !lenient && firstToken != JsonToken.BEGIN_ARRAY
+JINHANA1033 !lenient && firstToken != JsonToken.BEGIN_ARRAY && firstToken != JsonToken.BEGIN_OBJECT
+JINHANB1033 firstToken != JsonToken.BEGIN_OBJECT
+JINHANA1034 syntaxError("Expected JSON document to start with \'[\' or \'{\'")
+JINHANB1034 NOOP
+JINHANA1035 true
+JINHANB1035 false
+JINHANA1036 false
+JINHANB1036 true
+JINHANA1037 true
+JINHANB1037 false
+JINHANA1038 false
+JINHANB1038 true
+JINHANA1039 lenient
+JINHANB1039 false
+JINHANA1040 lenient
+JINHANB1040 true
+JINHANA1041 true
+JINHANB1041 false
+JINHANA1042 hasToken = true
+JINHANB1042 NOOP
+JINHANA1043 nextNonWhitespace()
+JINHANB1043 NOOP
+JINHANA1044 pos--
+JINHANB1044 NOOP
+JINHANA1045 pos + NON_EXECUTE_PREFIX.length
+JINHANB1045 pos % NON_EXECUTE_PREFIX.length
+JINHANA1046 pos + NON_EXECUTE_PREFIX.length
+JINHANB1046 pos * NON_EXECUTE_PREFIX.length
+JINHANA1047 pos + NON_EXECUTE_PREFIX.length
+JINHANB1047 pos - NON_EXECUTE_PREFIX.length
+JINHANA1048 pos + NON_EXECUTE_PREFIX.length
+JINHANB1048 pos / NON_EXECUTE_PREFIX.length
+JINHANA1049 pos + NON_EXECUTE_PREFIX.length > limit
+JINHANB1049 pos + NON_EXECUTE_PREFIX.length != limit
+JINHANA1050 pos + NON_EXECUTE_PREFIX.length > limit
+JINHANB1050 pos + NON_EXECUTE_PREFIX.length >= limit
+JINHANA1051 pos + NON_EXECUTE_PREFIX.length > limit
+JINHANB1051 false
+JINHANA1052 pos + NON_EXECUTE_PREFIX.length > limit && !fillBuffer(NON_EXECUTE_PREFIX.length)
+JINHANB1052 pos + NON_EXECUTE_PREFIX.length > limit == !fillBuffer(NON_EXECUTE_PREFIX.length)
+JINHANA1053 pos + NON_EXECUTE_PREFIX.length > limit && !fillBuffer(NON_EXECUTE_PREFIX.length)
+JINHANB1053 false
+JINHANA1054 pos + NON_EXECUTE_PREFIX.length > limit && !fillBuffer(NON_EXECUTE_PREFIX.length)
+JINHANB1054 pos + NON_EXECUTE_PREFIX.length > limit
+JINHANA1055 pos + NON_EXECUTE_PREFIX.length > limit && !fillBuffer(NON_EXECUTE_PREFIX.length)
+JINHANB1055 !fillBuffer(NON_EXECUTE_PREFIX.length)
+JINHANA1056 0
+JINHANB1056 1
+JINHANA1057 0
+JINHANB1057 -1
+JINHANA1058 i < NON_EXECUTE_PREFIX.length
+JINHANB1058 i != NON_EXECUTE_PREFIX.length
+JINHANA1059 i < NON_EXECUTE_PREFIX.length
+JINHANB1059 i <= NON_EXECUTE_PREFIX.length
+JINHANA1060 i < NON_EXECUTE_PREFIX.length
+JINHANB1060 false
+JINHANA1061 pos + i
+JINHANB1061 pos % i
+JINHANA1062 pos + i
+JINHANB1062 pos * i
+JINHANA1063 pos + i
+JINHANB1063 pos - i
+JINHANA1064 pos + i
+JINHANB1064 pos / i
+JINHANA1065 buffer[pos + i] != NON_EXECUTE_PREFIX[i]
+JINHANB1065 buffer[pos + i] < NON_EXECUTE_PREFIX[i]
+JINHANA1066 buffer[pos + i] != NON_EXECUTE_PREFIX[i]
+JINHANB1066 buffer[pos + i] > NON_EXECUTE_PREFIX[i]
+JINHANA1067 buffer[pos + i] != NON_EXECUTE_PREFIX[i]
+JINHANB1067 true
+JINHANA1068 pos += NON_EXECUTE_PREFIX.length
+JINHANB1068 NOOP
+JINHANA1069 quickPeek()
+JINHANB1069 NOOP
+JINHANA1070 false
+JINHANB1070 true
+JINHANA1071 hasToken = false
+JINHANB1071 NOOP
+JINHANA1072 token = null
+JINHANB1072 NOOP
+JINHANA1073 value = null
+JINHANB1073 NOOP
+JINHANA1074 name = null
+JINHANB1074 NOOP
+JINHANA1075 quickPeek()
+JINHANB1075 NOOP
+JINHANA1076 token != JsonToken.NAME
+JINHANB1076 true
+JINHANA1077 advance()
+JINHANB1077 NOOP
+JINHANA1078 peek()
+JINHANB1078 NOOP
+JINHANA1079 value == null
+JINHANB1079 false
+JINHANA1080 token != JsonToken.STRING
+JINHANB1080 true
+JINHANA1081 token != JsonToken.NUMBER
+JINHANB1081 true
+JINHANA1082 token != JsonToken.STRING && token != JsonToken.NUMBER
+JINHANB1082 token != JsonToken.STRING == (token != JsonToken.NUMBER)
+JINHANA1083 token != JsonToken.STRING && token != JsonToken.NUMBER
+JINHANB1083 false
+JINHANA1084 token != JsonToken.STRING && token != JsonToken.NUMBER
+JINHANB1084 token != JsonToken.STRING
+JINHANA1085 token != JsonToken.STRING && token != JsonToken.NUMBER
+JINHANB1085 token != JsonToken.NUMBER
+JINHANA1086 value == null || (token != JsonToken.STRING && token != JsonToken.NUMBER)
+JINHANB1086 value == null != (token != JsonToken.STRING && token != JsonToken.NUMBER)
+JINHANA1087 value == null || (token != JsonToken.STRING && token != JsonToken.NUMBER)
+JINHANB1087 value == null
+JINHANA1088 value == null || (token != JsonToken.STRING && token != JsonToken.NUMBER)
+JINHANB1088 (token != JsonToken.STRING && token != JsonToken.NUMBER)
+JINHANA1089 value == null || (token != JsonToken.STRING && token != JsonToken.NUMBER)
+JINHANB1089 true
+JINHANA1090 advance()
+JINHANB1090 NOOP
+JINHANA1091 quickPeek()
+JINHANB1091 NOOP
+JINHANA1092 value == null
+JINHANB1092 false
+JINHANA1093 token == JsonToken.STRING
+JINHANB1093 false
+JINHANA1094 value == null || token == JsonToken.STRING
+JINHANB1094 value == null != (token == JsonToken.STRING)
+JINHANA1095 value == null || token == JsonToken.STRING
+JINHANB1095 value == null
+JINHANA1096 value == null || token == JsonToken.STRING
+JINHANB1096 token == JsonToken.STRING
+JINHANA1097 value == null || token == JsonToken.STRING
+JINHANB1097 true
+JINHANA1098 value.equalsIgnoreCase("true")
+JINHANB1098 false
+JINHANA1099 value.equalsIgnoreCase("true")
+JINHANB1099 true
+JINHANA1100 true
+JINHANB1100 false
+JINHANA1101 value.equalsIgnoreCase("false")
+JINHANB1101 false
+JINHANA1102 value.equalsIgnoreCase("false")
+JINHANB1102 true
+JINHANA1103 false
+JINHANB1103 true
+JINHANA1104 advance()
+JINHANB1104 NOOP
+JINHANA1105 quickPeek()
+JINHANB1105 NOOP
+JINHANA1106 value == null
+JINHANB1106 false
+JINHANA1107 token == JsonToken.STRING
+JINHANB1107 false
+JINHANA1108 value == null || token == JsonToken.STRING
+JINHANB1108 value == null != (token == JsonToken.STRING)
+JINHANA1109 value == null || token == JsonToken.STRING
+JINHANB1109 value == null
+JINHANA1110 value == null || token == JsonToken.STRING
+JINHANB1110 token == JsonToken.STRING
+JINHANA1111 value == null || token == JsonToken.STRING
+JINHANB1111 true
+JINHANA1112 value.equalsIgnoreCase("null")
+JINHANB1112 false
+JINHANA1113 value.equalsIgnoreCase("null")
+JINHANB1113 true
+JINHANA1114 advance()
+JINHANB1114 NOOP
+JINHANA1115 quickPeek()
+JINHANB1115 NOOP
+JINHANA1116 value == null
+JINHANB1116 false
+JINHANA1117 1.0
+JINHANB1117 0.0
+JINHANA1118 1.0
+JINHANB1118 -1.0
+JINHANA1119 result >= 1.0
+JINHANB1119 result == 1.0
+JINHANA1120 result >= 1.0
+JINHANB1120 result > 1.0
+JINHANA1121 result >= 1.0
+JINHANB1121 true
+JINHANA1122 result >= 1.0 && value.startsWith("0")
+JINHANB1122 result >= 1.0 == value.startsWith("0")
+JINHANA1123 result >= 1.0 && value.startsWith("0")
+JINHANB1123 false
+JINHANA1124 result >= 1.0 && value.startsWith("0")
+JINHANB1124 result >= 1.0
+JINHANA1125 result >= 1.0 && value.startsWith("0")
+JINHANB1125 value.startsWith("0")
+JINHANA1126 Double.isNaN(result) || Double.isInfinite(result)
+JINHANB1126 Double.isNaN(result) != Double.isInfinite(result)
+JINHANA1127 Double.isNaN(result) || Double.isInfinite(result)
+JINHANB1127 Double.isNaN(result)
+JINHANA1128 Double.isNaN(result) || Double.isInfinite(result)
+JINHANB1128 Double.isInfinite(result)
+JINHANA1129 Double.isNaN(result) || Double.isInfinite(result)
+JINHANB1129 true
+JINHANA1130 !lenient && (Double.isNaN(result) || Double.isInfinite(result))
+JINHANB1130 !lenient == (Double.isNaN(result) || Double.isInfinite(result))
+JINHANA1131 !lenient && (Double.isNaN(result) || Double.isInfinite(result))
+JINHANB1131 false
+JINHANA1132 !lenient && (Double.isNaN(result) || Double.isInfinite(result))
+JINHANB1132 !lenient
+JINHANA1133 !lenient && (Double.isNaN(result) || Double.isInfinite(result))
+JINHANB1133 (Double.isNaN(result) || Double.isInfinite(result))
+JINHANA1134 advance()
+JINHANB1134 NOOP
+JINHANA1135 quickPeek()
+JINHANB1135 NOOP
+JINHANA1136 value == null
+JINHANB1136 false
+JINHANA1137 (double)result != asDouble
+JINHANB1137 (double)result < asDouble
+JINHANA1138 (double)result != asDouble
+JINHANB1138 (double)result > asDouble
+JINHANA1139 (double)result != asDouble
+JINHANB1139 true
+JINHANA1140 1L
+JINHANB1140 0L
+JINHANA1141 1L
+JINHANB1141 -1L
+JINHANA1142 result >= 1L
+JINHANB1142 result == 1L
+JINHANA1143 result >= 1L
+JINHANB1143 result > 1L
+JINHANA1144 result >= 1L
+JINHANB1144 true
+JINHANA1145 result >= 1L && value.startsWith("0")
+JINHANB1145 result >= 1L == value.startsWith("0")
+JINHANA1146 result >= 1L && value.startsWith("0")
+JINHANB1146 false
+JINHANA1147 result >= 1L && value.startsWith("0")
+JINHANB1147 result >= 1L
+JINHANA1148 result >= 1L && value.startsWith("0")
+JINHANB1148 value.startsWith("0")
+JINHANA1149 advance()
+JINHANB1149 NOOP
+JINHANA1150 quickPeek()
+JINHANB1150 NOOP
+JINHANA1151 value == null
+JINHANB1151 false
+JINHANA1152 (double)result != asDouble
+JINHANB1152 (double)result < asDouble
+JINHANA1153 (double)result != asDouble
+JINHANB1153 (double)result > asDouble
+JINHANA1154 (double)result != asDouble
+JINHANB1154 true
+JINHANA1155 1L
+JINHANB1155 0L
+JINHANA1156 1L
+JINHANB1156 -1L
+JINHANA1157 result >= 1L
+JINHANB1157 result == 1L
+JINHANA1158 result >= 1L
+JINHANB1158 result > 1L
+JINHANA1159 result >= 1L
+JINHANB1159 true
+JINHANA1160 result >= 1L && value.startsWith("0")
+JINHANB1160 result >= 1L == value.startsWith("0")
+JINHANA1161 result >= 1L && value.startsWith("0")
+JINHANB1161 false
+JINHANA1162 result >= 1L && value.startsWith("0")
+JINHANB1162 result >= 1L
+JINHANA1163 result >= 1L && value.startsWith("0")
+JINHANB1163 value.startsWith("0")
+JINHANA1164 advance()
+JINHANB1164 NOOP
+JINHANA1165 false
+JINHANB1165 true
+JINHANA1166 hasToken = false
+JINHANB1166 NOOP
+JINHANA1167 value = null
+JINHANB1167 NOOP
+JINHANA1168 token = null
+JINHANB1168 NOOP
+JINHANA1169 stack.clear()
+JINHANB1169 NOOP
+JINHANA1170 stack.add(JsonScope.CLOSED)
+JINHANB1170 NOOP
+JINHANA1171 in.close()
+JINHANB1171 NOOP
+JINHANA1172 true
+JINHANB1172 false
+JINHANA1173 skipping = true
+JINHANB1173 NOOP
+JINHANA1174 0
+JINHANB1174 1
+JINHANA1175 0
+JINHANB1175 -1
+JINHANA1176 token == JsonToken.BEGIN_ARRAY
+JINHANB1176 false
+JINHANA1177 token == JsonToken.BEGIN_OBJECT
+JINHANB1177 false
+JINHANA1178 token == JsonToken.BEGIN_ARRAY || token == JsonToken.BEGIN_OBJECT
+JINHANB1178 token == JsonToken.BEGIN_ARRAY != (token == JsonToken.BEGIN_OBJECT)
+JINHANA1179 token == JsonToken.BEGIN_ARRAY || token == JsonToken.BEGIN_OBJECT
+JINHANB1179 token == JsonToken.BEGIN_ARRAY
+JINHANA1180 token == JsonToken.BEGIN_ARRAY || token == JsonToken.BEGIN_OBJECT
+JINHANB1180 token == JsonToken.BEGIN_OBJECT
+JINHANA1181 token == JsonToken.BEGIN_ARRAY || token == JsonToken.BEGIN_OBJECT
+JINHANB1181 true
+JINHANA1182 count++
+JINHANB1182 NOOP
+JINHANA1183 token == JsonToken.END_ARRAY
+JINHANB1183 false
+JINHANA1184 token == JsonToken.END_OBJECT
+JINHANB1184 false
+JINHANA1185 token == JsonToken.END_ARRAY || token == JsonToken.END_OBJECT
+JINHANB1185 token == JsonToken.END_ARRAY != (token == JsonToken.END_OBJECT)
+JINHANA1186 token == JsonToken.END_ARRAY || token == JsonToken.END_OBJECT
+JINHANB1186 token == JsonToken.END_ARRAY
+JINHANA1187 token == JsonToken.END_ARRAY || token == JsonToken.END_OBJECT
+JINHANB1187 token == JsonToken.END_OBJECT
+JINHANA1188 token == JsonToken.END_ARRAY || token == JsonToken.END_OBJECT
+JINHANB1188 true
+JINHANA1189 count--
+JINHANB1189 NOOP
+JINHANA1190 0
+JINHANB1190 1
+JINHANA1191 0
+JINHANB1191 -1
+JINHANA1192 count != 0
+JINHANB1192 count < 0
+JINHANA1193 count != 0
+JINHANB1193 count > 0
+JINHANA1194 count != 0
+JINHANB1194 true
+JINHANA1195 false
+JINHANB1195 true
+JINHANA1196 skipping = false
+JINHANB1196 NOOP
+JINHANA1197 1
+JINHANB1197 0
+JINHANA1198 1
+JINHANB1198 -1
+JINHANA1199 stack.size() - 1
+JINHANB1199 stack.size() % 1
+JINHANA1200 stack.size() - 1
+JINHANB1200 stack.size() * 1
+JINHANA1201 stack.size() - 1
+JINHANB1201 stack.size() + 1
+JINHANA1202 stack.size() - 1
+JINHANB1202 stack.size() / 1
+JINHANA1203 1
+JINHANB1203 0
+JINHANA1204 1
+JINHANB1204 -1
+JINHANA1205 stack.size() - 1
+JINHANB1205 stack.size() % 1
+JINHANA1206 stack.size() - 1
+JINHANB1206 stack.size() * 1
+JINHANA1207 stack.size() - 1
+JINHANB1207 stack.size() + 1
+JINHANA1208 stack.size() - 1
+JINHANB1208 stack.size() / 1
+JINHANA1209 stack.add(newTop)
+JINHANB1209 NOOP
+JINHANA1210 1
+JINHANB1210 0
+JINHANA1211 1
+JINHANB1211 -1
+JINHANA1212 stack.size() - 1
+JINHANB1212 stack.size() % 1
+JINHANA1213 stack.size() - 1
+JINHANB1213 stack.size() * 1
+JINHANA1214 stack.size() - 1
+JINHANB1214 stack.size() + 1
+JINHANA1215 stack.size() - 1
+JINHANB1215 stack.size() / 1
+JINHANA1216 stack.set(stack.size() - 1, newTop)
+JINHANB1216 NOOP
+JINHANA1217 firstElement
+JINHANB1217 false
+JINHANA1218 firstElement
+JINHANB1218 true
+JINHANA1219 replaceTop(JsonScope.NONEMPTY_ARRAY)
+JINHANB1219 NOOP
+JINHANA1220 pop()
+JINHANB1220 NOOP
+JINHANA1221 true
+JINHANB1221 false
+JINHANA1222 hasToken = true
+JINHANB1222 NOOP
+JINHANA1223 checkLenient()
+JINHANB1223 NOOP
+JINHANA1224 firstElement
+JINHANB1224 false
+JINHANA1225 firstElement
+JINHANB1225 true
+JINHANA1226 pop()
+JINHANB1226 NOOP
+JINHANA1227 true
+JINHANB1227 false
+JINHANA1228 hasToken = true
+JINHANB1228 NOOP
+JINHANA1229 checkLenient()
+JINHANB1229 NOOP
+JINHANA1230 pos--
+JINHANB1230 NOOP
+JINHANA1231 true
+JINHANB1231 false
+JINHANA1232 hasToken = true
+JINHANB1232 NOOP
+JINHANA1233 value = "null"
+JINHANB1233 NOOP
+JINHANA1234 pos--
+JINHANB1234 NOOP
+JINHANA1235 firstElement
+JINHANB1235 false
+JINHANA1236 firstElement
+JINHANB1236 true
+JINHANA1237 pop()
+JINHANB1237 NOOP
+JINHANA1238 true
+JINHANB1238 false
+JINHANA1239 hasToken = true
+JINHANB1239 NOOP
+JINHANA1240 pos--
+JINHANB1240 NOOP
+JINHANA1241 pop()
+JINHANB1241 NOOP
+JINHANA1242 true
+JINHANB1242 false
+JINHANA1243 hasToken = true
+JINHANB1243 NOOP
+JINHANA1244 checkLenient()
+JINHANB1244 NOOP
+JINHANA1245 name = nextString((char)quote)
+JINHANB1245 NOOP
+JINHANA1246 checkLenient()
+JINHANB1246 NOOP
+JINHANA1247 pos--
+JINHANB1247 NOOP
+JINHANA1248 name = nextLiteral()
+JINHANB1248 NOOP
+JINHANA1249 0
+JINHANB1249 1
+JINHANA1250 0
+JINHANB1250 -1
+JINHANA1251 name.length() == 0
+JINHANB1251 name.length() <= 0
+JINHANA1252 name.length() == 0
+JINHANB1252 name.length() >= 0
+JINHANA1253 name.length() == 0
+JINHANB1253 false
+JINHANA1254 replaceTop(JsonScope.DANGLING_NAME)
+JINHANB1254 NOOP
+JINHANA1255 true
+JINHANB1255 false
+JINHANA1256 hasToken = true
+JINHANB1256 NOOP
+JINHANA1257 checkLenient()
+JINHANB1257 NOOP
+JINHANA1258 pos < limit
+JINHANB1258 pos != limit
+JINHANA1259 pos < limit
+JINHANB1259 pos <= limit
+JINHANA1260 pos < limit
+JINHANB1260 false
+JINHANA1261 1
+JINHANB1261 0
+JINHANA1262 1
+JINHANB1262 -1
+JINHANA1263 pos < limit || fillBuffer(1)
+JINHANB1263 pos < limit != fillBuffer(1)
+JINHANA1264 pos < limit || fillBuffer(1)
+JINHANB1264 pos < limit
+JINHANA1265 pos < limit || fillBuffer(1)
+JINHANB1265 fillBuffer(1)
+JINHANA1266 pos < limit || fillBuffer(1)
+JINHANB1266 true
+JINHANA1267 buffer[pos] == '>'
+JINHANB1267 buffer[pos] <= '>'
+JINHANA1268 buffer[pos] == '>'
+JINHANB1268 buffer[pos] >= '>'
+JINHANA1269 buffer[pos] == '>'
+JINHANB1269 false
+JINHANA1270 (pos < limit || fillBuffer(1)) && buffer[pos] == '>'
+JINHANB1270 (pos < limit || fillBuffer(1)) == (buffer[pos] == '>')
+JINHANA1271 (pos < limit || fillBuffer(1)) && buffer[pos] == '>'
+JINHANB1271 false
+JINHANA1272 (pos < limit || fillBuffer(1)) && buffer[pos] == '>'
+JINHANB1272 (pos < limit || fillBuffer(1))
+JINHANA1273 (pos < limit || fillBuffer(1)) && buffer[pos] == '>'
+JINHANB1273 buffer[pos] == '>'
+JINHANA1274 pos++
+JINHANB1274 NOOP
+JINHANA1275 replaceTop(JsonScope.NONEMPTY_OBJECT)
+JINHANB1275 NOOP
+JINHANA1276 push(JsonScope.EMPTY_OBJECT)
+JINHANB1276 NOOP
+JINHANA1277 true
+JINHANB1277 false
+JINHANA1278 hasToken = true
+JINHANB1278 NOOP
+JINHANA1279 push(JsonScope.EMPTY_ARRAY)
+JINHANB1279 NOOP
+JINHANA1280 true
+JINHANB1280 false
+JINHANA1281 hasToken = true
+JINHANB1281 NOOP
+JINHANA1282 checkLenient()
+JINHANB1282 NOOP
+JINHANA1283 value = nextString((char)c)
+JINHANB1283 NOOP
+JINHANA1284 true
+JINHANB1284 false
+JINHANA1285 hasToken = true
+JINHANB1285 NOOP
+JINHANA1286 pos--
+JINHANB1286 NOOP
+JINHANA1287 limit != pos
+JINHANB1287 limit < pos
+JINHANA1288 limit != pos
+JINHANB1288 limit > pos
+JINHANA1289 limit != pos
+JINHANB1289 true
+JINHANA1290 limit -= pos
+JINHANB1290 NOOP
+JINHANA1291 0
+JINHANB1291 1
+JINHANA1292 0
+JINHANB1292 -1
+JINHANA1293 System.arraycopy(buffer, pos, buffer, 0, limit)
+JINHANB1293 NOOP
+JINHANA1294 0
+JINHANB1294 1
+JINHANA1295 0
+JINHANB1295 -1
+JINHANA1296 limit = 0
+JINHANB1296 NOOP
+JINHANA1297 0
+JINHANB1297 1
+JINHANA1298 0
+JINHANB1298 -1
+JINHANA1299 pos = 0
+JINHANB1299 NOOP
+JINHANA1300 buffer.length - limit
+JINHANB1300 buffer.length % limit
+JINHANA1301 buffer.length - limit
+JINHANB1301 buffer.length * limit
+JINHANA1302 buffer.length - limit
+JINHANB1302 buffer.length + limit
+JINHANA1303 buffer.length - limit
+JINHANB1303 buffer.length / limit
+JINHANA1304 -1
+JINHANB1304 0
+JINHANA1305 -1
+JINHANB1305 1
+JINHANA1306 (total = in.read(buffer, limit, buffer.length - limit)) != -1
+JINHANB1306 (total = in.read(buffer, limit, buffer.length - limit)) < -1
+JINHANA1307 (total = in.read(buffer, limit, buffer.length - limit)) != -1
+JINHANB1307 (total = in.read(buffer, limit, buffer.length - limit)) > -1
+JINHANA1308 limit += total
+JINHANB1308 NOOP
+JINHANA1309 limit >= minimum
+JINHANB1309 limit == minimum
+JINHANA1310 limit >= minimum
+JINHANB1310 limit > minimum
+JINHANA1311 limit >= minimum
+JINHANB1311 true
+JINHANA1312 true
+JINHANB1312 false
+JINHANA1313 false
+JINHANB1313 true
+JINHANA1314 pos < limit
+JINHANB1314 pos != limit
+JINHANA1315 pos < limit
+JINHANB1315 pos <= limit
+JINHANA1316 pos < limit
+JINHANB1316 false
+JINHANA1317 1
+JINHANB1317 0
+JINHANA1318 1
+JINHANB1318 -1
+JINHANA1319 pos < limit || fillBuffer(1)
+JINHANB1319 pos < limit != fillBuffer(1)
+JINHANA1320 pos < limit || fillBuffer(1)
+JINHANB1320 pos < limit
+JINHANA1321 pos < limit || fillBuffer(1)
+JINHANB1321 fillBuffer(1)
+JINHANA1322 pos < limit || fillBuffer(1)
+JINHANB1322 true
+JINHANA1323 pos == limit
+JINHANB1323 pos <= limit
+JINHANA1324 pos == limit
+JINHANB1324 pos >= limit
+JINHANA1325 pos == limit
+JINHANB1325 false
+JINHANA1326 1
+JINHANB1326 0
+JINHANA1327 1
+JINHANB1327 -1
+JINHANA1328 pos == limit && !fillBuffer(1)
+JINHANB1328 pos == limit == !fillBuffer(1)
+JINHANA1329 pos == limit && !fillBuffer(1)
+JINHANB1329 false
+JINHANA1330 pos == limit && !fillBuffer(1)
+JINHANB1330 pos == limit
+JINHANA1331 pos == limit && !fillBuffer(1)
+JINHANB1331 !fillBuffer(1)
+JINHANA1332 checkLenient()
+JINHANB1332 NOOP
+JINHANA1333 pos++
+JINHANB1333 NOOP
+JINHANA1334 skipTo("*/")
+JINHANB1334 false
+JINHANA1335 skipTo("*/")
+JINHANB1335 true
+JINHANA1336 2
+JINHANB1336 0
+JINHANA1337 2
+JINHANB1337 -2
+JINHANA1338 pos += 2
+JINHANB1338 NOOP
+JINHANA1339 pos++
+JINHANB1339 NOOP
+JINHANA1340 skipToEndOfLine()
+JINHANB1340 NOOP
+JINHANA1341 checkLenient()
+JINHANB1341 NOOP
+JINHANA1342 skipToEndOfLine()
+JINHANB1342 NOOP
+JINHANA1343 lenient
+JINHANB1343 false
+JINHANA1344 lenient
+JINHANB1344 true
+JINHANA1345 pos < limit
+JINHANB1345 pos != limit
+JINHANA1346 pos < limit
+JINHANB1346 pos <= limit
+JINHANA1347 pos < limit
+JINHANB1347 false
+JINHANA1348 1
+JINHANB1348 0
+JINHANA1349 1
+JINHANB1349 -1
+JINHANA1350 pos < limit || fillBuffer(1)
+JINHANB1350 pos < limit != fillBuffer(1)
+JINHANA1351 pos < limit || fillBuffer(1)
+JINHANB1351 pos < limit
+JINHANA1352 pos < limit || fillBuffer(1)
+JINHANB1352 fillBuffer(1)
+JINHANA1353 pos < limit || fillBuffer(1)
+JINHANB1353 true
+JINHANA1354 c == '\r'
+JINHANB1354 c <= '\r'
+JINHANA1355 c == '\r'
+JINHANB1355 c >= '\r'
+JINHANA1356 c == '\r'
+JINHANB1356 false
+JINHANA1357 c == '\n'
+JINHANB1357 c <= '\n'
+JINHANA1358 c == '\n'
+JINHANB1358 c >= '\n'
+JINHANA1359 c == '\n'
+JINHANB1359 false
+JINHANA1360 c == '\r' || c == '\n'
+JINHANB1360 c == '\r' != (c == '\n')
+JINHANA1361 c == '\r' || c == '\n'
+JINHANB1361 c == '\r'
+JINHANA1362 c == '\r' || c == '\n'
+JINHANB1362 c == '\n'
+JINHANA1363 c == '\r' || c == '\n'
+JINHANB1363 true
+JINHANA1364 pos + toFind.length()
+JINHANB1364 pos % toFind.length()
+JINHANA1365 pos + toFind.length()
+JINHANB1365 pos * toFind.length()
+JINHANA1366 pos + toFind.length()
+JINHANB1366 pos - toFind.length()
+JINHANA1367 pos + toFind.length()
+JINHANB1367 pos / toFind.length()
+JINHANA1368 pos + toFind.length() < limit
+JINHANB1368 pos + toFind.length() != limit
+JINHANA1369 pos + toFind.length() < limit
+JINHANB1369 pos + toFind.length() <= limit
+JINHANA1370 pos + toFind.length() < limit
+JINHANB1370 false
+JINHANA1371 pos + toFind.length() < limit || fillBuffer(toFind.length())
+JINHANB1371 pos + toFind.length() < limit != fillBuffer(toFind.length())
+JINHANA1372 pos + toFind.length() < limit || fillBuffer(toFind.length())
+JINHANB1372 pos + toFind.length() < limit
+JINHANA1373 pos + toFind.length() < limit || fillBuffer(toFind.length())
+JINHANB1373 fillBuffer(toFind.length())
+JINHANA1374 pos + toFind.length() < limit || fillBuffer(toFind.length())
+JINHANB1374 true
+JINHANA1375 0
+JINHANB1375 1
+JINHANA1376 0
+JINHANB1376 -1
+JINHANA1377 c < toFind.length()
+JINHANB1377 c != toFind.length()
+JINHANA1378 c < toFind.length()
+JINHANB1378 c <= toFind.length()
+JINHANA1379 c < toFind.length()
+JINHANB1379 false
+JINHANA1380 pos + c
+JINHANB1380 pos % c
+JINHANA1381 pos + c
+JINHANB1381 pos * c
+JINHANA1382 pos + c
+JINHANB1382 pos - c
+JINHANA1383 pos + c
+JINHANB1383 pos / c
+JINHANA1384 buffer[pos + c] != toFind.charAt(c)
+JINHANB1384 buffer[pos + c] < toFind.charAt(c)
+JINHANA1385 buffer[pos + c] != toFind.charAt(c)
+JINHANB1385 buffer[pos + c] > toFind.charAt(c)
+JINHANA1386 buffer[pos + c] != toFind.charAt(c)
+JINHANB1386 true
+JINHANA1387 true
+JINHANB1387 false
+JINHANA1388 false
+JINHANB1388 true
+JINHANA1389 pos < limit
+JINHANB1389 pos != limit
+JINHANA1390 pos < limit
+JINHANB1390 pos <= limit
+JINHANA1391 pos < limit
+JINHANB1391 false
+JINHANA1392 c == quote
+JINHANB1392 c <= quote
+JINHANA1393 c == quote
+JINHANB1393 c >= quote
+JINHANA1394 c == quote
+JINHANB1394 false
+JINHANA1395 skipping
+JINHANB1395 false
+JINHANA1396 skipping
+JINHANB1396 true
+JINHANA1397 builder == null
+JINHANB1397 false
+JINHANA1398 pos - start
+JINHANB1398 pos % start
+JINHANA1399 pos - start
+JINHANB1399 pos * start
+JINHANA1400 pos - start
+JINHANB1400 pos + start
+JINHANA1401 pos - start
+JINHANB1401 pos / start
+JINHANA1402 1
+JINHANB1402 0
+JINHANA1403 1
+JINHANB1403 -1
+JINHANA1404 pos - start - 1
+JINHANB1404 (pos - start) % 1
+JINHANA1405 pos - start - 1
+JINHANB1405 (pos - start) * 1
+JINHANA1406 pos - start - 1
+JINHANB1406 pos - start + 1
+JINHANA1407 pos - start - 1
+JINHANB1407 (pos - start) / 1
+JINHANA1408 pos - start
+JINHANB1408 pos % start
+JINHANA1409 pos - start
+JINHANB1409 pos * start
+JINHANA1410 pos - start
+JINHANB1410 pos + start
+JINHANA1411 pos - start
+JINHANB1411 pos / start
+JINHANA1412 1
+JINHANB1412 0
+JINHANA1413 1
+JINHANB1413 -1
+JINHANA1414 pos - start - 1
+JINHANB1414 (pos - start) % 1
+JINHANA1415 pos - start - 1
+JINHANB1415 (pos - start) * 1
+JINHANA1416 pos - start - 1
+JINHANB1416 pos - start + 1
+JINHANA1417 pos - start - 1
+JINHANB1417 (pos - start) / 1
+JINHANA1418 builder.append(buffer, start, pos - start - 1)
+JINHANB1418 NOOP
+JINHANA1419 c == '\\'
+JINHANB1419 c <= '\\'
+JINHANA1420 c == '\\'
+JINHANB1420 c >= '\\'
+JINHANA1421 c == '\\'
+JINHANB1421 false
+JINHANA1422 builder == null
+JINHANB1422 false
+JINHANA1423 builder = new StringBuilder()
+JINHANB1423 NOOP
+JINHANA1424 pos - start
+JINHANB1424 pos % start
+JINHANA1425 pos - start
+JINHANB1425 pos * start
+JINHANA1426 pos - start
+JINHANB1426 pos + start
+JINHANA1427 pos - start
+JINHANB1427 pos / start
+JINHANA1428 1
+JINHANB1428 0
+JINHANA1429 1
+JINHANB1429 -1
+JINHANA1430 pos - start - 1
+JINHANB1430 (pos - start) % 1
+JINHANA1431 pos - start - 1
+JINHANB1431 (pos - start) * 1
+JINHANA1432 pos - start - 1
+JINHANB1432 pos - start + 1
+JINHANA1433 pos - start - 1
+JINHANB1433 (pos - start) / 1
+JINHANA1434 builder.append(buffer, start, pos - start - 1)
+JINHANB1434 NOOP
+JINHANA1435 builder.append(readEscapeCharacter())
+JINHANB1435 NOOP
+JINHANA1436 start = pos
+JINHANB1436 NOOP
+JINHANA1437 builder == null
+JINHANB1437 false
+JINHANA1438 builder = new StringBuilder()
+JINHANB1438 NOOP
+JINHANA1439 pos - start
+JINHANB1439 pos % start
+JINHANA1440 pos - start
+JINHANB1440 pos * start
+JINHANA1441 pos - start
+JINHANB1441 pos + start
+JINHANA1442 pos - start
+JINHANB1442 pos / start
+JINHANA1443 builder.append(buffer, start, pos - start)
+JINHANB1443 NOOP
+JINHANA1444 1
+JINHANB1444 0
+JINHANA1445 1
+JINHANB1445 -1
+JINHANA1446 pos < limit
+JINHANB1446 pos != limit
+JINHANA1447 pos < limit
+JINHANB1447 pos <= limit
+JINHANA1448 pos < limit
+JINHANB1448 false
+JINHANA1449 checkLenient()
+JINHANB1449 NOOP
+JINHANA1450 pos--
+JINHANB1450 NOOP
+JINHANA1451 skipping
+JINHANB1451 false
+JINHANA1452 skipping
+JINHANB1452 true
+JINHANA1453 builder == null
+JINHANB1453 false
+JINHANA1454 pos - start
+JINHANB1454 pos % start
+JINHANA1455 pos - start
+JINHANB1455 pos * start
+JINHANA1456 pos - start
+JINHANB1456 pos + start
+JINHANA1457 pos - start
+JINHANB1457 pos / start
+JINHANA1458 pos - start
+JINHANB1458 pos % start
+JINHANA1459 pos - start
+JINHANB1459 pos * start
+JINHANA1460 pos - start
+JINHANB1460 pos + start
+JINHANA1461 pos - start
+JINHANB1461 pos / start
+JINHANA1462 builder.append(buffer, start, pos - start)
+JINHANB1462 NOOP
+JINHANA1463 builder == null
+JINHANB1463 false
+JINHANA1464 builder = new StringBuilder()
+JINHANB1464 NOOP
+JINHANA1465 pos - start
+JINHANB1465 pos % start
+JINHANA1466 pos - start
+JINHANB1466 pos * start
+JINHANA1467 pos - start
+JINHANB1467 pos + start
+JINHANA1468 pos - start
+JINHANB1468 pos / start
+JINHANA1469 builder.append(buffer, start, pos - start)
+JINHANB1469 NOOP
+JINHANA1470 1
+JINHANB1470 0
+JINHANA1471 1
+JINHANB1471 -1
+JINHANA1472 pos == limit
+JINHANB1472 pos <= limit
+JINHANA1473 pos == limit
+JINHANB1473 pos >= limit
+JINHANA1474 pos == limit
+JINHANB1474 false
+JINHANA1475 1
+JINHANB1475 0
+JINHANA1476 1
+JINHANB1476 -1
+JINHANA1477 pos == limit && !fillBuffer(1)
+JINHANB1477 pos == limit == !fillBuffer(1)
+JINHANA1478 pos == limit && !fillBuffer(1)
+JINHANB1478 false
+JINHANA1479 pos == limit && !fillBuffer(1)
+JINHANB1479 pos == limit
+JINHANA1480 pos == limit && !fillBuffer(1)
+JINHANB1480 !fillBuffer(1)
+JINHANA1481 4
+JINHANB1481 0
+JINHANA1482 4
+JINHANB1482 -4
+JINHANA1483 pos + 4
+JINHANB1483 pos % 4
+JINHANA1484 pos + 4
+JINHANB1484 pos * 4
+JINHANA1485 pos + 4
+JINHANB1485 pos - 4
+JINHANA1486 pos + 4
+JINHANB1486 pos / 4
+JINHANA1487 pos + 4 > limit
+JINHANB1487 pos + 4 != limit
+JINHANA1488 pos + 4 > limit
+JINHANB1488 pos + 4 >= limit
+JINHANA1489 pos + 4 > limit
+JINHANB1489 false
+JINHANA1490 4
+JINHANB1490 0
+JINHANA1491 4
+JINHANB1491 -4
+JINHANA1492 pos + 4 > limit && !fillBuffer(4)
+JINHANB1492 pos + 4 > limit == !fillBuffer(4)
+JINHANA1493 pos + 4 > limit && !fillBuffer(4)
+JINHANB1493 false
+JINHANA1494 pos + 4 > limit && !fillBuffer(4)
+JINHANB1494 pos + 4 > limit
+JINHANA1495 pos + 4 > limit && !fillBuffer(4)
+JINHANB1495 !fillBuffer(4)
+JINHANA1496 4
+JINHANB1496 0
+JINHANA1497 4
+JINHANB1497 -4
+JINHANA1498 4
+JINHANB1498 0
+JINHANA1499 4
+JINHANB1499 -4
+JINHANA1500 pos += 4
+JINHANB1500 NOOP
+JINHANA1501 16
+JINHANB1501 0
+JINHANA1502 16
+JINHANB1502 -16
+JINHANA1503 0
+JINHANB1503 1
+JINHANA1504 0
+JINHANB1504 -1
+JINHANA1505 literal.length() == 0
+JINHANB1505 literal.length() <= 0
+JINHANA1506 literal.length() == 0
+JINHANB1506 literal.length() >= 0
+JINHANA1507 literal.length() == 0
+JINHANB1507 false
+JINHANA1508 value = literal
+JINHANB1508 NOOP
+JINHANA1509 true
+JINHANB1509 false
+JINHANA1510 hasToken = true
+JINHANB1510 NOOP
+JINHANA1511 value.equalsIgnoreCase("null")
+JINHANB1511 false
+JINHANA1512 value.equalsIgnoreCase("null")
+JINHANB1512 true
+JINHANA1513 token = JsonToken.NULL
+JINHANB1513 NOOP
+JINHANA1514 value.equalsIgnoreCase("true") || value.equalsIgnoreCase("false")
+JINHANB1514 value.equalsIgnoreCase("true") != value.equalsIgnoreCase("false")
+JINHANA1515 value.equalsIgnoreCase("true") || value.equalsIgnoreCase("false")
+JINHANB1515 value.equalsIgnoreCase("true")
+JINHANA1516 value.equalsIgnoreCase("true") || value.equalsIgnoreCase("false")
+JINHANB1516 value.equalsIgnoreCase("false")
+JINHANA1517 value.equalsIgnoreCase("true") || value.equalsIgnoreCase("false")
+JINHANB1517 true
+JINHANA1518 token = JsonToken.BOOLEAN
+JINHANB1518 NOOP
+JINHANA1519 Double.parseDouble(value)
+JINHANB1519 NOOP
+JINHANA1520 token = JsonToken.NUMBER
+JINHANB1520 NOOP
+JINHANA1521 checkLenient()
+JINHANB1521 NOOP
+JINHANA1522 token = JsonToken.STRING
+JINHANB1522 NOOP
+JINHANA1523 20
+JINHANB1523 0
+JINHANA1524 20
+JINHANB1524 -20
+JINHANA1525 pos - beforePos
+JINHANB1525 pos % beforePos
+JINHANA1526 pos - beforePos
+JINHANB1526 pos * beforePos
+JINHANA1527 pos - beforePos
+JINHANB1527 pos + beforePos
+JINHANA1528 pos - beforePos
+JINHANB1528 pos / beforePos
+JINHANA1529 snippet.append(buffer, pos - beforePos, beforePos)
+JINHANB1529 NOOP
+JINHANA1530 limit - pos
+JINHANB1530 limit % pos
+JINHANA1531 limit - pos
+JINHANB1531 limit * pos
+JINHANA1532 limit - pos
+JINHANB1532 limit + pos
+JINHANA1533 limit - pos
+JINHANB1533 limit / pos
+JINHANA1534 20
+JINHANB1534 0
+JINHANA1535 20
+JINHANB1535 -20
+JINHANA1536 snippet.append(buffer, pos, afterPos)
+JINHANB1536 NOOP
+JINHANA1537 this.obj = obj
+JINHANB1537 NOOP
+JINHANA1538 this.obj = obj
+JINHANB1538 NOOP
+JINHANA1539 obj != null
+JINHANB1539 true
+JINHANA1540 !preserveType && obj != null
+JINHANB1540 !preserveType == (obj != null)
+JINHANA1541 !preserveType && obj != null
+JINHANB1541 false
+JINHANA1542 !preserveType && obj != null
+JINHANB1542 !preserveType
+JINHANA1543 !preserveType && obj != null
+JINHANB1543 obj != null
+JINHANA1544 handler = handlers.getHandlerFor(moreSpecificType.type)
+JINHANB1544 NOOP
+JINHANA1545 handler != null
+JINHANB1545 true
+JINHANA1546 handler = handlers.getHandlerFor(type)
+JINHANB1546 NOOP
+JINHANA1547 handler == null
+JINHANB1547 false
+JINHANA1548 obj == null
+JINHANB1548 false
+JINHANA1549 preserveType || obj == null
+JINHANB1549 preserveType != (obj == null)
+JINHANA1550 preserveType || obj == null
+JINHANB1550 preserveType
+JINHANA1551 preserveType || obj == null
+JINHANB1551 obj == null
+JINHANA1552 preserveType || obj == null
+JINHANB1552 true
+JINHANA1553 actualType == type
+JINHANB1553 false
+JINHANA1554 typeAsClass.isAssignableFrom(actualClass)
+JINHANB1554 false
+JINHANA1555 typeAsClass.isAssignableFrom(actualClass)
+JINHANB1555 true
+JINHANA1556 type = actualClass
+JINHANB1556 NOOP
+JINHANA1557 type == Object.class
+JINHANB1557 false
+JINHANA1558 type = actualClass
+JINHANB1558 NOOP
+JINHANA1559 obj == null
+JINHANB1559 false
+JINHANA1560 31
+JINHANB1560 0
+JINHANA1561 31
+JINHANB1561 -31
+JINHANA1562 this == obj
+JINHANB1562 false
+JINHANA1563 true
+JINHANB1563 false
+JINHANA1564 obj == null
+JINHANB1564 false
+JINHANA1565 false
+JINHANB1565 true
+JINHANA1566 getClass() != obj.getClass()
+JINHANB1566 true
+JINHANA1567 false
+JINHANB1567 true
+JINHANA1568 this.obj == null
+JINHANB1568 false
+JINHANA1569 other.obj != null
+JINHANB1569 true
+JINHANA1570 false
+JINHANB1570 true
+JINHANA1571 this.obj != other.obj
+JINHANB1571 true
+JINHANA1572 false
+JINHANB1572 true
+JINHANA1573 type == null
+JINHANB1573 false
+JINHANA1574 other.type != null
+JINHANB1574 true
+JINHANA1575 false
+JINHANB1575 true
+JINHANA1576 type.equals(other.type)
+JINHANB1576 false
+JINHANA1577 type.equals(other.type)
+JINHANB1577 true
+JINHANA1578 false
+JINHANB1578 true
+JINHANA1579 preserveType == other.preserveType
+JINHANB1579 false
+JINHANA1580 preserveType == other.preserveType
+JINHANB1580 preserveType
+JINHANA1581 preserveType == other.preserveType
+JINHANB1581 other.preserveType
+JINHANA1582 Preconditions.checkNotNull(exclusionStrategy)
+JINHANB1582 NOOP
+JINHANA1583 exclusionStrategy.shouldSkipClass(objTypeInfo.getRawClass())
+JINHANB1583 false
+JINHANA1584 exclusionStrategy.shouldSkipClass(objTypeInfo.getRawClass())
+JINHANB1584 true
+JINHANA1585 visitedWithCustomHandler
+JINHANB1585 false
+JINHANA1586 visitedWithCustomHandler
+JINHANB1586 true
+JINHANA1587 obj == null
+JINHANB1587 false
+JINHANA1588 objectToVisit == null
+JINHANB1588 false
+JINHANA1589 objTypePair.setObject(objectToVisit)
+JINHANB1589 NOOP
+JINHANA1590 visitor.start(objTypePair)
+JINHANB1590 NOOP
+JINHANA1591 objTypeInfo.isArray()
+JINHANB1591 false
+JINHANA1592 objTypeInfo.isArray()
+JINHANB1592 true
+JINHANA1593 visitor.visitArray(objectToVisit, objTypePair.type)
+JINHANB1593 NOOP
+JINHANA1594 objTypeInfo.getActualType() == Object.class
+JINHANB1594 false
+JINHANA1595 objTypeInfo.getActualType() == Object.class && isPrimitiveOrString(objectToVisit)
+JINHANB1595 objTypeInfo.getActualType() == Object.class == isPrimitiveOrString(objectToVisit)
+JINHANA1596 objTypeInfo.getActualType() == Object.class && isPrimitiveOrString(objectToVisit)
+JINHANB1596 false
+JINHANA1597 objTypeInfo.getActualType() == Object.class && isPrimitiveOrString(objectToVisit)
+JINHANB1597 objTypeInfo.getActualType() == Object.class
+JINHANA1598 objTypeInfo.getActualType() == Object.class && isPrimitiveOrString(objectToVisit)
+JINHANB1598 isPrimitiveOrString(objectToVisit)
+JINHANA1599 visitor.visitPrimitive(objectToVisit)
+JINHANB1599 NOOP
+JINHANA1600 objectToVisit = visitor.getTarget()
+JINHANB1600 NOOP
+JINHANA1601 visitor.startVisitingObject(objectToVisit)
+JINHANB1601 NOOP
+JINHANA1602 curr != null
+JINHANB1602 true
+JINHANA1603 curr != null && !curr.equals(Object.class)
+JINHANB1603 curr != null == !curr.equals(Object.class)
+JINHANA1604 curr != null && !curr.equals(Object.class)
+JINHANB1604 false
+JINHANA1605 curr != null && !curr.equals(Object.class)
+JINHANB1605 curr != null
+JINHANA1606 curr != null && !curr.equals(Object.class)
+JINHANB1606 !curr.equals(Object.class)
+JINHANA1607 curr.isSynthetic()
+JINHANB1607 false
+JINHANA1608 curr.isSynthetic()
+JINHANB1608 true
+JINHANA1609 navigateClassFields(objectToVisit, curr, visitor)
+JINHANB1609 NOOP
+JINHANA1610 visitor.end(objTypePair)
+JINHANB1610 NOOP
+JINHANA1611 realClazz == Object.class
+JINHANB1611 false
+JINHANA1612 realClazz == String.class
+JINHANB1612 false
+JINHANA1613 realClazz == Object.class || realClazz == String.class
+JINHANB1613 realClazz == Object.class != (realClazz == String.class)
+JINHANA1614 realClazz == Object.class || realClazz == String.class
+JINHANB1614 realClazz == Object.class
+JINHANA1615 realClazz == Object.class || realClazz == String.class
+JINHANB1615 realClazz == String.class
+JINHANA1616 realClazz == Object.class || realClazz == String.class
+JINHANB1616 true
+JINHANA1617 realClazz == Object.class || realClazz == String.class || Primitives.unwrap(realClazz).isPrimitive()
+JINHANB1617 (realClazz == Object.class || realClazz == String.class) != Primitives.unwrap(realClazz).isPrimitive()
+JINHANA1618 realClazz == Object.class || realClazz == String.class || Primitives.unwrap(realClazz).isPrimitive()
+JINHANB1618 realClazz == Object.class || realClazz == String.class
+JINHANA1619 realClazz == Object.class || realClazz == String.class || Primitives.unwrap(realClazz).isPrimitive()
+JINHANB1619 Primitives.unwrap(realClazz).isPrimitive()
+JINHANA1620 realClazz == Object.class || realClazz == String.class || Primitives.unwrap(realClazz).isPrimitive()
+JINHANB1620 true
+JINHANA1621 true
+JINHANB1621 false
+JINHANA1622 AccessibleObject.setAccessible(fields, true)
+JINHANB1622 NOOP
+JINHANA1623 exclusionStrategy.shouldSkipField(fieldAttributes) || exclusionStrategy.shouldSkipClass(fieldAttributes.getDeclaredClass())
+JINHANB1623 exclusionStrategy.shouldSkipField(fieldAttributes) != exclusionStrategy.shouldSkipClass(fieldAttributes.getDeclaredClass())
+JINHANA1624 exclusionStrategy.shouldSkipField(fieldAttributes) || exclusionStrategy.shouldSkipClass(fieldAttributes.getDeclaredClass())
+JINHANB1624 exclusionStrategy.shouldSkipField(fieldAttributes)
+JINHANA1625 exclusionStrategy.shouldSkipField(fieldAttributes) || exclusionStrategy.shouldSkipClass(fieldAttributes.getDeclaredClass())
+JINHANB1625 exclusionStrategy.shouldSkipClass(fieldAttributes.getDeclaredClass())
+JINHANA1626 exclusionStrategy.shouldSkipField(fieldAttributes) || exclusionStrategy.shouldSkipClass(fieldAttributes.getDeclaredClass())
+JINHANB1626 true
+JINHANA1627 visitedWithCustomHandler
+JINHANB1627 false
+JINHANA1628 visitedWithCustomHandler
+JINHANB1628 true
+JINHANA1629 fieldTypeInfo.isArray()
+JINHANB1629 false
+JINHANA1630 fieldTypeInfo.isArray()
+JINHANB1630 true
+JINHANA1631 visitor.visitArrayField(fieldAttributes, declaredTypeOfField, obj)
+JINHANB1631 NOOP
+JINHANA1632 visitor.visitObjectField(fieldAttributes, declaredTypeOfField, obj)
+JINHANB1632 NOOP
+JINHANA1633 exclusionStrategies.add(Gson.DEFAULT_ANON_LOCAL_CLASS_EXCLUSION_STRATEGY)
+JINHANB1633 NOOP
+JINHANA1634 exclusionStrategies.add(Gson.DEFAULT_SYNTHETIC_FIELD_EXCLUSION_STRATEGY)
+JINHANB1634 NOOP
+JINHANA1635 ignoreVersionsAfter = VersionConstants.IGNORE_VERSIONS
+JINHANB1635 NOOP
+JINHANA1636 true
+JINHANB1636 false
+JINHANA1637 serializeInnerClasses = true
+JINHANB1637 NOOP
+JINHANA1638 false
+JINHANB1638 true
+JINHANA1639 prettyPrinting = false
+JINHANB1639 NOOP
+JINHANA1640 true
+JINHANB1640 false
+JINHANA1641 escapeHtmlChars = true
+JINHANB1641 NOOP
+JINHANA1642 modifierBasedExclusionStrategy = Gson.DEFAULT_MODIFIER_BASED_EXCLUSION_STRATEGY
+JINHANB1642 NOOP
+JINHANA1643 false
+JINHANB1643 true
+JINHANA1644 excludeFieldsWithoutExposeAnnotation = false
+JINHANB1644 NOOP
+JINHANA1645 longSerializationPolicy = LongSerializationPolicy.DEFAULT
+JINHANB1645 NOOP
+JINHANA1646 fieldNamingPolicy = Gson.DEFAULT_NAMING_POLICY
+JINHANB1646 NOOP
+JINHANA1647 false
+JINHANB1647 true
+JINHANA1648 serializeNulls = false
+JINHANB1648 NOOP
+JINHANA1649 dateStyle = DateFormat.DEFAULT
+JINHANB1649 NOOP
+JINHANA1650 timeStyle = DateFormat.DEFAULT
+JINHANB1650 NOOP
+JINHANA1651 false
+JINHANB1651 true
+JINHANA1652 serializeSpecialFloatingPointValues = false
+JINHANB1652 NOOP
+JINHANA1653 false
+JINHANB1653 true
+JINHANA1654 generateNonExecutableJson = false
+JINHANB1654 NOOP
+JINHANA1655 this.ignoreVersionsAfter = ignoreVersionsAfter
+JINHANB1655 NOOP
+JINHANA1656 modifierBasedExclusionStrategy = new ModifierBasedExclusionStrategy(modifiers)
+JINHANB1656 NOOP
+JINHANA1657 true
+JINHANB1657 false
+JINHANA1658 this.generateNonExecutableJson = true
+JINHANB1658 NOOP
+JINHANA1659 true
+JINHANB1659 false
+JINHANA1660 excludeFieldsWithoutExposeAnnotation = true
+JINHANB1660 NOOP
+JINHANA1661 true
+JINHANB1661 false
+JINHANA1662 this.serializeNulls = true
+JINHANB1662 NOOP
+JINHANA1663 false
+JINHANB1663 true
+JINHANA1664 serializeInnerClasses = false
+JINHANB1664 NOOP
+JINHANA1665 this.longSerializationPolicy = serializationPolicy
+JINHANB1665 NOOP
+JINHANA1666 this.fieldNamingPolicy = new SerializedNameAnnotationInterceptingNamingPolicy(fieldNamingStrategy)
+JINHANB1666 NOOP
+JINHANA1667 exclusionStrategies.add(strategy)
+JINHANB1667 NOOP
+JINHANA1668 true
+JINHANB1668 false
+JINHANA1669 prettyPrinting = true
+JINHANB1669 NOOP
+JINHANA1670 false
+JINHANB1670 true
+JINHANA1671 this.escapeHtmlChars = false
+JINHANB1671 NOOP
+JINHANA1672 this.datePattern = pattern
+JINHANB1672 NOOP
+JINHANA1673 this.dateStyle = style
+JINHANB1673 NOOP
+JINHANA1674 this.datePattern = null
+JINHANB1674 NOOP
+JINHANA1675 this.dateStyle = dateStyle
+JINHANB1675 NOOP
+JINHANA1676 this.timeStyle = timeStyle
+JINHANB1676 NOOP
+JINHANA1677 this.datePattern = null
+JINHANB1677 NOOP
+JINHANA1678 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>
+JINHANB1678 typeAdapter instanceof JsonSerializer<?> != typeAdapter instanceof JsonDeserializer<?>
+JINHANA1679 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>
+JINHANB1679 typeAdapter instanceof JsonSerializer<?>
+JINHANA1680 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>
+JINHANB1680 typeAdapter instanceof JsonDeserializer<?>
+JINHANA1681 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>
+JINHANB1681 true
+JINHANA1682 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?> || typeAdapter instanceof InstanceCreator<?>
+JINHANB1682 (typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>) != typeAdapter instanceof InstanceCreator<?>
+JINHANA1683 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?> || typeAdapter instanceof InstanceCreator<?>
+JINHANB1683 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>
+JINHANA1684 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?> || typeAdapter instanceof InstanceCreator<?>
+JINHANB1684 typeAdapter instanceof InstanceCreator<?>
+JINHANA1685 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?> || typeAdapter instanceof InstanceCreator<?>
+JINHANB1685 true
+JINHANA1686 Preconditions.checkArgument(typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?> || typeAdapter instanceof InstanceCreator<?>)
+JINHANB1686 NOOP
+JINHANA1687 registerInstanceCreator(type, (InstanceCreator<?>)typeAdapter)
+JINHANB1687 NOOP
+JINHANA1688 registerSerializer(type, (JsonSerializer<?>)typeAdapter)
+JINHANB1688 NOOP
+JINHANA1689 registerDeserializer(type, (JsonDeserializer<?>)typeAdapter)
+JINHANB1689 NOOP
+JINHANA1690 instanceCreators.register(typeOfT, instanceCreator)
+JINHANB1690 NOOP
+JINHANA1691 serializers.register(typeOfT, serializer)
+JINHANB1691 NOOP
+JINHANA1692 deserializers.register(typeOfT, new JsonDeserializerExceptionWrapper<T>(deserializer))
+JINHANB1692 NOOP
+JINHANA1693 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>
+JINHANB1693 typeAdapter instanceof JsonSerializer<?> != typeAdapter instanceof JsonDeserializer<?>
+JINHANA1694 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>
+JINHANB1694 typeAdapter instanceof JsonSerializer<?>
+JINHANA1695 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>
+JINHANB1695 typeAdapter instanceof JsonDeserializer<?>
+JINHANA1696 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>
+JINHANB1696 true
+JINHANA1697 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?> || typeAdapter instanceof InstanceCreator<?>
+JINHANB1697 (typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>) != typeAdapter instanceof InstanceCreator<?>
+JINHANA1698 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?> || typeAdapter instanceof InstanceCreator<?>
+JINHANB1698 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?>
+JINHANA1699 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?> || typeAdapter instanceof InstanceCreator<?>
+JINHANB1699 typeAdapter instanceof InstanceCreator<?>
+JINHANA1700 typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?> || typeAdapter instanceof InstanceCreator<?>
+JINHANB1700 true
+JINHANA1701 Preconditions.checkArgument(typeAdapter instanceof JsonSerializer<?> || typeAdapter instanceof JsonDeserializer<?> || typeAdapter instanceof InstanceCreator<?>)
+JINHANB1701 NOOP
+JINHANA1702 registerInstanceCreatorForTypeHierarchy(baseType, (InstanceCreator<?>)typeAdapter)
+JINHANB1702 NOOP
+JINHANA1703 registerSerializerForTypeHierarchy(baseType, (JsonSerializer<?>)typeAdapter)
+JINHANB1703 NOOP
+JINHANA1704 registerDeserializerForTypeHierarchy(baseType, (JsonDeserializer<?>)typeAdapter)
+JINHANB1704 NOOP
+JINHANA1705 instanceCreators.registerForTypeHierarchy(classOfT, instanceCreator)
+JINHANB1705 NOOP
+JINHANA1706 serializers.registerForTypeHierarchy(classOfT, serializer)
+JINHANB1706 NOOP
+JINHANA1707 deserializers.registerForTypeHierarchy(classOfT, new JsonDeserializerExceptionWrapper<T>(deserializer))
+JINHANB1707 NOOP
+JINHANA1708 true
+JINHANB1708 false
+JINHANA1709 this.serializeSpecialFloatingPointValues = true
+JINHANB1709 NOOP
+JINHANA1710 serializationStrategies.add(modifierBasedExclusionStrategy)
+JINHANB1710 NOOP
+JINHANA1711 deserializationStrategies.add(modifierBasedExclusionStrategy)
+JINHANB1711 NOOP
+JINHANA1712 serializeInnerClasses
+JINHANB1712 false
+JINHANA1713 serializeInnerClasses
+JINHANB1713 true
+JINHANA1714 serializationStrategies.add(innerClassExclusionStrategy)
+JINHANB1714 NOOP
+JINHANA1715 deserializationStrategies.add(innerClassExclusionStrategy)
+JINHANB1715 NOOP
+JINHANA1716 ignoreVersionsAfter != VersionConstants.IGNORE_VERSIONS
+JINHANB1716 ignoreVersionsAfter < VersionConstants.IGNORE_VERSIONS
+JINHANA1717 ignoreVersionsAfter != VersionConstants.IGNORE_VERSIONS
+JINHANB1717 ignoreVersionsAfter > VersionConstants.IGNORE_VERSIONS
+JINHANA1718 ignoreVersionsAfter != VersionConstants.IGNORE_VERSIONS
+JINHANB1718 true
+JINHANA1719 serializationStrategies.add(new VersionExclusionStrategy(ignoreVersionsAfter))
+JINHANB1719 NOOP
+JINHANA1720 deserializationStrategies.add(new VersionExclusionStrategy(ignoreVersionsAfter))
+JINHANB1720 NOOP
+JINHANA1721 excludeFieldsWithoutExposeAnnotation
+JINHANB1721 false
+JINHANA1722 excludeFieldsWithoutExposeAnnotation
+JINHANB1722 true
+JINHANA1723 serializationStrategies.add(exposeAnnotationSerializationExclusionStrategy)
+JINHANB1723 NOOP
+JINHANA1724 deserializationStrategies.add(exposeAnnotationDeserializationExclusionStrategy)
+JINHANB1724 NOOP
+JINHANA1725 addTypeAdaptersForDate(datePattern, dateStyle, timeStyle, customSerializers, customDeserializers)
+JINHANB1725 NOOP
+JINHANA1726 customSerializers.registerIfAbsent(DefaultTypeAdapters.getDefaultSerializers(serializeSpecialFloatingPointValues, longSerializationPolicy))
+JINHANB1726 NOOP
+JINHANA1727 customDeserializers.registerIfAbsent(DefaultTypeAdapters.getDefaultDeserializers())
+JINHANB1727 NOOP
+JINHANA1728 customInstanceCreators.registerIfAbsent(DefaultTypeAdapters.getDefaultInstanceCreators())
+JINHANB1728 NOOP
+JINHANA1729 customSerializers.makeUnmodifiable()
+JINHANB1729 NOOP
+JINHANA1730 customDeserializers.makeUnmodifiable()
+JINHANB1730 NOOP
+JINHANA1731 instanceCreators.makeUnmodifiable()
+JINHANB1731 NOOP
+JINHANA1732 datePattern != null
+JINHANB1732 true
+JINHANA1733 datePattern != null && !"".equals(datePattern.trim())
+JINHANB1733 datePattern != null == !"".equals(datePattern.trim())
+JINHANA1734 datePattern != null && !"".equals(datePattern.trim())
+JINHANB1734 false
+JINHANA1735 datePattern != null && !"".equals(datePattern.trim())
+JINHANB1735 datePattern != null
+JINHANA1736 datePattern != null && !"".equals(datePattern.trim())
+JINHANB1736 !"".equals(datePattern.trim())
+JINHANA1737 dateTypeAdapter = new DefaultDateTypeAdapter(datePattern)
+JINHANB1737 NOOP
+JINHANA1738 dateStyle != DateFormat.DEFAULT
+JINHANB1738 dateStyle < DateFormat.DEFAULT
+JINHANA1739 dateStyle != DateFormat.DEFAULT
+JINHANB1739 dateStyle > DateFormat.DEFAULT
+JINHANA1740 dateStyle != DateFormat.DEFAULT
+JINHANB1740 true
+JINHANA1741 timeStyle != DateFormat.DEFAULT
+JINHANB1741 timeStyle < DateFormat.DEFAULT
+JINHANA1742 timeStyle != DateFormat.DEFAULT
+JINHANB1742 timeStyle > DateFormat.DEFAULT
+JINHANA1743 timeStyle != DateFormat.DEFAULT
+JINHANB1743 true
+JINHANA1744 dateStyle != DateFormat.DEFAULT && timeStyle != DateFormat.DEFAULT
+JINHANB1744 dateStyle != DateFormat.DEFAULT == (timeStyle != DateFormat.DEFAULT)
+JINHANA1745 dateStyle != DateFormat.DEFAULT && timeStyle != DateFormat.DEFAULT
+JINHANB1745 false
+JINHANA1746 dateStyle != DateFormat.DEFAULT && timeStyle != DateFormat.DEFAULT
+JINHANB1746 dateStyle != DateFormat.DEFAULT
+JINHANA1747 dateStyle != DateFormat.DEFAULT && timeStyle != DateFormat.DEFAULT
+JINHANB1747 timeStyle != DateFormat.DEFAULT
+JINHANA1748 dateTypeAdapter = new DefaultDateTypeAdapter(dateStyle, timeStyle)
+JINHANB1748 NOOP
+JINHANA1749 dateTypeAdapter != null
+JINHANB1749 true
+JINHANA1750 serializers.hasSpecificHandlerFor(Date.class)
+JINHANB1750 false
+JINHANA1751 serializers.hasSpecificHandlerFor(Date.class)
+JINHANB1751 true
+JINHANA1752 serializers.register(Date.class, dateTypeAdapter)
+JINHANB1752 NOOP
+JINHANA1753 deserializers.hasSpecificHandlerFor(Date.class)
+JINHANB1753 false
+JINHANA1754 deserializers.hasSpecificHandlerFor(Date.class)
+JINHANB1754 true
+JINHANA1755 deserializers.register(Date.class, dateTypeAdapter)
+JINHANB1755 NOOP
+JINHANA1756 clazz.isMemberClass() && !isStatic(clazz)
+JINHANB1756 clazz.isMemberClass() == !isStatic(clazz)
+JINHANA1757 clazz.isMemberClass() && !isStatic(clazz)
+JINHANB1757 false
+JINHANA1758 clazz.isMemberClass() && !isStatic(clazz)
+JINHANB1758 clazz.isMemberClass()
+JINHANA1759 clazz.isMemberClass() && !isStatic(clazz)
+JINHANB1759 !isStatic(clazz)
+JINHANA1760 clazz.getModifiers() & Modifier.STATIC
+JINHANB1760 clazz.getModifiers() ^ Modifier.STATIC
+JINHANA1761 clazz.getModifiers() & Modifier.STATIC
+JINHANB1761 clazz.getModifiers() | Modifier.STATIC
+JINHANA1762 0
+JINHANB1762 1
+JINHANA1763 0
+JINHANB1763 -1
+JINHANA1764 (clazz.getModifiers() & Modifier.STATIC) != 0
+JINHANB1764 (clazz.getModifiers() & Modifier.STATIC) < 0
+JINHANA1765 (clazz.getModifiers() & Modifier.STATIC) != 0
+JINHANB1765 (clazz.getModifiers() & Modifier.STATIC) > 0
+JINHANA1766 (clazz.getModifiers() & Modifier.STATIC) != 0
+JINHANB1766 true
+JINHANA1767 json.isJsonArray()
+JINHANB1767 false
+JINHANA1768 json.isJsonArray()
+JINHANB1768 true
+JINHANA1769 typeInfo.isArray()
+JINHANB1769 false
+JINHANA1770 typeInfo.isArray()
+JINHANB1770 true
+JINHANA1771 json.isJsonArray()
+JINHANB1771 false
+JINHANA1772 json.isJsonArray()
+JINHANB1772 true
+JINHANA1773 0
+JINHANB1773 1
+JINHANA1774 0
+JINHANB1774 -1
+JINHANA1775 i < jsonArray.size()
+JINHANB1775 i != jsonArray.size()
+JINHANA1776 i < jsonArray.size()
+JINHANB1776 i <= jsonArray.size()
+JINHANA1777 i < jsonArray.size()
+JINHANB1777 false
+JINHANA1778 jsonChild == null
+JINHANB1778 false
+JINHANA1779 jsonChild == null || jsonChild.isJsonNull()
+JINHANB1779 jsonChild == null != jsonChild.isJsonNull()
+JINHANA1780 jsonChild == null || jsonChild.isJsonNull()
+JINHANB1780 jsonChild == null
+JINHANA1781 jsonChild == null || jsonChild.isJsonNull()
+JINHANB1781 jsonChild.isJsonNull()
+JINHANA1782 jsonChild == null || jsonChild.isJsonNull()
+JINHANB1782 true
+JINHANA1783 Array.set(array, i, child)
+JINHANB1783 NOOP
+JINHANA1784 Preconditions.checkNotNull(json)
+JINHANB1784 NOOP
+JINHANA1785 false
+JINHANB1785 true
+JINHANA1786 this.constructed = false
+JINHANB1786 NOOP
+JINHANA1787 constructed
+JINHANB1787 false
+JINHANA1788 constructed
+JINHANB1788 true
+JINHANA1789 target = constructTarget()
+JINHANB1789 NOOP
+JINHANA1790 true
+JINHANB1790 false
+JINHANA1791 constructed = true
+JINHANB1791 NOOP
+JINHANA1792 pair == null
+JINHANB1792 false
+JINHANA1793 false
+JINHANB1793 true
+JINHANA1794 target = (T)value
+JINHANB1794 NOOP
+JINHANA1795 true
+JINHANB1795 false
+JINHANA1796 constructed = true
+JINHANB1796 NOOP
+JINHANA1797 true
+JINHANB1797 false
+JINHANA1798 element == null
+JINHANB1798 false
+JINHANA1799 element == null || element.isJsonNull()
+JINHANB1799 element == null != element.isJsonNull()
+JINHANA1800 element == null || element.isJsonNull()
+JINHANB1800 element == null
+JINHANA1801 element == null || element.isJsonNull()
+JINHANB1801 element.isJsonNull()
+JINHANA1802 element == null || element.isJsonNull()
+JINHANB1802 true
+JINHANA1803 false
+JINHANB1803 true
+JINHANA1804 on.accept(childVisitor)
+JINHANB1804 NOOP
+JINHANA1805 json == null
+JINHANB1805 false
+JINHANA1806 json == null || json.isJsonNull()
+JINHANB1806 json == null != json.isJsonNull()
+JINHANA1807 json == null || json.isJsonNull()
+JINHANB1807 json == null
+JINHANA1808 json == null || json.isJsonNull()
+JINHANB1808 json.isJsonNull()
+JINHANA1809 json == null || json.isJsonNull()
+JINHANB1809 true
+JINHANA1810 json.isJsonArray()
+JINHANB1810 false
+JINHANA1811 json.isJsonArray()
+JINHANB1811 true
+JINHANA1812 json.isJsonObject()
+JINHANB1812 false
+JINHANA1813 json.isJsonObject()
+JINHANB1813 true
+JINHANA1814 json.isJsonPrimitive()
+JINHANB1814 false
+JINHANA1815 json.isJsonPrimitive()
+JINHANB1815 true
+JINHANA1816 true
+JINHANB1816 false
+JINHANA1817 on.accept(visitor)
+JINHANB1817 NOOP
+JINHANA1818 true
+JINHANB1818 false
+JINHANA1819 on.accept(visitor)
+JINHANB1819 NOOP
+JINHANA1820 true
+JINHANB1820 false
+JINHANA1821 on.accept(visitor)
+JINHANB1821 NOOP
+JINHANA1822 Preconditions.checkNotNull(delegate)
+JINHANB1822 NOOP
+JINHANA1823 Preconditions.checkNotNull(fieldName)
+JINHANB1823 NOOP
+JINHANA1824 Preconditions.checkArgument(!"".equals(fieldName.trim()))
+JINHANB1824 NOOP
+JINHANA1825 matcher.matches()
+JINHANB1825 false
+JINHANA1826 matcher.matches()
+JINHANB1826 true
+JINHANA1827 json.isJsonObject()
+JINHANB1827 false
+JINHANA1828 json.isJsonObject()
+JINHANB1828 true
+JINHANA1829 jsonChild != null
+JINHANB1829 true
+JINHANA1830 f.set(obj, child)
+JINHANB1830 NOOP
+JINHANA1831 f.set(obj, null)
+JINHANB1831 NOOP
+JINHANA1832 json.isJsonObject()
+JINHANB1832 false
+JINHANA1833 json.isJsonObject()
+JINHANB1833 true
+JINHANA1834 jsonChild != null
+JINHANB1834 true
+JINHANA1835 f.set(obj, array)
+JINHANB1835 NOOP
+JINHANA1836 f.set(obj, null)
+JINHANB1836 NOOP
+JINHANA1837 json.isJsonObject()
+JINHANB1837 false
+JINHANA1838 json.isJsonObject()
+JINHANB1838 true
+JINHANA1839 child == null
+JINHANB1839 false
+JINHANA1840 true
+JINHANB1840 false
+JINHANA1841 child.isJsonNull()
+JINHANB1841 false
+JINHANA1842 child.isJsonNull()
+JINHANB1842 true
+JINHANA1843 typeInfo.isPrimitive()
+JINHANB1843 false
+JINHANA1844 typeInfo.isPrimitive()
+JINHANB1844 true
+JINHANA1845 f.set(parent, null)
+JINHANB1845 NOOP
+JINHANA1846 true
+JINHANB1846 false
+JINHANA1847 false
+JINHANB1847 true
+JINHANA1848 pair == null
+JINHANB1848 false
+JINHANA1849 false
+JINHANB1849 true
+JINHANA1850 value != null
+JINHANB1850 true
+JINHANA1851 value != null || !typeInfo.isPrimitive()
+JINHANB1851 value != null != !typeInfo.isPrimitive()
+JINHANA1852 value != null || !typeInfo.isPrimitive()
+JINHANB1852 value != null
+JINHANA1853 value != null || !typeInfo.isPrimitive()
+JINHANB1853 !typeInfo.isPrimitive()
+JINHANA1854 value != null || !typeInfo.isPrimitive()
+JINHANB1854 true
+JINHANA1855 f.set(parent, value)
+JINHANB1855 NOOP
+JINHANA1856 true
+JINHANB1856 false
+JINHANA1857 json.isJsonPrimitive()
+JINHANB1857 false
+JINHANA1858 json.isJsonPrimitive()
+JINHANB1858 true
+JINHANA1859 target = (T)prim.getAsObject()
+JINHANB1859 NOOP
+JINHANA1860 true
+JINHANB1860 false
+JINHANA1861 json.setLenient(true)
+JINHANB1861 NOOP
+JINHANA1862 json.setLenient(lenient)
+JINHANB1862 NOOP
+JINHANA1863 src == null
+JINHANB1863 false
+JINHANA1864 true
+JINHANB1864 false
+JINHANA1865 true
+JINHANB1865 false
+JINHANA1866 on.accept(visitor)
+JINHANB1866 NOOP
+JINHANA1867 Preconditions.checkNotNull(obj)
+JINHANB1867 NOOP
+JINHANA1868 obj == null
+JINHANB1868 false
+JINHANA1869 false
+JINHANB1869 true
+JINHANA1870 stackObject.getObject() == obj.getObject()
+JINHANB1870 false
+JINHANA1871 stackObject.getObject() == obj.getObject() && stackObject.type.equals(obj.type)
+JINHANB1871 stackObject.getObject() == obj.getObject() == stackObject.type.equals(obj.type)
+JINHANA1872 stackObject.getObject() == obj.getObject() && stackObject.type.equals(obj.type)
+JINHANB1872 false
+JINHANA1873 stackObject.getObject() == obj.getObject() && stackObject.type.equals(obj.type)
+JINHANB1873 stackObject.getObject() == obj.getObject()
+JINHANA1874 stackObject.getObject() == obj.getObject() && stackObject.type.equals(obj.type)
+JINHANB1874 stackObject.type.equals(obj.type)
+JINHANA1875 true
+JINHANB1875 false
+JINHANA1876 false
+JINHANB1876 true
+JINHANA1877 node == null
+JINHANB1877 false
+JINHANA1878 ancestors.contains(node)
+JINHANB1878 false
+JINHANA1879 ancestors.contains(node)
+JINHANB1879 true
+JINHANA1880 ancestors.push(node)
+JINHANB1880 NOOP
+JINHANA1881 node != null
+JINHANB1881 true
+JINHANA1882 ancestors.pop()
+JINHANB1882 NOOP
+JINHANA1883 assignToRoot(new JsonObject())
+JINHANB1883 NOOP
+JINHANA1884 assignToRoot(new JsonArray())
+JINHANB1884 NOOP
+JINHANA1885 0
+JINHANB1885 1
+JINHANA1886 0
+JINHANB1886 -1
+JINHANA1887 i < length
+JINHANB1887 i != length
+JINHANA1888 i < length
+JINHANB1888 i <= length
+JINHANA1889 i < length
+JINHANB1889 false
+JINHANA1890 false
+JINHANB1890 true
+JINHANA1891 addAsArrayElement(new ObjectTypePair(child, childType, false))
+JINHANB1891 NOOP
+JINHANA1892 isFieldNull(f, obj)
+JINHANB1892 false
+JINHANA1893 isFieldNull(f, obj)
+JINHANB1893 true
+JINHANA1894 serializeNulls
+JINHANB1894 false
+JINHANA1895 serializeNulls
+JINHANB1895 true
+JINHANA1896 addChildAsElement(f, JsonNull.createJsonNull())
+JINHANB1896 NOOP
+JINHANA1897 false
+JINHANB1897 true
+JINHANA1898 addAsChildOfObject(f, new ObjectTypePair(array, typeOfF, false))
+JINHANB1898 NOOP
+JINHANA1899 isFieldNull(f, obj)
+JINHANB1899 false
+JINHANA1900 isFieldNull(f, obj)
+JINHANB1900 true
+JINHANA1901 serializeNulls
+JINHANB1901 false
+JINHANA1902 serializeNulls
+JINHANB1902 true
+JINHANA1903 addChildAsElement(f, JsonNull.createJsonNull())
+JINHANB1903 NOOP
+JINHANA1904 false
+JINHANB1904 true
+JINHANA1905 addAsChildOfObject(f, new ObjectTypePair(fieldValue, typeOfF, false))
+JINHANB1905 NOOP
+JINHANA1906 obj == null
+JINHANB1906 false
+JINHANA1907 assignToRoot(json)
+JINHANB1907 NOOP
+JINHANA1908 addChildAsElement(f, childElement)
+JINHANB1908 NOOP
+JINHANA1909 root.getAsJsonObject().add(namingPolicy.translateName(f), childElement)
+JINHANB1909 NOOP
+JINHANA1910 elementTypePair.getObject() == null
+JINHANB1910 false
+JINHANA1911 root.getAsJsonArray().add(JsonNull.createJsonNull())
+JINHANB1911 NOOP
+JINHANA1912 root.getAsJsonArray().add(childElement)
+JINHANB1912 NOOP
+JINHANA1913 on.accept(childVisitor)
+JINHANB1913 NOOP
+JINHANA1914 obj == null
+JINHANB1914 false
+JINHANA1915 serializeNulls
+JINHANB1915 false
+JINHANA1916 serializeNulls
+JINHANB1916 true
+JINHANA1917 assignToRoot(JsonNull.createJsonNull())
+JINHANB1917 NOOP
+JINHANA1918 true
+JINHANB1918 false
+JINHANA1919 element != null
+JINHANB1919 true
+JINHANA1920 assignToRoot(element)
+JINHANB1920 NOOP
+JINHANA1921 true
+JINHANB1921 false
+JINHANA1922 false
+JINHANB1922 true
+JINHANA1923 pair == null
+JINHANB1923 false
+JINHANA1924 objTypePair = pair.second
+JINHANB1924 NOOP
+JINHANA1925 start(objTypePair)
+JINHANB1925 NOOP
+JINHANA1926 element == null
+JINHANB1926 false
+JINHANA1927 end(objTypePair)
+JINHANB1927 NOOP
+JINHANA1928 Preconditions.checkState(root.isJsonObject())
+JINHANB1928 NOOP
+JINHANA1929 obj == null
+JINHANB1929 false
+JINHANA1930 serializeNulls
+JINHANB1930 false
+JINHANA1931 serializeNulls
+JINHANB1931 true
+JINHANA1932 addChildAsElement(f, JsonNull.createJsonNull())
+JINHANB1932 NOOP
+JINHANA1933 true
+JINHANB1933 false
+JINHANA1934 false
+JINHANB1934 true
+JINHANA1935 child != null
+JINHANB1935 true
+JINHANA1936 addChildAsElement(f, child)
+JINHANB1936 NOOP
+JINHANA1937 true
+JINHANB1937 false
+JINHANA1938 false
+JINHANB1938 true
+JINHANA1939 Preconditions.checkNotNull(newRoot)
+JINHANB1939 NOOP
+JINHANA1940 root = newRoot
+JINHANB1940 NOOP
+JINHANA1941 getFieldValue(f, obj) == null
+JINHANB1941 false
+JINHANA1942 true
+JINHANB1942 false
+JINHANA1943 parser.setLenient(true)
+JINHANB1943 NOOP
+JINHANA1944 hasNext()
+JINHANB1944 false
+JINHANA1945 hasNext()
+JINHANB1945 true
+JINHANA1946 parser.peek() != JsonToken.END_DOCUMENT
+JINHANB1946 true
+JINHANA1947 element.isJsonNull()
+JINHANB1947 false
+JINHANA1948 element.isJsonNull()
+JINHANB1948 true
+JINHANA1949 visitor.visitNull()
+JINHANB1949 NOOP
+JINHANA1950 element.isJsonArray()
+JINHANB1950 false
+JINHANA1951 element.isJsonArray()
+JINHANB1951 true
+JINHANA1952 visitor.startArray(array)
+JINHANB1952 NOOP
+JINHANA1953 true
+JINHANB1953 false
+JINHANA1954 visitChild(array, child, isFirst)
+JINHANB1954 NOOP
+JINHANA1955 isFirst
+JINHANB1955 false
+JINHANA1956 isFirst
+JINHANB1956 true
+JINHANA1957 false
+JINHANB1957 true
+JINHANA1958 isFirst = false
+JINHANB1958 NOOP
+JINHANA1959 visitor.endArray(array)
+JINHANB1959 NOOP
+JINHANA1960 element.isJsonObject()
+JINHANB1960 false
+JINHANA1961 element.isJsonObject()
+JINHANB1961 true
+JINHANA1962 visitor.startObject(object)
+JINHANB1962 NOOP
+JINHANA1963 true
+JINHANB1963 false
+JINHANA1964 visited && isFirst
+JINHANB1964 visited == isFirst
+JINHANA1965 visited && isFirst
+JINHANB1965 false
+JINHANA1966 visited && isFirst
+JINHANB1966 visited
+JINHANA1967 visited && isFirst
+JINHANB1967 isFirst
+JINHANA1968 false
+JINHANB1968 true
+JINHANA1969 isFirst = false
+JINHANB1969 NOOP
+JINHANA1970 visitor.endObject(object)
+JINHANB1970 NOOP
+JINHANA1971 visitor.visitPrimitive(element.getAsJsonPrimitive())
+JINHANB1971 NOOP
+JINHANA1972 child.isJsonNull()
+JINHANB1972 false
+JINHANA1973 child.isJsonNull()
+JINHANB1973 true
+JINHANA1974 visitNulls
+JINHANB1974 false
+JINHANA1975 visitNulls
+JINHANB1975 true
+JINHANA1976 visitor.visitNullObjectMember(parent, childName, isFirst)
+JINHANB1976 NOOP
+JINHANA1977 navigate(child.getAsJsonNull())
+JINHANB1977 NOOP
+JINHANA1978 false
+JINHANB1978 true
+JINHANA1979 child.isJsonArray()
+JINHANB1979 false
+JINHANA1980 child.isJsonArray()
+JINHANB1980 true
+JINHANA1981 visitor.visitObjectMember(parent, childName, childAsArray, isFirst)
+JINHANB1981 NOOP
+JINHANA1982 navigate(childAsArray)
+JINHANB1982 NOOP
+JINHANA1983 child.isJsonObject()
+JINHANB1983 false
+JINHANA1984 child.isJsonObject()
+JINHANB1984 true
+JINHANA1985 visitor.visitObjectMember(parent, childName, childAsObject, isFirst)
+JINHANB1985 NOOP
+JINHANA1986 navigate(childAsObject)
+JINHANB1986 NOOP
+JINHANA1987 visitor.visitObjectMember(parent, childName, child.getAsJsonPrimitive(), isFirst)
+JINHANB1987 NOOP
+JINHANA1988 true
+JINHANB1988 false
+JINHANA1989 child.isJsonNull()
+JINHANB1989 false
+JINHANA1990 child.isJsonNull()
+JINHANB1990 true
+JINHANA1991 visitor.visitNullArrayMember(parent, isFirst)
+JINHANB1991 NOOP
+JINHANA1992 navigate(child)
+JINHANB1992 NOOP
+JINHANA1993 child.isJsonArray()
+JINHANB1993 false
+JINHANA1994 child.isJsonArray()
+JINHANB1994 true
+JINHANA1995 visitor.visitArrayMember(parent, childAsArray, isFirst)
+JINHANB1995 NOOP
+JINHANA1996 navigate(childAsArray)
+JINHANB1996 NOOP
+JINHANA1997 child.isJsonObject()
+JINHANB1997 false
+JINHANA1998 child.isJsonObject()
+JINHANB1998 true
+JINHANA1999 visitor.visitArrayMember(parent, childAsObject, isFirst)
+JINHANB1999 NOOP
+JINHANA2000 navigate(childAsObject)
+JINHANB2000 NOOP
+JINHANA2001 visitor.visitArrayMember(parent, child.getAsJsonPrimitive(), isFirst)
+JINHANB2001 NOOP
+JINHANA2002 0.7F
+JINHANB2002 0.0F
+JINHANA2003 0.7F
+JINHANB2003 -0.7F
+JINHANA2004 true
+JINHANB2004 false
+JINHANA2005 put(key, value)
+JINHANB2005 NOOP
+JINHANA2006 super.clear()
+JINHANB2006 NOOP
+JINHANA2007 size() > maxCapacity
+JINHANB2007 size() != maxCapacity
+JINHANA2008 size() > maxCapacity
+JINHANB2008 size() >= maxCapacity
+JINHANA2009 size() > maxCapacity
+JINHANB2009 false
+JINHANA2010 Preconditions.checkNotNull(modifier)
+JINHANB2010 NOOP
+JINHANA2011 0
+JINHANB2011 1
+JINHANA2012 0
+JINHANB2012 -1
+JINHANA2013 1
+JINHANB2013 0
+JINHANA2014 1
+JINHANB2014 -1
+JINHANA2015 target.length() - 1
+JINHANB2015 target.length() % 1
+JINHANA2016 target.length() - 1
+JINHANB2016 target.length() * 1
+JINHANA2017 target.length() - 1
+JINHANB2017 target.length() + 1
+JINHANA2018 target.length() - 1
+JINHANB2018 target.length() / 1
+JINHANA2019 index < target.length() - 1
+JINHANB2019 index != target.length() - 1
+JINHANA2020 index < target.length() - 1
+JINHANB2020 index <= target.length() - 1
+JINHANA2021 index < target.length() - 1
+JINHANB2021 false
+JINHANA2022 Character.isLetter(firstCharacter)
+JINHANB2022 false
+JINHANA2023 Character.isLetter(firstCharacter)
+JINHANB2023 true
+JINHANA2024 fieldNameBuilder.append(firstCharacter)
+JINHANB2024 NOOP
+JINHANA2025 firstCharacter = target.charAt(++index)
+JINHANB2025 NOOP
+JINHANA2026 index == target.length()
+JINHANB2026 index <= target.length()
+JINHANA2027 index == target.length()
+JINHANB2027 index >= target.length()
+JINHANA2028 index == target.length()
+JINHANB2028 false
+JINHANA2029 letterModifier == LetterModifier.UPPER
+JINHANB2029 false
+JINHANA2030 capitalizeFirstLetter && !Character.isUpperCase(firstCharacter)
+JINHANB2030 capitalizeFirstLetter == !Character.isUpperCase(firstCharacter)
+JINHANA2031 capitalizeFirstLetter && !Character.isUpperCase(firstCharacter)
+JINHANB2031 false
+JINHANA2032 capitalizeFirstLetter && !Character.isUpperCase(firstCharacter)
+JINHANB2032 capitalizeFirstLetter
+JINHANA2033 capitalizeFirstLetter && !Character.isUpperCase(firstCharacter)
+JINHANB2033 !Character.isUpperCase(firstCharacter)
+JINHANA2034 !capitalizeFirstLetter && Character.isUpperCase(firstCharacter)
+JINHANB2034 !capitalizeFirstLetter == Character.isUpperCase(firstCharacter)
+JINHANA2035 !capitalizeFirstLetter && Character.isUpperCase(firstCharacter)
+JINHANB2035 false
+JINHANA2036 !capitalizeFirstLetter && Character.isUpperCase(firstCharacter)
+JINHANB2036 !capitalizeFirstLetter
+JINHANA2037 !capitalizeFirstLetter && Character.isUpperCase(firstCharacter)
+JINHANB2037 Character.isUpperCase(firstCharacter)
+JINHANA2038 indexOfSubstring < srcString.length()
+JINHANB2038 indexOfSubstring != srcString.length()
+JINHANA2039 indexOfSubstring < srcString.length()
+JINHANB2039 indexOfSubstring <= srcString.length()
+JINHANA2040 indexOfSubstring < srcString.length()
+JINHANB2040 false
+JINHANA2041 false
+JINHANB2041 true
+JINHANA2042 false
+JINHANB2042 true
+JINHANA2043 false
+JINHANB2043 true
+JINHANA2044 this == that
+JINHANB2044 false
+JINHANA2045 true
+JINHANB2045 false
+JINHANA2046 owner == null
+JINHANB2046 false
+JINHANA2047 thatOwner == null
+JINHANB2047 false
+JINHANA2048 rawType == null
+JINHANB2048 false
+JINHANA2049 thatRawType == null
+JINHANB2049 false
+JINHANA2050 (owner == null ? thatOwner == null : owner.equals(thatOwner)) && (rawType == null ? thatRawType == null : rawType.equals(thatRawType))
+JINHANB2050 (owner == null ? thatOwner == null : owner.equals(thatOwner)) == (rawType == null ? thatRawType == null : rawType.equals(thatRawType))
+JINHANA2051 (owner == null ? thatOwner == null : owner.equals(thatOwner)) && (rawType == null ? thatRawType == null : rawType.equals(thatRawType))
+JINHANB2051 false
+JINHANA2052 (owner == null ? thatOwner == null : owner.equals(thatOwner)) && (rawType == null ? thatRawType == null : rawType.equals(thatRawType))
+JINHANB2052 (owner == null ? thatOwner == null : owner.equals(thatOwner))
+JINHANA2053 (owner == null ? thatOwner == null : owner.equals(thatOwner)) && (rawType == null ? thatRawType == null : rawType.equals(thatRawType))
+JINHANB2053 (rawType == null ? thatRawType == null : rawType.equals(thatRawType))
+JINHANA2054 (owner == null ? thatOwner == null : owner.equals(thatOwner)) && (rawType == null ? thatRawType == null : rawType.equals(thatRawType)) && Arrays.equals(actualTypeArguments, that.getActualTypeArguments())
+JINHANB2054 ((owner == null ? thatOwner == null : owner.equals(thatOwner)) && (rawType == null ? thatRawType == null : rawType.equals(thatRawType))) == Arrays.equals(actualTypeArguments, that.getActualTypeArguments())
+JINHANA2055 (owner == null ? thatOwner == null : owner.equals(thatOwner)) && (rawType == null ? thatRawType == null : rawType.equals(thatRawType)) && Arrays.equals(actualTypeArguments, that.getActualTypeArguments())
+JINHANB2055 false
+JINHANA2056 (owner == null ? thatOwner == null : owner.equals(thatOwner)) && (rawType == null ? thatRawType == null : rawType.equals(thatRawType)) && Arrays.equals(actualTypeArguments, that.getActualTypeArguments())
+JINHANB2056 (owner == null ? thatOwner == null : owner.equals(thatOwner)) && (rawType == null ? thatRawType == null : rawType.equals(thatRawType))
+JINHANA2057 (owner == null ? thatOwner == null : owner.equals(thatOwner)) && (rawType == null ? thatRawType == null : rawType.equals(thatRawType)) && Arrays.equals(actualTypeArguments, that.getActualTypeArguments())
+JINHANB2057 Arrays.equals(actualTypeArguments, that.getActualTypeArguments())
+JINHANA2058 owner == null
+JINHANB2058 false
+JINHANA2059 0
+JINHANB2059 1
+JINHANA2060 0
+JINHANB2060 -1
+JINHANA2061 Arrays.hashCode(actualTypeArguments) ^ (owner == null ? 0 : owner.hashCode())
+JINHANB2061 Arrays.hashCode(actualTypeArguments) & (owner == null ? 0 : owner.hashCode())
+JINHANA2062 Arrays.hashCode(actualTypeArguments) ^ (owner == null ? 0 : owner.hashCode())
+JINHANB2062 Arrays.hashCode(actualTypeArguments) | (owner == null ? 0 : owner.hashCode())
+JINHANA2063 rawType == null
+JINHANB2063 false
+JINHANA2064 0
+JINHANB2064 1
+JINHANA2065 0
+JINHANB2065 -1
+JINHANA2066 Arrays.hashCode(actualTypeArguments) ^ (owner == null ? 0 : owner.hashCode()) ^ (rawType == null ? 0 : rawType.hashCode())
+JINHANB2066 (Arrays.hashCode(actualTypeArguments) ^ (owner == null ? 0 : owner.hashCode())) & (rawType == null ? 0 : rawType.hashCode())
+JINHANA2067 Arrays.hashCode(actualTypeArguments) ^ (owner == null ? 0 : owner.hashCode()) ^ (rawType == null ? 0 : rawType.hashCode())
+JINHANB2067 Arrays.hashCode(actualTypeArguments) ^ (owner == null ? 0 : owner.hashCode()) | (rawType == null ? 0 : rawType.hashCode())
+JINHANA2068 obj != null
+JINHANB2068 true
+JINHANA2069 checkArgument(obj != null)
+JINHANB2069 NOOP
+JINHANA2070 condition
+JINHANB2070 false
+JINHANA2071 condition
+JINHANB2071 true
+JINHANA2072 condition
+JINHANB2072 false
+JINHANA2073 condition
+JINHANB2073 true
+JINHANA2074 16
+JINHANB2074 0
+JINHANA2075 16
+JINHANB2075 -16
+JINHANA2076 16
+JINHANB2076 0
+JINHANA2077 16
+JINHANB2077 -16
+JINHANA2078 add(primToWrap, wrapToPrim, boolean.class, Boolean.class)
+JINHANB2078 NOOP
+JINHANA2079 add(primToWrap, wrapToPrim, byte.class, Byte.class)
+JINHANB2079 NOOP
+JINHANA2080 add(primToWrap, wrapToPrim, char.class, Character.class)
+JINHANB2080 NOOP
+JINHANA2081 add(primToWrap, wrapToPrim, double.class, Double.class)
+JINHANB2081 NOOP
+JINHANA2082 add(primToWrap, wrapToPrim, float.class, Float.class)
+JINHANB2082 NOOP
+JINHANA2083 add(primToWrap, wrapToPrim, int.class, Integer.class)
+JINHANB2083 NOOP
+JINHANA2084 add(primToWrap, wrapToPrim, long.class, Long.class)
+JINHANB2084 NOOP
+JINHANA2085 add(primToWrap, wrapToPrim, short.class, Short.class)
+JINHANB2085 NOOP
+JINHANA2086 add(primToWrap, wrapToPrim, void.class, Void.class)
+JINHANB2086 NOOP
+JINHANA2087 forward.put(key, value)
+JINHANB2087 NOOP
+JINHANA2088 backward.put(value, key)
+JINHANB2088 NOOP
+JINHANA2089 Preconditions.checkNotNull(type)
+JINHANB2089 NOOP
+JINHANA2090 checkNotNull(type)
+JINHANB2090 NOOP
+JINHANA2091 wrapped == null
+JINHANB2091 false
+JINHANA2092 checkNotNull(type)
+JINHANB2092 NOOP
+JINHANA2093 unwrapped == null
+JINHANB2093 false
+JINHANA2094 Preconditions.checkNotNull(f)
+JINHANB2094 NOOP
+JINHANA2095 serializedName == null
+JINHANB2095 false
+JINHANA2096 reader.nextNull()
+JINHANB2096 NOOP
+JINHANA2097 reader.beginArray()
+JINHANB2097 NOOP
+JINHANA2098 array.add(parse(reader))
+JINHANB2098 NOOP
+JINHANA2099 reader.endArray()
+JINHANB2099 NOOP
+JINHANA2100 reader.beginObject()
+JINHANB2100 NOOP
+JINHANA2101 object.add(reader.nextName(), parse(reader))
+JINHANB2101 NOOP
+JINHANA2102 reader.endObject()
+JINHANB2102 NOOP
+JINHANA2103 element == null
+JINHANB2103 false
+JINHANA2104 element == null || element.isJsonNull()
+JINHANB2104 element == null != element.isJsonNull()
+JINHANA2105 element == null || element.isJsonNull()
+JINHANB2105 element == null
+JINHANA2106 element == null || element.isJsonNull()
+JINHANB2106 element.isJsonNull()
+JINHANA2107 element == null || element.isJsonNull()
+JINHANB2107 true
+JINHANA2108 serializeNulls
+JINHANB2108 false
+JINHANA2109 serializeNulls
+JINHANB2109 true
+JINHANA2110 writer.nullValue()
+JINHANB2110 NOOP
+JINHANA2111 element.isJsonPrimitive()
+JINHANB2111 false
+JINHANA2112 element.isJsonPrimitive()
+JINHANB2112 true
+JINHANA2113 primitive.isNumber()
+JINHANB2113 false
+JINHANA2114 primitive.isNumber()
+JINHANB2114 true
+JINHANA2115 writer.value(primitive.getAsNumber())
+JINHANB2115 NOOP
+JINHANA2116 primitive.isBoolean()
+JINHANB2116 false
+JINHANA2117 primitive.isBoolean()
+JINHANB2117 true
+JINHANA2118 writer.value(primitive.getAsBoolean())
+JINHANB2118 NOOP
+JINHANA2119 writer.value(primitive.getAsString())
+JINHANB2119 NOOP
+JINHANA2120 element.isJsonArray()
+JINHANB2120 false
+JINHANA2121 element.isJsonArray()
+JINHANB2121 true
+JINHANA2122 writer.beginArray()
+JINHANB2122 NOOP
+JINHANA2123 e.isJsonNull()
+JINHANB2123 false
+JINHANA2124 e.isJsonNull()
+JINHANB2124 true
+JINHANA2125 writer.nullValue()
+JINHANB2125 NOOP
+JINHANA2126 write(e, serializeNulls, writer)
+JINHANB2126 NOOP
+JINHANA2127 writer.endArray()
+JINHANB2127 NOOP
+JINHANA2128 element.isJsonObject()
+JINHANB2128 false
+JINHANA2129 element.isJsonObject()
+JINHANB2129 true
+JINHANA2130 writer.beginObject()
+JINHANB2130 NOOP
+JINHANA2131 !serializeNulls && value.isJsonNull()
+JINHANB2131 !serializeNulls == value.isJsonNull()
+JINHANA2132 !serializeNulls && value.isJsonNull()
+JINHANB2132 false
+JINHANA2133 !serializeNulls && value.isJsonNull()
+JINHANB2133 !serializeNulls
+JINHANA2134 !serializeNulls && value.isJsonNull()
+JINHANB2134 value.isJsonNull()
+JINHANA2135 writer.name(e.getKey())
+JINHANB2135 NOOP
+JINHANA2136 write(value, serializeNulls, writer)
+JINHANB2136 NOOP
+JINHANA2137 writer.endObject()
+JINHANB2137 NOOP
+JINHANA2138 currentWrite.chars = chars
+JINHANB2138 NOOP
+JINHANA2139 offset + length
+JINHANB2139 offset % length
+JINHANA2140 offset + length
+JINHANB2140 offset * length
+JINHANA2141 offset + length
+JINHANB2141 offset - length
+JINHANA2142 offset + length
+JINHANB2142 offset / length
+JINHANA2143 appendable.append(currentWrite, offset, offset + length)
+JINHANB2143 NOOP
+JINHANA2144 appendable.append((char)i)
+JINHANB2144 NOOP
+JINHANA2145 end - start
+JINHANB2145 end % start
+JINHANA2146 end - start
+JINHANB2146 end * start
+JINHANA2147 end - start
+JINHANB2147 end + start
+JINHANA2148 end - start
+JINHANB2148 end / start
+JINHANA2149 Collection.class.isAssignableFrom(rawClass) || isArray()
+JINHANB2149 Collection.class.isAssignableFrom(rawClass) != isArray()
+JINHANA2150 Collection.class.isAssignableFrom(rawClass) || isArray()
+JINHANB2150 Collection.class.isAssignableFrom(rawClass)
+JINHANA2151 Collection.class.isAssignableFrom(rawClass) || isArray()
+JINHANB2151 isArray()
+JINHANA2152 Collection.class.isAssignableFrom(rawClass) || isArray()
+JINHANB2152 true
+JINHANA2153 rootComponentType = rootComponentType.getComponentType()
+JINHANB2153 NOOP
+JINHANA2154 Preconditions.checkArgument(Collection.class.isAssignableFrom(rawType.getRawClass()))
+JINHANB2154 NOOP
+JINHANA2155 0
+JINHANB2155 1
+JINHANA2156 0
+JINHANB2156 -1
+JINHANA2157 Preconditions.checkArgument(TypeUtils.isArray(type))
+JINHANB2157 NOOP
+JINHANA2158 componentType.equals(actualType)
+JINHANB2158 false
+JINHANA2159 componentType.equals(actualType)
+JINHANB2159 true
+JINHANA2160 theSearchedType = extractTypeForHierarchy(parentType, (TypeVariable<?>)typeToEvaluate)
+JINHANB2160 NOOP
+JINHANA2161 theSearchedType != null
+JINHANB2161 true
+JINHANA2162 (theSearchedType != null) && (theSearchedType instanceof TypeVariable<?>)
+JINHANB2162 (theSearchedType != null) == (theSearchedType instanceof TypeVariable<?>)
+JINHANA2163 (theSearchedType != null) && (theSearchedType instanceof TypeVariable<?>)
+JINHANB2163 false
+JINHANA2164 (theSearchedType != null) && (theSearchedType instanceof TypeVariable<?>)
+JINHANB2164 (theSearchedType != null)
+JINHANA2165 (theSearchedType != null) && (theSearchedType instanceof TypeVariable<?>)
+JINHANB2165 (theSearchedType instanceof TypeVariable<?>)
+JINHANA2166 theSearchedType != null
+JINHANB2166 true
+JINHANA2167 0
+JINHANB2167 1
+JINHANA2168 0
+JINHANB2168 -1
+JINHANA2169 rawParentType = (Class<?>)parentType
+JINHANB2169 NOOP
+JINHANA2170 rawParentType = (Class<?>)parentTypeAsPT.getRawType()
+JINHANB2170 NOOP
+JINHANA2171 ((ParameterizedType)superClass).getRawType() == typeToEvaluate.getGenericDeclaration()
+JINHANB2171 false
+JINHANA2172 superClass instanceof ParameterizedType && ((ParameterizedType)superClass).getRawType() == typeToEvaluate.getGenericDeclaration()
+JINHANB2172 superClass instanceof ParameterizedType == (((ParameterizedType)superClass).getRawType() == typeToEvaluate.getGenericDeclaration())
+JINHANA2173 superClass instanceof ParameterizedType && ((ParameterizedType)superClass).getRawType() == typeToEvaluate.getGenericDeclaration()
+JINHANB2173 false
+JINHANA2174 superClass instanceof ParameterizedType && ((ParameterizedType)superClass).getRawType() == typeToEvaluate.getGenericDeclaration()
+JINHANB2174 superClass instanceof ParameterizedType
+JINHANA2175 superClass instanceof ParameterizedType && ((ParameterizedType)superClass).getRawType() == typeToEvaluate.getGenericDeclaration()
+JINHANB2175 ((ParameterizedType)superClass).getRawType() == typeToEvaluate.getGenericDeclaration()
+JINHANA2176 actualTypeArguments = ((ParameterizedType)superClass).getActualTypeArguments()
+JINHANB2176 NOOP
+JINHANA2177 actualTypeArguments = ((ParameterizedType)parentType).getActualTypeArguments()
+JINHANB2177 NOOP
+JINHANA2178 superClass != null
+JINHANB2178 true
+JINHANA2179 searchedType = extractTypeForHierarchy(superClass, typeToEvaluate)
+JINHANB2179 NOOP
+JINHANA2180 Preconditions.checkNotNull(actualTypeArguments)
+JINHANB2180 NOOP
+JINHANA2181 0
+JINHANB2181 1
+JINHANA2182 0
+JINHANB2182 -1
+JINHANA2183 i < actualTypeArguments.length
+JINHANB2183 i != actualTypeArguments.length
+JINHANA2184 i < actualTypeArguments.length
+JINHANB2184 i <= actualTypeArguments.length
+JINHANA2185 i < actualTypeArguments.length
+JINHANB2185 false
+JINHANA2186 retTypes[i] = getActualType(actualTypeArguments[i], parentType, rawParentClass)
+JINHANB2186 NOOP
+JINHANA2187 0
+JINHANB2187 1
+JINHANA2188 0
+JINHANB2188 -1
+JINHANA2189 i < types.length
+JINHANB2189 i != types.length
+JINHANA2190 i < types.length
+JINHANB2190 i <= types.length
+JINHANA2191 i < types.length
+JINHANB2191 false
+JINHANA2192 type.equals(types[i])
+JINHANB2192 false
+JINHANA2193 type.equals(types[i])
+JINHANB2193 true
+JINHANA2194 mapType instanceof Class<?> && Properties.class.isAssignableFrom((Class<?>)mapType)
+JINHANB2194 mapType instanceof Class<?> == Properties.class.isAssignableFrom((Class<?>)mapType)
+JINHANA2195 mapType instanceof Class<?> && Properties.class.isAssignableFrom((Class<?>)mapType)
+JINHANB2195 false
+JINHANA2196 mapType instanceof Class<?> && Properties.class.isAssignableFrom((Class<?>)mapType)
+JINHANB2196 mapType instanceof Class<?>
+JINHANA2197 mapType instanceof Class<?> && Properties.class.isAssignableFrom((Class<?>)mapType)
+JINHANB2197 Properties.class.isAssignableFrom((Class<?>)mapType)
+JINHANA2198 Preconditions.checkArgument(Map.class.isAssignableFrom(rawType.getRawClass()))
+JINHANB2198 NOOP
+JINHANA2199 0
+JINHANB2199 1
+JINHANA2200 0
+JINHANB2200 -1
+JINHANA2201 1
+JINHANB2201 0
+JINHANA2202 1
+JINHANB2202 -1
+JINHANA2203 0
+JINHANB2203 1
+JINHANA2204 0
+JINHANB2204 -1
+JINHANA2205 true
+JINHANB2205 false
+JINHANA2206 false
+JINHANB2206 true
+JINHANA2207 0
+JINHANB2207 1
+JINHANA2208 0
+JINHANB2208 -1
+JINHANA2209 0
+JINHANB2209 1
+JINHANA2210 0
+JINHANB2210 -1
+JINHANA2211 0.0
+JINHANB2211 1.0
+JINHANA2212 0.0
+JINHANB2212 -1.0
+JINHANA2213 version >= 0.0
+JINHANB2213 version == 0.0
+JINHANA2214 version >= 0.0
+JINHANB2214 version > 0.0
+JINHANA2215 version >= 0.0
+JINHANB2215 true
+JINHANA2216 Preconditions.checkArgument(version >= 0.0)
+JINHANB2216 NOOP
+JINHANA2217 isValidSince(since) && isValidUntil(until)
+JINHANB2217 isValidSince(since) == isValidUntil(until)
+JINHANA2218 isValidSince(since) && isValidUntil(until)
+JINHANB2218 false
+JINHANA2219 isValidSince(since) && isValidUntil(until)
+JINHANB2219 isValidSince(since)
+JINHANA2220 isValidSince(since) && isValidUntil(until)
+JINHANB2220 isValidUntil(until)
+JINHANA2221 annotation != null
+JINHANB2221 true
+JINHANA2222 annotationVersion > version
+JINHANB2222 annotationVersion != version
+JINHANA2223 annotationVersion > version
+JINHANB2223 annotationVersion >= version
+JINHANA2224 annotationVersion > version
+JINHANB2224 false
+JINHANA2225 false
+JINHANB2225 true
+JINHANA2226 true
+JINHANB2226 false
+JINHANA2227 annotation != null
+JINHANB2227 true
+JINHANA2228 annotationVersion <= version
+JINHANB2228 annotationVersion < version
+JINHANA2229 annotationVersion <= version
+JINHANB2229 annotationVersion == version
+JINHANA2230 annotationVersion <= version
+JINHANB2230 true
+JINHANA2231 false
+JINHANB2231 true
+JINHANA2232 true
+JINHANB2232 false
+JINHANA2233 o == null
+JINHANB2233 false
+JINHANA2234 0
+JINHANB2234 1
+JINHANA2235 0
+JINHANB2235 -1
+JINHANA2236 0
+JINHANB2236 1
+JINHANA2237 0
+JINHANB2237 -1
+JINHANA2238 from == null
+JINHANB2238 false
+JINHANA2239 false
+JINHANB2239 true
+JINHANA2240 type.equals(from)
+JINHANB2240 false
+JINHANA2241 type.equals(from)
+JINHANB2241 true
+JINHANA2242 true
+JINHANB2242 false
+JINHANA2243 rawType.isAssignableFrom(getRawType(from)) && isAssignableFrom(from, (GenericArrayType)type)
+JINHANB2243 rawType.isAssignableFrom(getRawType(from)) == isAssignableFrom(from, (GenericArrayType)type)
+JINHANA2244 rawType.isAssignableFrom(getRawType(from)) && isAssignableFrom(from, (GenericArrayType)type)
+JINHANB2244 false
+JINHANA2245 rawType.isAssignableFrom(getRawType(from)) && isAssignableFrom(from, (GenericArrayType)type)
+JINHANB2245 rawType.isAssignableFrom(getRawType(from))
+JINHANA2246 rawType.isAssignableFrom(getRawType(from)) && isAssignableFrom(from, (GenericArrayType)type)
+JINHANB2246 isAssignableFrom(from, (GenericArrayType)type)
+JINHANA2247 t = ((GenericArrayType)from).getGenericComponentType()
+JINHANB2247 NOOP
+JINHANA2248 classType = classType.getComponentType()
+JINHANB2248 NOOP
+JINHANA2249 t = classType
+JINHANB2249 NOOP
+JINHANA2250 true
+JINHANB2250 false
+JINHANA2251 from == null
+JINHANB2251 false
+JINHANA2252 false
+JINHANB2252 true
+JINHANA2253 to.equals(from)
+JINHANB2253 false
+JINHANA2254 to.equals(from)
+JINHANB2254 true
+JINHANA2255 true
+JINHANB2255 false
+JINHANA2256 ptype = (ParameterizedType)from
+JINHANB2256 NOOP
+JINHANA2257 ptype != null
+JINHANB2257 true
+JINHANA2258 0
+JINHANB2258 1
+JINHANA2259 0
+JINHANB2259 -1
+JINHANA2260 i < tArgs.length
+JINHANB2260 i != tArgs.length
+JINHANA2261 i < tArgs.length
+JINHANB2261 i <= tArgs.length
+JINHANA2262 i < tArgs.length
+JINHANB2262 false
+JINHANA2263 arg = typeVarMap.get(v.getName())
+JINHANB2263 NOOP
+JINHANA2264 typeVarMap.put(var.getName(), arg)
+JINHANB2264 NOOP
+JINHANA2265 typeEquals(ptype, to, typeVarMap)
+JINHANB2265 false
+JINHANA2266 typeEquals(ptype, to, typeVarMap)
+JINHANB2266 true
+JINHANA2267 true
+JINHANB2267 false
+JINHANA2268 isAssignableFrom(itype, to, new HashMap<String, Type>(typeVarMap))
+JINHANB2268 false
+JINHANA2269 isAssignableFrom(itype, to, new HashMap<String, Type>(typeVarMap))
+JINHANB2269 true
+JINHANA2270 true
+JINHANB2270 false
+JINHANA2271 isAssignableFrom(sType, to, new HashMap<String, Type>(typeVarMap))
+JINHANB2271 false
+JINHANA2272 isAssignableFrom(sType, to, new HashMap<String, Type>(typeVarMap))
+JINHANB2272 true
+JINHANA2273 true
+JINHANB2273 false
+JINHANA2274 false
+JINHANB2274 true
+JINHANA2275 from.getRawType().equals(to.getRawType())
+JINHANB2275 false
+JINHANA2276 from.getRawType().equals(to.getRawType())
+JINHANB2276 true
+JINHANA2277 0
+JINHANB2277 1
+JINHANA2278 0
+JINHANB2278 -1
+JINHANA2279 i < fromArgs.length
+JINHANB2279 i != fromArgs.length
+JINHANA2280 i < fromArgs.length
+JINHANB2280 i <= fromArgs.length
+JINHANA2281 i < fromArgs.length
+JINHANB2281 false
+JINHANA2282 matches(fromArgs[i], toArgs[i], typeVarMap)
+JINHANB2282 false
+JINHANA2283 matches(fromArgs[i], toArgs[i], typeVarMap)
+JINHANB2283 true
+JINHANA2284 false
+JINHANB2284 true
+JINHANA2285 true
+JINHANB2285 false
+JINHANA2286 false
+JINHANB2286 true
+JINHANA2287 to.equals(from)
+JINHANB2287 false
+JINHANA2288 to.equals(from)
+JINHANB2288 true
+JINHANA2289 true
+JINHANB2289 false
+JINHANA2290 false
+JINHANB2290 true
+JINHANA2291 o == this
+JINHANB2291 false
+JINHANA2292 true
+JINHANB2292 false
+JINHANA2293 false
+JINHANB2293 true
+JINHANA2294 exceptionMessage.append(clazz.getName()).append(", ")
+JINHANB2294 NOOP
+JINHANA2295 exceptionMessage.append("but got: ").append(token.getClass().getName()).append(", for type token: ").append(token.toString()).append('.')
+JINHANB2295 NOOP
